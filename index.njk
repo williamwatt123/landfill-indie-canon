@@ -1,0 +1,549 @@
+---
+layout: base.njk
+title: The Indiepop Pages
+---
+<header class="hero">
+<div class="home-nav">
+
+  <div class="menu-container">
+
+    <button
+      id="menu-button"
+      class="menu-button">
+
+      ☰
+
+    </button>
+
+    <div
+      id="site-menu"
+      class="site-menu">
+
+      <a href="/archive/">
+        Archive
+      </a>
+
+      <a href="/about/">
+        About
+      </a>
+
+      <a href="/links/">
+        Links & References
+      </a>
+
+      <a href="/feedback/">
+        Feedback
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+<div class="site-title-row">
+<h1>The Indiepop Pages</h1>
+  <img
+    src="/images/site/dolphins.png"
+    alt=""
+    class="site-mascot">
+
+</div>
+
+  <p class="tagline">
+    A Home for lost bands, classic labels
+    and other hidden treasures
+  </p>
+
+  <p class="intro">
+     There is a place, where I can go, when I feel low, when I feel blue...
+  </p>
+
+</header>
+
+<section class="homepage-section">
+  <div class="search-heading">
+
+  <img
+    src="/images/site/swallow.png"
+    alt=""
+    class="search-icon">
+
+  <h2>Search the Archive</h2>
+
+</div>
+
+ <div class="search-feature">
+
+  <div class="search-layout">
+
+    <div class="search-main">
+
+      <form action="/archive/" method="get">
+
+        <input
+          type="text"
+          name="search"
+          placeholder="Search bands, labels, cities, countries, scenes or genres..."
+          class="search-box">
+
+      </form>
+
+      <p class="search-help">
+        Try: Franz Ferdinand • Glasgow • Scotland • Rough Trade • New Rave • Indie Pop
+      </p>
+
+    </div>
+
+    <div class="archive-shortcut">
+
+      <p class="archive-shortcut-label">
+        Full Archive
+      </p>
+
+      <a href="/archive/">
+
+        <img
+          src="/images/site/mixtape.png"
+          alt="Archive"
+          class="archive-shortcut-cassette">
+
+      </a>
+
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<section class="homepage-section">
+
+  <div class="navigate-heading">
+
+  <img
+    src="/images/site/ship.png"
+    alt=""
+    class="navigate-icon">
+
+  <h2>Navigate</h2>
+
+</div>
+
+  <div class="search-feature">
+  
+  
+<div class="navigate-controls">
+
+  <div class="navigate-control">
+
+    <label for="browse-type">
+      Navigate By
+    </label>
+
+    <select
+      id="browse-type"
+      class="genre-dropdown">
+
+      <option value="genre">Genre</option>
+      <option value="label">Label</option>
+      <option value="city">City</option>
+      <option value="country">Country</option>
+      <option value="letter">Letter</option>
+
+    </select>
+
+  </div>
+
+  <div class="navigate-control">
+
+    <label
+      id="browse-value-label"
+      for="browse-value">
+      Select Genre
+    </label>
+
+    <select
+      id="browse-value"
+      class="genre-dropdown">
+
+      <option value="">
+        Select...
+      </option>
+
+    </select>
+
+  </div>
+
+</div>
+
+  </div>
+
+</section>
+
+{% set featured = todaysPick %}
+
+<section class="homepage-section">
+ <div class="todays-pick-heading">
+
+  <img
+    src="/images/site/guitar-pick.png"
+    alt=""
+    class="pick-icon">
+
+  <h2>Today's Pick!</h2>
+
+</div>
+
+  <div class="discovery-feature">
+
+{% if featured.logo %}
+<a
+  id="featured-logo-link"
+  href="/bands/{{ featured.slug }}/">
+
+  <img
+    id="featured-logo"
+    src="{{ featured.logo }}"
+    class="band-logo">
+
+</a>
+{% endif %}
+	
+	
+	<div class="discovery-content">
+		
+<div class="discovery-image-column">
+
+<a
+  id="featured-photo-link"
+  href="/bands/{{ featured.slug }}/">
+
+{% if featured.photo %}
+   <img id="featured-photo"
+   src="{{ featured.photo }}"
+   class="band-photo">
+{% endif %}
+
+</a>
+
+
+<button
+  id="reroll-button"
+  class="reroll-button">
+  <span class="dice-icon">🎲</span>
+  Pick Something Else!
+ </button> 
+
+</div>
+	
+	<div class="discovery-text">
+   
+<p id="featured-meta"
+   class="discovery-meta">
+
+  <a href="/archive/?browse=city&value={{ featured.city | urlencode }}">
+    {{ featured.city }}
+  </a>
+
+  {% if featured.genre %}
+    •
+
+    {% for genre in featured.genre %}
+      <a href="/archive/?browse=genre&value={{ genre | urlencode }}">
+        {{ genre }}
+      </a>{% if not loop.last %} • {% endif %}
+    {% endfor %}
+
+  {% endif %}
+
+</p>
+
+    <p id="featured-description"
+   class="discovery-description">
+      {{ featured.description }}
+    </p>
+
+	</div>
+	</div>
+  	
+  </div>
+  
+
+</section>
+
+
+
+
+{% set allGenres = [] %}
+{% set allLabels = [] %}
+{% set allCities = [] %}
+{% set allCountries = [] %}
+
+{% for band in bands %}
+
+  {% if band.genre %}
+    {% for genre in band.genre %}
+      {% if genre not in allGenres %}
+        {% set allGenres = (allGenres.push(genre), allGenres) %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  {% if band.label %}
+    {% for label in band.label %}
+      {% if label not in allLabels %}
+        {% set allLabels = (allLabels.push(label), allLabels) %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  {% if band.city %}
+    {% if band.city not in allCities %}
+      {% set allCities = (allCities.push(band.city), allCities) %}
+    {% endif %}
+  {% endif %}
+
+  {% if band.country %}
+    {% for country in band.country %}
+      {% if country not in allCountries %}
+        {% set allCountries = (allCountries.push(country), allCountries) %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+{% endfor %}
+
+
+
+<section class="homepage-section">
+
+ <div class="kool-things-heading">
+
+  <img
+    src="/images/site/penguin.png"
+    alt=""
+    class="kool-icon">
+
+  <h2>Kool Things</h2>
+
+</div>
+
+
+{% set discoveryCards = [
+
+{
+  icon: "🎵",
+  title: "Indie Disco Classics",
+  tag: "Indie Disco Classics"
+},
+
+{
+  icon: "👩",
+  title: "Female Fronted",
+  tag: "Female Fronted"
+},
+
+{
+  icon: "💿",
+  title: "One Album Wonders",
+  tag: "One Album Wonder"
+},
+
+{
+  icon: "🔥",
+  title: "Cult Favourites",
+  tag: "Cult Favourite"
+}
+
+] %}
+
+
+<div class="discovery-grid">
+
+{% for card in discoveryCards %}
+
+  <a
+    href="/archive/?browse=tags&value={{ card.tag | urlencode }}"
+    class="card">
+
+    {{ card.icon }}
+    {{ card.title }}
+
+  </a>
+
+{% endfor %}
+
+</div>
+
+</section>
+
+
+<script>
+
+const allBands = {{ bands | dump | safe }};
+
+</script>
+
+<script>
+
+document
+  .getElementById('reroll-button')
+  .addEventListener('click', function () {
+
+    const band =
+      allBands[
+        Math.floor(
+          Math.random() *
+          allBands.length
+        )
+      ];
+
+    document
+      .getElementById('featured-logo')
+      .src = band.logo;
+	  
+	  document
+  .getElementById('featured-logo-link')
+  .href =
+    '/bands/' +
+    band.slug +
+    '/';
+
+document
+  .getElementById('featured-photo-link')
+  .href =
+    '/bands/' +
+    band.slug +
+    '/';
+	
+document
+      .getElementById('featured-photo')
+      .src = band.photo;
+
+    document
+      .getElementById('featured-meta')
+      .innerHTML =
+        band.city +
+        ' • ' +
+        band.genre.join(' • ');
+
+    document
+      .getElementById('featured-description')
+      .textContent =
+        band.description;
+
+  });
+
+</script>
+      
+
+<script>
+
+const archiveData = {
+
+  genre: [
+    {% for genre in allGenres | sort %}
+      "{{ genre }}"{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ],
+
+  label: [
+    {% for label in allLabels | sort %}
+      "{{ label }}"{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ],
+
+  city: [
+    {% for city in allCities | sort %}
+      "{{ city }}"{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ],
+
+  country: [
+    {% for country in allCountries | sort %}
+      "{{ country }}"{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ],
+
+  letter: [
+    "A","B","C","D","E","F","G",
+    "H","I","J","K","L","M","N",
+    "O","P","Q","R","S","T","U",
+    "V","W","X","Y","Z","OTHER"
+  ]
+
+};
+
+</script>
+
+<script>
+
+const browseType =
+  document.getElementById('browse-type');
+
+const browseValue =
+  document.getElementById('browse-value');
+
+function populateBrowseValues() {
+
+  const type =
+    browseType.value;
+
+document.getElementById(
+  'browse-value-label'
+).textContent =
+  'Select ' +
+  type.charAt(0).toUpperCase() +
+  type.slice(1);
+
+  browseValue.innerHTML = '';
+
+  const placeholder =
+    document.createElement('option');
+
+  placeholder.value = '';
+  placeholder.textContent = 'Select...';
+
+  browseValue.appendChild(placeholder);
+
+  archiveData[type].forEach(value => {
+
+    const option =
+      document.createElement('option');
+
+    option.value = value;
+    option.textContent = value;
+
+    browseValue.appendChild(option);
+
+  });
+
+}
+
+browseType.addEventListener(
+  'change',
+  populateBrowseValues
+);
+
+browseValue.addEventListener(
+  'change',
+  function () {
+
+    if (!this.value) {
+      return;
+    }
+
+    window.location.href =
+      '/archive/?browse=' +
+      encodeURIComponent(browseType.value) +
+      '&value=' +
+      encodeURIComponent(this.value);
+
+  }
+);
+
+populateBrowseValues();
+
+</script>
+{% include "masthead-scripts.njk" %}
+

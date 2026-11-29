@@ -1,0 +1,55 @@
+{
+  "slug": "the-whip",
+  "band": "The Whip",
+  "logo": "/images/logos/the-whip.png",
+  "track": "Trash",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "2006",
+  "end_year": "",
+  "label": [
+    "Southern Fried",
+    "Kitsuné"
+  ],
+  "scene": [],
+  "description": "The Whip were a Manchester band whose music combined electronic production, driving rhythms and indie-rock energy. Their sound blended synthesizers and dance music influences into a sleek, club-friendly style.",
+  "photo": "/images/bands/the-whip.jpg",
+  "artwork": "/images/artwork/trash.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Whip",
+  "discogs": "https://www.discogs.com/artist/497671-The-Whip",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/p8e19MVPS5I",
+  "key_tracks": [
+    "Trash",
+    "Divebomb",
+    "Blackout"
+  ],
+  "key_album": "X Marks Destination",
+  "key_album_discogs": "https://www.discogs.com/master/130111-The-Whip-X-Marks-Destination",
+  "similar_artists": [
+    "Infadels",
+    "Cut Copy",
+    "Shitdisco"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Manchester in the mid-2000s, The Whip emerged at a time when electronic music and indie rock were increasingly overlapping. Early singles generated significant attention, while international support from labels such as Kitsuné helped build a strong following. Their debut album X Marks Destination became a key release within the indie-electronic scene and established the band as festival and club favourites.",
+  "genre": [
+    "Indietronica",
+    "Dance-Punk"
+  ],
+  "track_commentary": "Released in 2008, Trash became The Whip's breakthrough recording. Its pulsing synths and dancefloor energy made it a fixture of indie clubs and electronic playlists alike.",
+  "album_commentary": "X Marks Destination (2008) was The Whip's debut album. Featuring Trash, Sister Siam and Blackout, it captured the band's blend of indie rock and electronic dance music and remains their defining release.",
+  "influences": [
+    "New Order",
+    "Daft Punk",
+    "Kraftwerk",
+    "Depeche Mode"
+  ],
+  "album_artwork": "/images/artwork/album-x-marks-destination.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/4457389-The-Whip-Trash",
+  "tags": []
+}

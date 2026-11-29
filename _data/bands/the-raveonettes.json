@@ -1,0 +1,58 @@
+{
+  "slug": "the-raveonettes",
+  "band": "The Raveonettes",
+  "logo": "/images/logos/the-raveonettes.png",
+  "track": "Love in a Trashcan",
+  "country": [
+    "Denmark"
+  ],
+  "city": "Copenhagen",
+  "start_year": "2001",
+  "end_year": "",
+  "label": [
+    "Sony",
+    "Columbia"
+  ],
+  "scene": [],
+  "description": "The Raveonettes are a Danish duo known for combining sweet melodies with walls of distortion and dark lyrical themes. Their music blends 1950s and 1960s pop influences with shoegaze, noise pop and post-punk elements.",
+  "photo": "/images/bands/the-raveonettes.jpg",
+  "artwork": "/images/artwork/love-in-a-trashcan.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Raveonettes",
+  "discogs": "https://www.discogs.com/artist/200321-The-Raveonettes",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/mRUqpgg-8Ps",
+  "key_tracks": [
+    "Love in a Trashcan",
+    "Attack of the Ghost Riders",
+    "Aly",
+    "Walk With Me"
+  ],
+  "key_album": "Pretty in Black",
+  "key_album_discogs": "https://www.discogs.com/master/29895-The-Raveonettes-Pretty-In-Black",
+  "similar_artists": [
+    "The Jesus and Mary Chain",
+    "The Kills",
+    "Black Rebel Motorcycle Club"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Copenhagen by Sune Rose Wagner and Sharin Foo, The Raveonettes developed an international following through a distinctive fusion of classic pop songwriting and modern noise. Albums such as Pretty in Black and Lust Lust Lust demonstrated an ability to balance accessibility with experimentation. Over a long and varied career, they became one of the most respected Scandinavian alternative acts of their generation.",
+  "genre": [
+    "Dream Pop",
+    "Noise Pop"
+  ],
+  "track_commentary": "Released in 2005, Love in a Trashcan became one of The Raveonettes' best-known songs. Its irresistible melody and contrast between sweetness and distortion perfectly captured the duo's signature sound.",
+  "album_commentary": "Pretty in Black (2005) was The Raveonettes' second album. Featuring Love in a Trashcan and Love in a Trashcan's companion singles, it expanded the duo's audience while preserving the blend of classic pop and noise that defined their music.",
+  "influences": [
+    "The Jesus and Mary Chain",
+    "The Velvet Underground",
+    "Buddy Holly",
+    "Phil Spector"
+  ],
+  "album_artwork": "/images/artwork/album-pretty-in-black.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/524719-The-Raveonettes-Love-In-A-Trashcan",
+  "tags": [
+    "Female Fronted"
+  ]
+}

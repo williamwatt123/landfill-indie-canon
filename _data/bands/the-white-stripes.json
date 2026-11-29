@@ -1,0 +1,59 @@
+{
+  "slug": "the-white-stripes",
+  "band": "The White Stripes",
+  "logo": "/images/logos/the-white-stripes.png",
+  "track": "Seven Nation Army",
+  "country": [
+    "USA"
+  ],
+  "city": "Detroit",
+  "start_year": "1997",
+  "end_year": "2011",
+  "label": [
+    "Third Man",
+    "V2"
+  ],
+  "scene": [],
+  "description": "The White Stripes were an American duo known for stripped-back arrangements, blues influences and Jack White's distinctive songwriting. Their music combined garage rock, punk energy and traditional American roots music into a highly influential sound.",
+  "photo": "/images/bands/the-white-stripes.jpg",
+  "artwork": "/images/artwork/seven-nation-army.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_White_Stripes",
+  "discogs": "https://www.discogs.com/artist/116345-The-White-Stripes",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/0J2QdDbelmY",
+  "key_tracks": [
+    "Seven Nation Army",
+    "Fell in Love with a Girl",
+    "Dead Leaves and the Dirty Ground"
+  ],
+  "key_album": "Elephant",
+  "key_album_discogs": "https://www.discogs.com/master/10341-The-White-Stripes-Elephant",
+  "similar_artists": [
+    "The Black Keys",
+    "The Hives",
+    "The Raconteurs"
+  ],
+  "member_projects": [
+    "The Raconteurs"
+  ],
+  "commentary": "Formed in Detroit by Jack and Meg White, The White Stripes became one of the defining bands of the early-2000s garage-rock revival. Their minimalist approach and striking red, white and black visual identity helped distinguish them from their peers, while albums such as White Blood Cells and Elephant brought international acclaim. By the time they disbanded in 2011, they had become one of the most important rock bands of their generation.",
+  "genre": [
+    "Blues Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2003, Seven Nation Army became one of the most recognisable rock songs ever recorded. Its unforgettable riff transcended indie rock and became a global sporting and cultural anthem.",
+  "album_commentary": "Elephant (2003) was The White Stripes' fourth album. Featuring Seven Nation Army, The Hardest Button to Button and Ball and Biscuit, it earned widespread acclaim and is widely regarded as the duo's masterpiece.",
+  "influences": [
+    "Son House",
+    "Led Zeppelin",
+    "The Stooges",
+    "The Velvet Underground"
+  ],
+  "album_artwork": "/images/artwork/album-elephant.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/23896241-The-White-Stripes-Seven-Nation-Army",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

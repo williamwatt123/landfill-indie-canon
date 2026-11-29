@@ -1,0 +1,55 @@
+{
+  "slug": "hal",
+  "band": "HAL",
+  "logo": "/images/logos/hal.png",
+  "track": "Play the Hits",
+  "country": [
+    "Ireland"
+  ],
+  "city": "Dublin",
+  "start_year": "2003",
+  "end_year": "2010",
+  "label": [
+    "Rough Trade"
+  ],
+  "scene": [],
+  "description": "HAL were an Irish band whose music drew heavily from classic pop traditions, combining rich harmonies, melodic songwriting and sophisticated arrangements. Their sound echoed the sunshine pop and baroque pop of the late 1960s while feeling contemporary.",
+  "photo": "/images/bands/hal.jpg",
+  "artwork": "/images/artwork/play-the-hits.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hal_(band)",
+  "discogs": "https://www.discogs.com/artist/1225295-Hal-14",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/m4ansMiUHtM",
+  "key_tracks": [
+    "Play the Hits",
+    "Worry About the Wind",
+    "What a Lovely Dance"
+  ],
+  "key_album": "HAL",
+  "key_album_discogs": "https://www.discogs.com/master/157338-Hal-Hal",
+  "similar_artists": [
+    "The Magic Numbers",
+    "Camera Obscura",
+    "The Concretes"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Dublin in the early 2000s, HAL signed to Rough Trade Records and quickly attracted attention for their classic songwriting influences and lush vocal harmonies. Their self-titled debut album received strong reviews and established them as one of Ireland's most promising indie-pop acts. Despite the critical acclaim, commercial success proved elusive and the band's recording career was relatively short-lived.",
+  "genre": [
+    "Baroque Pop"
+  ],
+  "track_commentary": "Released in 2005, Play the Hits became HAL's best-known single. Its infectious melody and richly arranged harmonies served as a perfect showcase for the band's retro-inspired songwriting.",
+  "album_commentary": "HAL (2005) was the band's debut album. Featuring Play the Hits and Worry About the Wind, it showcased their gift for melodic songwriting and drew favourable comparisons with many classic pop groups of the 1960s.",
+  "influences": [
+    "The Beach Boys",
+    "The Byrds",
+    "Love",
+    "The Zombies"
+  ],
+  "album_artwork": "/images/artwork/album-hal.jpg",
+  "confidence": "Medium",
+  "key_track_discogs": "https://www.discogs.com/release/1917205-Hal-Play-The-Hits",
+  "tags": [
+    "Cult Favourite"
+  ]
+}

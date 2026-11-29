@@ -1,0 +1,54 @@
+{
+  "slug": "good-shoes",
+  "band": "Good Shoes",
+  "logo": "/images/logos/good-shoes.png",
+  "track": "The Photos On My Wall",
+  "country": [
+    "England"
+  ],
+  "city": "Morden, London",
+  "start_year": "2004",
+  "end_year": "2010",
+  "label": [
+    "Brille Records"
+  ],
+  "scene": [],
+  "description": "Good Shoes were a London indie band whose music combined bright guitar melodies, quirky lyrics and an infectious sense of fun. Their songs often drew inspiration from everyday suburban life, delivering observant storytelling through concise pop songwriting.",
+  "photo": "/images/bands/good-shoes.jpg",
+  "artwork": "/images/artwork/the-photos-on-my-wall.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Good_Shoes",
+  "discogs": "https://www.discogs.com/artist/446138-Good-Shoes",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/JZInrLmhlSM",
+  "key_tracks": [
+    "The Photos On My Wall",
+    "Never Meant to Hurt You",
+    "Small Town Girl"
+  ],
+  "key_album": "Think Before You Speak",
+  "key_album_discogs": "https://www.discogs.com/master/156412-Good-Shoes-Think-Before-You-Speak",
+  "similar_artists": [
+    "The Maccabees",
+    "Bombay Bicycle Club",
+    "Pull Tiger Tail"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Morden, South London, Good Shoes gained attention through energetic live performances and a string of well-received singles during the mid-2000s indie boom. Their debut album Think Before You Speak established them as one of the more distinctive guitar bands of the period thanks to their wit and melodic songwriting. Although they released further material, the band never quite achieved mainstream success and remained a cult favourite.",
+  "genre": [
+    "Post-Punk",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2007, The Photos On My Wall became Good Shoes' signature song. Its catchy guitar hook and relatable tale of teenage heartbreak perfectly captured the band's knack for turning everyday experiences into memorable indie-pop.",
+  "album_commentary": "Think Before You Speak (2007) was Good Shoes' debut album. Featuring The Photos On My Wall, Never Meant to Hurt You and Small Town Girl, it showcased their melodic songwriting and observational lyricism.",
+  "influences": [
+    "The Kinks",
+    "Orange Juice",
+    "The Libertines",
+    "The Cure"
+  ],
+  "album_artwork": "/images/artwork/album-think-before-you-speak.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/884369-Good-Shoes-The-Photos-On-My-Wall",
+  "tags": []
+}

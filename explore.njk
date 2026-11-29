@@ -1,0 +1,94 @@
+---
+layout: null
+permalink: "explore/index.html"
+---
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Explore - Landfill Indie Canon</title>
+  <assets/styles.css
+</head>
+
+<body>
+
+<h1>Explore</h1>
+
+<h2>Genres</h2>
+
+<ul>
+
+{% set allGenres = [] %}
+
+{% for band in bands %}
+  {% if band.genre %}
+    {% for genre in band.genre %}
+      {% if genre not in allGenres %}
+        {% set allGenres = (allGenres.push(genre), allGenres) %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+{% endfor %}
+
+<h2>Filter by Genre</h2>
+
+<select id="genreFilter">
+  <option value="all">All Genres</option>
+
+  {% for genre in allGenres | sort %}
+    <option value="{{ genre }}">{{ genre }}</option>
+  {% endfor %}
+</select>
+
+<hr>
+
+<ul id="bandList">
+
+{% for band in bands %}
+  <li
+    class="band-item"
+    data-genres="{{ band.genre | join(',') }}">
+
+    <a href="/bands/{{ band.slug }}/">
+      {{ band.band }}
+    </a>
+
+  </li>
+{% endfor %}
+
+</ul>
+
+<script>
+const filter = document.getElementById("genreFilter");
+
+filter.addEventListener("change", function() {
+
+  const selectedGenre = this.value;
+
+  document.querySelectorAll(".band-item").forEach(item => {
+
+    const genres = item.dataset.genres.split(",");
+
+    if (
+      selectedGenre === "all" ||
+      genres.includes(selectedGenre)
+    ) {
+      item.style.display = "";
+    } else {
+      item.style.display = "none";
+    }
+
+  });
+
+});
+</script>
+
+</ul>
+
+<p>
+  <a href="/">← Back to Home</a>
+</p>
+
+</body>
+</html>

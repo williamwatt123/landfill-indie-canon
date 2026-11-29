@@ -1,0 +1,57 @@
+{
+  "slug": "client",
+  "band": "Client",
+  "logo": "/images/logos/client.png",
+  "track": "Pornography",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Toast Hawaii",
+    "Mute"
+  ],
+  "scene": [],
+  "description": "Client were a British electronic duo whose music combined minimalist synth-pop, electroclash influences and a sleek visual aesthetic. Their sound drew heavily from classic electronic music while maintaining a modern dancefloor focus.",
+  "photo": "/images/bands/client.jpg",
+  "artwork": "/images/artwork/pornography.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Client_(band)",
+  "discogs": "https://www.discogs.com/artist/80278-Client",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/ErCQArLv1eI",
+  "key_tracks": [
+    "Pornography",
+    "Radio",
+    "In It for the Money"
+  ],
+  "key_album": "City",
+  "key_album_discogs": "https://www.discogs.com/master/42724-Client-City",
+  "similar_artists": [
+    "Ladytron",
+    "Chicks On Speed",
+    "The Knife"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London in 2002 by Kate Holmes and Sarah Blackwood following Blackwood's departure from Dubstar, Client developed a distinctive identity built around anonymity, uniforms and retro-futurist electronic music. Early support from Andy Fletcher of Depeche Mode helped raise the duo's profile, leading to a series of albums on Toast Hawaii and Mute. Through regular touring and a loyal fanbase they became one of the better-known acts of the electroclash revival.",
+  "genre": [
+    "Synth-Pop",
+    "Electroclash"
+  ],
+  "track_commentary": "Released in 2004, Pornography became one of Client's signature tracks. Its driving electronic pulse and detached vocal style embodied the sleek, minimalist sound that defined the duo's early work.",
+  "album_commentary": "City (2004) was Client's debut album. Released through Toast Hawaii, it introduced the duo's blend of synth-pop and electroclash while featuring key tracks such as Pornography and Radio. The album established the visual and musical identity that would define the project.",
+  "influences": [
+    "Depeche Mode",
+    "Kraftwerk",
+    "The Human League",
+    "Soft Cell"
+  ],
+  "album_artwork": "/images/artwork/album-city.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1859686-Client-Pornography",
+  "tags": [
+    "Female Fronted"
+  ]
+}

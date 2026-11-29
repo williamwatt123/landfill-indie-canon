@@ -1,0 +1,22 @@
+{
+  "name": "landfill-indie-canon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "build": "npx @11ty/eleventy",
+  "start": "npx @11ty/eleventy --serve",
+  "test": "echo \"Error: no test specified\" && exit 1"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.6",
+    "axios": "^1.20.0",
+    "exceljs": "^4.4.0",
+    "sharp": "^0.35.4",
+    "xlsx": "^0.18.5"
+  }
+}

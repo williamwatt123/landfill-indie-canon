@@ -1,0 +1,654 @@
+---
+layout: base.njk
+title: The Archive
+permalink: /archive/
+currentPage: archive
+---
+
+{% set archiveColumns = 2 %}
+{% include "masthead.njk" %}
+<div class="archive-heading">
+
+  <h1>The Archive</h1>
+
+  <img
+    src="/images/site/mixtape.png"
+    alt=""
+    class="archive-icon">
+
+</div>
+<div
+  id="results-summary"
+  class="homepage-section">
+
+  <div class="results-summary-heading">
+
+   <img
+  src="/images/site/wheel.png"
+  alt=""
+  class="results-icon">
+
+
+    <h2 id="summary-heading"></h2>
+
+  </div>
+
+  <p id="summary-message"></p>
+
+</div>
+<div class="homepage-section">
+<div class="search-card-header">
+
+  <div class="search-heading">
+
+    <img
+      src="/images/site/swallow.png"
+      alt=""
+      class="search-icon">
+
+    <h2>Search & Navigate</h2>
+
+  </div>
+
+  <a
+    href="/archive/"
+    class="clear-selection-button">
+    Clear Selection
+  </a>
+
+</div>
+<label class="archive-subheading">
+  Search the Archive
+</label>
+<div id="archive-search-panel">
+
+  <form action="/archive/" method="get">
+
+<div class="search-row">
+
+  <input
+    type="text"
+    id="archive-search-box"
+    name="search"
+    class="search-box">
+
+  <button
+    type="submit"
+    class="search-go-button">
+
+    Go!
+
+  </button>
+
+</div>
+   
+  </form>
+
+</div>
+
+<p id="search-summary"></p>
+<div class="archive-filters">
+
+  <div class="archive-filter">
+
+    <label for="browse-type">
+      Browse by
+    </label>
+
+    <select
+      id="browse-type"
+      class="genre-dropdown">
+
+      <option value="genre">
+        Genre
+      </option>
+
+      <option value="label">
+        Label
+      </option>
+
+      <option value="city">
+        City
+      </option>
+
+      <option value="country">
+        Country
+      </option>
+
+      <option value="letter">
+        Letter
+      </option>
+	  
+	  <option value="tags">
+		Tag
+	</option>
+
+    </select>
+
+  </div>
+  
+ {% set allGenres = [] %}
+{% set allLabels = [] %}
+{% set allCities = [] %}
+{% set allCountries = [] %}
+{% set allTags = [] %}
+
+{% for band in bands %}
+
+  {% if band.genre %}
+    {% for genre in band.genre %}
+      {% if genre not in allGenres %}
+        {% set allGenres = (allGenres.push(genre), allGenres) %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  {% if band.label %}
+    {% for label in band.label %}
+      {% if label not in allLabels %}
+        {% set allLabels = (allLabels.push(label), allLabels) %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+
+  {% if band.city %}
+    {% if band.city not in allCities %}
+      {% set allCities = (allCities.push(band.city), allCities) %}
+   {% endif %}
+{% endif %}
+
+{% if band.country %}
+  {% for country in band.country %}
+    {% if country not in allCountries %}
+      {% set allCountries = (allCountries.push(country), allCountries) %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if band.tags %}
+  {% for tag in band.tags %}
+    {% if tag not in allTags %}
+      {% set allTags = (allTags.push(tag), allTags) %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+  
+  {% endfor %}
+
+  <div class="archive-filter">
+
+ <label id="browse-value-label"
+       for="browse-value">
+  Select Genre
+</label>
+
+    <select
+      id="browse-value"
+      class="genre-dropdown">
+
+      <option value="">
+        Select...
+      </option>
+
+    </select>
+
+  </div>
+
+</div>
+</div>
+
+<div class="homepage-section">
+
+<div class="results-heading">
+
+  <img
+    id="results-icon"
+    src="/images/site/clover.png"
+    alt=""
+    class="results-icon">
+
+  <h2 id="results-heading-text">
+    Results
+  </h2>
+
+</div>
+<table
+  class="archive-results archive-columns-{{ archiveColumns }}">
+  <tbody>
+  
+ 
+
+    {% for band in bands %}
+    <tr
+data-band="{{ band.band }}"
+data-genre="{% if band.genre %}{{ band.genre | join('|') }}{% endif %}"
+data-city="{{ band.city }}"
+data-country="{% if band.country %}{{ band.country | join('|') }}{% endif %}"
+data-label="{% if band.label %}{{ band.label | join('|') }}{% endif %}"
+data-scene="{% if band.scene %}{{ band.scene | join('|') }}{% endif %}"
+data-tags="{% if band.tags %}{{ band.tags | join('|') }}{% endif %}"
+>
+      <td>
+  <a href="/bands/{{ band.slug }}/">
+    {{ band.band }}
+  </a>
+</td>
+    </tr>
+    {% endfor %}
+
+  </tbody>
+</table>
+
+</div>
+
+<script>
+
+const archiveData = {
+
+  genre: [
+    {% for genre in allGenres | sort %}
+      "{{ genre }}"{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ],
+
+  label: [
+    {% for label in allLabels | sort %}
+      "{{ label }}"{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ],
+
+  city: [
+    {% for city in allCities | sort %}
+      "{{ city }}"{% if not loop.last %},{% endif %}
+    {% endfor %}
+  ],
+
+  country: [
+  {% for country in allCountries | sort %}
+    "{{ country }}"{% if not loop.last %},{% endif %}
+  {% endfor %}
+],
+
+letter: [
+  "A","B","C","D","E","F","G",
+  "H","I","J","K","L","M","N",
+  "O","P","Q","R","S","T","U",
+  "V","W","X","Y","Z","OTHER"
+],tags: [
+  {% for tag in allTags | sort %}
+    "{{ tag }}"{% if not loop.last %},{% endif %}
+  {% endfor %}
+]
+
+};
+
+</script>
+
+
+<script>
+
+const params = new URLSearchParams(
+  window.location.search
+);
+
+
+
+const searchTerm =
+  (params.get('search') || '')
+    .toLowerCase()
+    .trim();
+	
+const browseParam =
+  params.get('browse');
+
+const valueParam =
+  params.get('value');
+
+document.getElementById(
+  'archive-search-box'
+).value =
+  params.get('search') || '';
+
+const browseType =
+  document.getElementById('browse-type');
+
+const browseValue =
+  document.getElementById('browse-value');
+  
+  
+  
+
+function populateBrowseValues() {
+
+  const type = browseType.value;
+  
+  document.getElementById(
+  'browse-value-label'
+).textContent =
+  'Select ' +
+  type.charAt(0).toUpperCase() +
+  type.slice(1);
+
+  browseValue.innerHTML = '';
+
+  const placeholder =
+    document.createElement('option');
+
+  placeholder.value = '';
+  placeholder.textContent = 'Select...';
+
+  browseValue.appendChild(placeholder);
+
+ const values = new Set();
+
+document
+  .querySelectorAll('tbody tr')
+  .forEach(row => {
+
+    const searchData = [
+  row.dataset.band,
+  row.dataset.genre,
+  row.dataset.city,
+  row.dataset.country,
+  row.dataset.scene,
+  row.dataset.label,
+  row.dataset.tags
+]
+    .join(' ')
+    .toLowerCase();
+
+    if (
+      searchTerm &&
+      !searchData.includes(searchTerm)
+    ) {
+      return;
+    }
+
+    if (type === 'letter') {
+
+      let bandName =
+        row.dataset.band;
+
+      bandName =
+        bandName.replace(/^The\s+/i, '');
+
+      let firstLetter =
+        bandName.charAt(0).toUpperCase();
+
+      if (!/^[A-Z]$/.test(firstLetter)) {
+        firstLetter = 'OTHER';
+      }
+
+      values.add(firstLetter);
+
+    } else {
+
+      const raw =
+        row.dataset[type];
+
+      if (raw) {
+
+        raw
+          .split('|')
+          .forEach(value => {
+
+            const cleaned =
+              value.trim();
+
+            if (cleaned) {
+              values.add(cleaned);
+            }
+
+          });
+
+      }
+
+    }
+
+  });
+
+[...values]
+  .sort()
+  .forEach(value => {
+
+    const option =
+      document.createElement('option');
+
+    option.value = value;
+    option.textContent = value;
+
+    browseValue.appendChild(option);
+
+  });
+  
+
+}
+
+browseType.addEventListener(
+  'change',
+  function () {
+
+    populateBrowseValues();
+
+    browseValue.dispatchEvent(
+      new Event('change')
+    );
+
+  }
+);
+
+browseValue.addEventListener(
+  'change',
+  function () {
+
+    const selected =
+      this.value.toLowerCase();
+
+       document
+      .querySelectorAll('tbody tr')
+      .forEach(row => {
+
+        const searchData = [
+          row.dataset.band,
+          row.dataset.genre,
+          row.dataset.city,
+          row.dataset.country,
+          row.dataset.scene,
+          row.dataset.label,
+		  row.dataset.tags  
+        ]
+        .join(' ')
+        .toLowerCase();
+
+        const matchesSearch =
+          !searchTerm ||
+          searchData.includes(searchTerm);
+
+        let matchesBrowse = true;
+
+        if (selected) {
+
+          const type =
+            browseType.value;
+
+          let value = '';
+
+          if (type === 'letter') {
+
+            let bandName =
+              row.dataset.band;
+
+            bandName =
+              bandName.replace(/^The\s+/i, '');
+
+            let firstLetter =
+              bandName.charAt(0).toUpperCase();
+
+            if (!/^[A-Z]$/.test(firstLetter)) {
+              firstLetter = 'OTHER';
+            }
+
+            value =
+              firstLetter.toLowerCase();
+
+          } else {
+
+            value =
+              (row.dataset[type] || '')
+                .toLowerCase();
+
+          }
+
+         matchesBrowse =
+  value.includes(selected);
+
+        }
+
+        if (
+          matchesSearch &&
+          matchesBrowse
+        ) {
+
+          row.style.display = '';
+
+        } else {
+
+          row.style.display = 'none';
+
+        }
+
+      });
+	  updateResultsSummary();
+	  
+	    }
+);
+
+populateBrowseValues();
+
+
+if (browseParam) {
+
+  browseType.value =
+    browseParam;
+
+  populateBrowseValues();
+
+}
+
+
+if (valueParam) {
+
+  browseValue.value =
+    valueParam;
+
+  browseValue.dispatchEvent(
+    new Event('change')
+  );
+
+}
+browseValue.dispatchEvent(
+  new Event('change')
+);
+
+updateResultsSummary();
+
+function updateResultsSummary() {
+
+  const visibleRows =
+    [...document.querySelectorAll('tbody tr')]
+      .filter(row =>
+        row.style.display !== 'none'
+      );
+
+  const resultCount =
+    visibleRows.length;
+	
+	
+const resultsHeading =
+  document.getElementById(
+    'results-heading-text'
+  );
+
+const resultsIcon =
+  document.getElementById(
+    'results-icon'
+  );
+
+  const heading =
+    document.getElementById(
+      'summary-heading'
+    );
+
+  const message =
+    document.getElementById(
+      'summary-message'
+    );
+resultsHeading.textContent =
+  'Results - ' +
+  resultCount +
+  (resultCount === 1
+    ? ' Artist Profile Selected'
+    : ' Artist Profiles Selected');
+
+resultsIcon.src =
+  '/images/site/clover.png';
+if (
+  !searchTerm &&
+  !browseValue.value
+) {
+
+  heading.textContent =
+    'Welcome to The Archive';
+
+  message.textContent =
+    'The archive currently contains ' +
+    resultCount +
+    ' artist profiles. Click on an artist name in the Results section to view their profile.';
+
+  return;
+}
+
+if (resultCount > 0) {
+
+  heading.textContent =
+    resultCount + ' artists found';
+
+  if (searchTerm) {
+
+    message.textContent =
+      'These artists matched your search for "' +
+      searchTerm +
+      '". Click on an artist name in the Results section to view their profile.';
+
+  } else if (browseValue.value) {
+
+    message.textContent =
+      'These artists matched your current selection. Click on an artist name to view their profile.';
+
+  } else {
+
+    message.textContent =
+      'Click on an artist name to view their profile.';
+  }
+
+  return;
+}
+
+heading.textContent =
+  'No Results Found';
+
+resultsHeading.textContent =
+  'No Results Found';
+
+resultsIcon.src =
+  '/images/site/cat.png';  
+
+
+message.textContent =
+  'Sorry, bad luck. No artists matched your search or selection. Try a different filter or get in touch to suggest a new addition to The Archive.';
+
+}
+
+
+</script>
+{% include "masthead-scripts.njk" %}

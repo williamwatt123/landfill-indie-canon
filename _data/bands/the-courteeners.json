@@ -1,0 +1,54 @@
+{
+  "slug": "the-courteeners",
+  "band": "The Courteeners",
+  "logo": "/images/logos/the-courteeners.png",
+  "track": "Not Nineteen Forever",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "2006",
+  "end_year": "",
+  "label": [
+    "Polydor"
+  ],
+  "scene": [],
+  "description": "The Courteeners are a Manchester band known for sharp songwriting, anthemic choruses and lyrics rooted in everyday British life. Their music combines indie-rock energy with strong regional identity and singalong appeal.",
+  "photo": "/images/bands/the-courteeners.jpg",
+  "artwork": "/images/artwork/not-nineteen-forever.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Courteeners",
+  "discogs": "https://www.discogs.com/artist/971940-The-Courteeners",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/YC8FET-EGVM",
+  "key_tracks": [
+    "Not Nineteen Forever",
+    "Acrylic",
+    "What Took You So Long"
+  ],
+  "key_album": "St. Jude",
+  "key_album_discogs": "https://www.discogs.com/master/184781-The-Courteeners-St-Jude",
+  "similar_artists": [
+    "The View",
+    "The Pigeon Detectives",
+    "The Enemy"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Middleton, Greater Manchester, The Courteeners emerged during the late-2000s indie boom and quickly built a passionate following. Their debut album St. Jude established them as one of the leading new British guitar bands, while subsequent releases broadened their sound and commercial reach. Unlike many of their contemporaries, the band continued to grow their audience and became major festival and arena attractions.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2008, Not Nineteen Forever became The Courteeners' defining song. Its memorable chorus and nostalgic lyrics helped turn it into a staple of British indie nights and live performances.",
+  "album_commentary": "St. Jude (2008) was The Courteeners' debut album. Featuring Not Nineteen Forever, What Took You So Long? and No You Didn't, it established the band as one of the leading names of a new generation of Manchester guitar bands.",
+  "influences": [
+    "The Smiths",
+    "Oasis",
+    "The Strokes",
+    "The Jam"
+  ],
+  "album_artwork": "/images/artwork/album-st-jude.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/117156-The-Courteeners-Not-Nineteen-Forever",
+  "tags": []
+}

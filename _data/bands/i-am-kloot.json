@@ -1,0 +1,55 @@
+{
+  "slug": "i-am-kloot",
+  "band": "I Am Kloot",
+  "logo": "/images/logos/i-am-kloot.png",
+  "track": "Proof",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "1999",
+  "end_year": "2016",
+  "label": [
+    "Echo",
+    "Shepherd Moon"
+  ],
+  "scene": [],
+  "description": "I Am Kloot were a Manchester trio known for understated arrangements, poetic lyrics and John Bramwell's distinctive songwriting. Their music combined folk, rock and singer-songwriter influences with a deeply intimate approach.",
+  "photo": "/images/bands/i-am-kloot.jpg",
+  "artwork": "/images/artwork/proof.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/I_Am_Kloot",
+  "discogs": "https://www.discogs.com/artist/83086-I-Am-Kloot",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/EBTpaxvtLOA",
+  "key_tracks": [
+    "Proof",
+    "Morning Rain",
+    "From Your Favourite Sky"
+  ],
+  "key_album": "Sky at Night",
+  "key_album_discogs": "https://www.discogs.com/master/263895-I-Am-Kloot-Sky-At-Night",
+  "similar_artists": [
+    "Elbow",
+    "Doves",
+    "Cherry Ghost"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Manchester in 1999, I Am Kloot became one of the city's most respected bands through a series of acclaimed albums and a dedicated cult following. Although commercial success largely eluded them, the group's reputation steadily grew, culminating in a Mercury Prize nomination for Sky at Night, produced by Guy Garvey and Craig Potter of Elbow. Their influence and standing within British songwriting circles only increased over time.",
+  "genre": [
+    "Indie Rock",
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2003, Proof became one of I Am Kloot's most admired songs. Its understated arrangement and emotionally direct lyricism highlighted the songwriting strengths that earned the band such a devoted following.",
+  "album_commentary": "Sky at Night (2010) marked the commercial and critical peak of I Am Kloot's career. Produced by Elbow's Guy Garvey and Craig Potter, it earned a Mercury Prize nomination and introduced the band to a much wider audience.",
+  "influences": [
+    "Nick Drake",
+    "John Martyn",
+    "Bob Dylan",
+    "Leonard Cohen"
+  ],
+  "album_artwork": "/images/artwork/album-sky-at-night.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/11004311-I-Am-Kloot-Proof",
+  "tags": []
+}

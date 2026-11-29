@@ -1,0 +1,60 @@
+{
+  "slug": "goodbooks",
+  "band": "GoodBooks",
+  "logo": "/images/logos/goodbooks.png",
+  "track": "Leni",
+  "country": [
+    "England"
+  ],
+  "city": "Kent",
+  "start_year": "2005",
+  "end_year": "2009",
+  "label": [
+    "Transgressive Records"
+  ],
+  "scene": [],
+  "description": "GoodBooks were a London band whose music blended intelligent lyricism, art-rock influences and melodic indie-pop. Their songs combined literary references and ambitious songwriting with a polished, accessible sound.",
+  "photo": "/images/bands/goodbooks.png",
+  "artwork": "/images/artwork/leni.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/GoodBooks",
+  "discogs": "https://www.discogs.com/artist/501146-GoodBooks",
+  "bandcamp": "",
+  "website": "https://blog.ilovegoodbooks.com/",
+  "youtube": "https://www.youtube.com/embed/hZ3ZL5P7Rog",
+  "key_tracks": [
+    "Passchendaele",
+    "Turn It Back",
+    "The Illness"
+  ],
+  "key_album": "Control",
+  "key_album_discogs": "https://www.discogs.com/master/152944-GoodBooks-Control",
+  "similar_artists": [
+    "Foals",
+    "Late of the Pier",
+    "Does It Offend You",
+    "Yeah?"
+  ],
+  "member_projects": [
+    "The Fingerprints"
+  ],
+  "commentary": "Formed in London in 2004, GoodBooks built a strong reputation through a series of acclaimed singles released on Transgressive Records. Their debut album Control arrived in 2007 and attracted praise for its literate songwriting and ambitious scope. Despite positive reviews and growing momentum, the band split shortly afterwards, leaving behind a small but highly regarded catalogue. My good friend Philippe who runs Abstract was their number one fan, we went see them at the ICA.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2007, Leni became GoodBooks' best-known song. Inspired by the life of filmmaker Leni Riefenstahl, it combined an infectious melody with the band's trademark fascination with literary and historical themes.",
+  "album_commentary": "Control (2007) was GoodBooks' only studio album. Featuring Leni, Passchendaele and Turn It Back, it showcased the band's combination of ambitious songwriting and indie-pop accessibility.",
+  "influences": [
+    "David Bowie",
+    "Talking Heads",
+    "XTC",
+    "Radiohead"
+  ],
+  "album_artwork": "/images/artwork/album-control.jpg",
+  "confidence": "Medium",
+  "key_track_discogs": "https://www.discogs.com/release/1150520-GoodBooks-Leni-Remixes",
+  "tags": [
+    "Cult Favourite",
+    "One Album Wonder"
+  ]
+}

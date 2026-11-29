@@ -1,0 +1,63 @@
+{
+  "slug": "bloc-party",
+  "band": "Bloc Party",
+  "logo": "/images/logos/bloc-party.png",
+  "track": "Banquet",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2003",
+  "end_year": "",
+  "label": [
+    "Moshi Moshi",
+    "Wichita",
+    "V2",
+    "Atlantic"
+  ],
+  "scene": [],
+  "description": "Bloc Party combined angular guitar lines, intricate rhythms and electronic textures with Kele Okereke's distinctive vocals. Their music evolved from taut post-punk influenced indie rock into a broader sound that incorporated elements of electronic and alternative dance music.",
+  "photo": "/images/bands/bloc-party.jpg",
+  "artwork": "/images/artwork/banquet.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bloc_Party",
+  "discogs": "https://www.discogs.com/artist/217235-Bloc-Party",
+  "bandcamp": "",
+  "website": "https://www.blocparty.com/",
+  "youtube": "https://www.youtube.com/embed/vdkmhquF60o",
+  "key_tracks": [
+    "Banquet",
+    "Helicopter",
+    "This Modern Love"
+  ],
+  "key_album": "Silent Alarm",
+  "key_album_discogs": "https://www.discogs.com/master/1730653-Bloc-Party-Silent-Alarm",
+  "similar_artists": [
+    "Franz Ferdinand",
+    "Editors",
+    "Maxïmo Park"
+  ],
+  "member_projects": [
+    "Kele (solo)"
+  ],
+  "commentary": "Formed by Kele Okereke and Russell Lissack after meeting at Reading Festival, Bloc Party gained early attention when demos reached BBC Radio 1's Steve Lamacq and Franz Ferdinand's Alex Kapranos. Their debut album Silent Alarm earned widespread critical acclaim, a Mercury Prize nomination and established the band internationally. While later albums saw them experiment increasingly with electronic music, lineup changes and periods of hiatus followed before the group rebuilt around Okereke and Lissack and continued releasing new music.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk",
+    "Indietronica"
+  ],
+  "track_commentary": "Released in 2005, Banquet became one of Bloc Party's signature songs. Its sharp guitar riff, urgent rhythm and explosive chorus made it a fixture of indie club nights and helped introduce the band to a wider audience.",
+  "album_commentary": "Silent Alarm (2005) was Bloc Party's debut album. It reached No. 3 in the UK Albums Chart, received a Mercury Prize nomination and won NME Album of the Year. Featuring Banquet, Helicopter and So Here We Are, it remains the band's best-known and most celebrated release.",
+  "influences": [
+    "PIL",
+    "Pixies",
+    "Mogwai",
+    "Daft Punk",
+    "Suede"
+  ],
+  "album_artwork": "/images/artwork/album-silent-alarm.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/830375-Bloc-Party-Banquet",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

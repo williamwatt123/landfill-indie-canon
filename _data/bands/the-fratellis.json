@@ -1,0 +1,58 @@
+{
+  "slug": "the-fratellis",
+  "band": "The Fratellis",
+  "logo": "/images/logos/the-fratellis.png",
+  "track": "Chelsea Dagger",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Glasgow",
+  "start_year": "2005",
+  "end_year": "",
+  "label": [
+    "Island Records"
+  ],
+  "scene": [
+    "Landfill Indie"
+  ],
+  "description": "The Fratellis are a Scottish band known for swaggering guitar riffs, singalong choruses and a playful approach to songwriting. Their music combines glam-rock influences, pub-rock energy and infectious hooks.",
+  "photo": "/images/bands/the-fratellis.jpg",
+  "artwork": "/images/artwork/chelsea-dagger.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Fratellis",
+  "discogs": "https://www.discogs.com/artist/472288-The-Fratellis",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/sEXHeTcxQy4",
+  "key_tracks": [
+    "Chelsea Dagger",
+    "Henrietta",
+    "Whistle for the Choir"
+  ],
+  "key_album": "Costello Music",
+  "key_album_discogs": "https://www.discogs.com/master/95659-The-Fratellis-Costello-Music",
+  "similar_artists": [
+    "The View",
+    "The Pigeon Detectives",
+    "The Wombats"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Glasgow in 2005, The Fratellis achieved rapid success with their debut album Costello Music, which produced a string of hit singles and became one of the best-selling British debuts of the decade. Their songs became fixtures of indie clubs and sporting events, helping the band build a large international audience. Following a hiatus, they returned with new material and have continued to tour and record.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2006, Chelsea Dagger became The Fratellis' signature song and one of the defining indie anthems of the decade. Its unforgettable chorus ensured lasting popularity far beyond the band's original audience.",
+  "album_commentary": "Costello Music (2006) was The Fratellis' debut album. Featuring Chelsea Dagger, Henrietta and Whistle for the Choir, it established the band as one of Britain's most successful guitar groups of the late 2000s.",
+  "influences": [
+    "T. Rex",
+    "Slade",
+    "David Bowie",
+    "The Faces"
+  ],
+  "album_artwork": "/images/artwork/album-costello-music.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1658802-The-Fratellis-Chelsea-Dagger",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

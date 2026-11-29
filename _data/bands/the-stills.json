@@ -1,0 +1,57 @@
+{
+  "slug": "the-stills",
+  "band": "The Stills",
+  "logo": "/images/logos/the-stills.png",
+  "track": "Still in Love Song",
+  "country": [
+    "Canada"
+  ],
+  "city": "Montreal",
+  "start_year": "2000",
+  "end_year": "2011",
+  "label": [
+    "Vice",
+    "Arts & Crafts"
+  ],
+  "scene": [],
+  "description": "The Stills were a Montreal band whose music combined atmospheric guitars, post-punk influences and emotionally charged songwriting. Their sound blended dark textures with strong melodies and expansive arrangements.",
+  "photo": "/images/bands/the-stills.jpg",
+  "artwork": "/images/artwork/still-in-love-song.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Stills",
+  "discogs": "https://www.discogs.com/artist/189130-The-Stills",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/FVGjHwg9QsI",
+  "key_tracks": [
+    "Still in Love Song",
+    "Lola Stars and Stripes",
+    "Changes"
+  ],
+  "key_album": "Logic Will Break Your Heart",
+  "key_album_discogs": "https://www.discogs.com/master/262335-The-Stills-Logic-Will-Break-Your-Heart",
+  "similar_artists": [
+    "Interpol",
+    "Editors",
+    "White Lies"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Montreal in the late 1990s, The Stills gained international attention during the post-punk revival through a series of critically acclaimed releases. Their debut album Logic Will Break Your Heart established them as one of Canada's most promising indie bands, while later albums expanded their sound beyond their early influences. Despite strong reviews and a dedicated following, the band never achieved major commercial success and eventually split in 2011.",
+  "genre": [
+    "Post-Punk",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2003, Still in Love Song became The Stills' signature recording. Its atmospheric guitar work and memorable melody made it one of the defining indie singles of the era.",
+  "album_commentary": "Logic Will Break Your Heart (2003) was The Stills' debut album. Featuring Still in Love Song, Lola Stars and Changes Are No Good, it established the band's reputation as one of the leading acts of the post-punk revival.",
+  "influences": [
+    "The Cure",
+    "Echo & The Bunnymen",
+    "Interpol",
+    "Joy Division"
+  ],
+  "album_artwork": "/images/artwork/album-logic-will-break-your-heart.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/152987-The-Stills-Still-In-Love-Song",
+  "tags": [
+    "Cult Favourite"
+  ]
+}

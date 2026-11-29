@@ -1,0 +1,53 @@
+{
+  "slug": "pete-and-the-pirates",
+  "band": "Pete and the Pirates",
+  "logo": "/images/logos/pete-and-the-pirates.png",
+  "track": "Mr Understanding",
+  "country": [
+    "England"
+  ],
+  "city": "Reading",
+  "start_year": "2004",
+  "end_year": "2012",
+  "label": [
+    "Stolen Recordings"
+  ],
+  "scene": [],
+  "description": "Pete and the Pirates were an English indie-rock band whose music combined melodic guitar hooks, understated vocals and a balance of lightness and melancholy. Their songs paired accessible pop songwriting with an often darker emotional undercurrent.",
+  "photo": "/images/bands/pete-and-the-pirates.jpg",
+  "artwork": "/images/artwork/mr-understanding.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pete_and_the_Pirates",
+  "discogs": "https://www.discogs.com/artist/1154650-Pete-The-Pirates",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/14_U78314T8",
+  "key_tracks": [
+    "Mr Understanding",
+    "Come On Feet",
+    "Knots"
+  ],
+  "key_album": "Little Death",
+  "key_album_discogs": "https://www.discogs.com/master/221589-Pete-The-Pirates-Little-Death",
+  "similar_artists": [
+    "Good Shoes",
+    "Bombay Bicycle Club",
+    "The Maccabees"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Reading in 2006, Pete and the Pirates quickly became one of the most admired bands to emerge from the UK's late-2000s indie scene. Their debut album Little Death earned strong critical praise and helped establish a reputation built on thoughtful songwriting and energetic live shows. Although they never achieved major commercial success, the band developed a loyal following before splitting in 2011, with several members later forming Teleman.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2008, Mr Understanding became Pete and the Pirates' best-known song. Its infectious melody and bittersweet lyricism highlighted the qualities that made the band a favourite among indie audiences.",
+  "album_commentary": "Little Death (2008) was Pete and the Pirates' debut album. Featuring Mr Understanding, Come on Feet and Knots, it showcased the band's knack for combining catchy melodies with emotionally nuanced songwriting.",
+  "influences": [
+    "The Velvet Underground",
+    "Television",
+    "Pixies",
+    "The Clean"
+  ],
+  "album_artwork": "/images/artwork/album-little-death.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/270192-Pete-The-Pirates-Mr-Understanding",
+  "tags": []
+}

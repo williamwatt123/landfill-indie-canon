@@ -1,0 +1,58 @@
+{
+  "slug": "bombay-bicycle-club",
+  "band": "Bombay Bicycle Club",
+  "logo": "/images/logos/bombay-bicycle-club.png",
+  "track": "Always Like This",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2005",
+  "end_year": "",
+  "label": [
+    "Mmm... Records",
+    "Island Records"
+  ],
+  "scene": [],
+  "description": "Bombay Bicycle Club blended indie rock with folk, acoustic and electronic influences, continually reinventing their sound from album to album. Their music combined melodic songwriting with adventurous arrangements and a willingness to experiment beyond traditional guitar-band formulas.",
+  "photo": "/images/bands/bombay-bicycle-club.jpg",
+  "artwork": "/images/artwork/always-like-this.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombay_Bicycle_Club",
+  "discogs": "https://www.discogs.com/artist/1103990-Bombay-Bicycle-Club",
+  "bandcamp": "",
+  "website": "https://bombaybicycleclub.co.uk/",
+  "youtube": "https://www.youtube.com/embed/-QKj62RKBrM",
+  "key_tracks": [
+    "Always Like This",
+    "Shuffle",
+    "Luna"
+  ],
+  "key_album": "I Had the Blues But I Shook Them Loose",
+  "key_album_discogs": "https://www.discogs.com/master/212891-Bombay-Bicycle-Club-I-Had-The-Blues-But-I-Shook-Them-Loose",
+  "similar_artists": [
+    "Foals",
+    "Mystery Jets",
+    "Two Door Cinema Club"
+  ],
+  "member_projects": [],
+  "commentary": "Formed while still at school in North London, Bombay Bicycle Club first gained attention after winning a competition to open the 2006 V Festival. Rather than repeating a successful formula, each album explored a different musical direction, moving from youthful indie rock to acoustic folk and later incorporating electronic and world music influences. Their fourth album, So Long, See You Tomorrow, became their first UK No. 1 record in 2014. After a three-year hiatus in 2016, the band reunited in 2019 and have continued recording and touring.",
+  "genre": [
+    "Indie Rock",
+    "Indie Folk",
+    "Neo-Psychedelia"
+  ],
+  "track_commentary": "Released in 2009, Always Like This became one of Bombay Bicycle Club's signature songs. Its propulsive rhythm and instantly recognisable bassline introduced many listeners to the band and remains a staple of their live performances.",
+  "album_commentary": "Released in 2009, I Had the Blues But I Shook Them Loose was Bombay Bicycle Club's debut album. Produced by Jim Abbiss, it captured the band in the years immediately after leaving school and featured songs such as Always Like This, Dust on the Ground and Magnet. Bassist Ed Nash later described it as their most honest record, reflecting life between the ages of fourteen and eighteen.",
+  "influences": [
+    "Yo La Tengo",
+    "John Martyn",
+    "Joni Mitchell",
+    "John Coltrane",
+    "Jon Hopkins",
+    "J Dilla"
+  ],
+  "album_artwork": "/images/artwork/album-i-had-the-blues-but-i-shook-them-loose.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/2043112-Bombay-Bicycle-Club-Always-Like-This",
+  "tags": []
+}

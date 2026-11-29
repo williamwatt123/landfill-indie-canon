@@ -1,0 +1,60 @@
+{
+  "slug": "the-libertines",
+  "band": "The Libertines",
+  "logo": "/images/logos/the-libertines.png",
+  "track": "Time for Heroes",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "1997",
+  "end_year": "",
+  "label": [
+    "Rough Trade"
+  ],
+  "scene": [],
+  "description": "The Libertines were a London band whose music combined ragged guitar rock, poetic lyrics and a romantic vision of British life. Their sound blended punk energy, garage-rock immediacy and a unique songwriting partnership between Pete Doherty and Carl Barât.",
+  "photo": "/images/bands/the-libertines.jpg",
+  "artwork": "/images/artwork/time-for-heroes.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Libertines",
+  "discogs": "https://www.discogs.com/artist/85010-The-Libertines",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/HAusT_Yl1gE",
+  "key_tracks": [
+    "Time for Heroes",
+    "Don't Look Back Into The Sun",
+    "What a Waster"
+  ],
+  "key_album": "Up the Bracket",
+  "key_album_discogs": "https://www.discogs.com/master/12342-The-Libertines-Up-The-Bracket",
+  "similar_artists": [
+    "Babyshambles",
+    "Dirty Pretty Things",
+    "Dogs"
+  ],
+  "member_projects": [
+    "Babyshambles",
+    "Dirty Pretty Things"
+  ],
+  "commentary": "Formed in London in the late 1990s, The Libertines became one of the most influential British guitar bands of their generation through their chaotic chemistry and intensely devoted fanbase. Their debut album Up the Bracket established a distinctive musical identity, while the turbulent relationship between Doherty and Barât became central to the band's story. Despite a short initial lifespan, their influence extended far beyond their two original studio albums and helped shape the direction of British indie music throughout the 2000s.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2003, Time for Heroes became one of The Libertines' defining songs. Inspired by the atmosphere surrounding political protests and youth culture in Britain, it captured the energy, idealism and urgency that made the band unique.",
+  "album_commentary": "Up the Bracket (2002) was The Libertines' debut album. Produced by Mick Jones of The Clash, it featured Time for Heroes, Up the Bracket and Boys in the Band, establishing the group as one of the most exciting new bands in British music.",
+  "influences": [
+    "The Clash",
+    "The Smiths",
+    "The Kinks",
+    "The Velvet Underground"
+  ],
+  "album_artwork": "/images/artwork/album-up-the-bracket.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/55175-The-Libertines-Time-For-Heroes",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

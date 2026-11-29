@@ -1,0 +1,64 @@
+{
+  "slug": "art-brut",
+  "band": "Art Brut",
+  "logo": "/images/logos/art-brut.jpg",
+  "track": "Emily Kane",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2003",
+  "end_year": "",
+  "label": [
+    "Fierce Panda",
+    "Mute",
+    "Cooking Vinyl",
+    "Alcopop!"
+  ],
+  "scene": [],
+  "description": "Art Brut are a London indie-rock band known for Eddie Argos' spoken-word vocal style, self-referential lyrics and energetic guitar-driven songs. Their music combines elements of indie rock, art punk and post-punk with humour, storytelling and a celebration of everyday life.",
+  "photo": "/images/bands/art-brut.jpg",
+  "artwork": "/images/artwork/emily-kane.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Art_Brut",
+  "discogs": "https://www.discogs.com/artist/255294-Art-Brut",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/lOgGEtPgreQ",
+  "key_tracks": [
+    "Emily Kane",
+    "Formed A Band",
+    "Good Weekend"
+  ],
+  "key_album": "Bang Bang Rock & Roll",
+  "key_album_discogs": "https://www.discogs.com/master/44235-Art-Brut-Bang-Bang-Rock-Roll",
+  "similar_artists": [
+    "The Rakes",
+    "Franz Ferdinand",
+    "Bloc Party"
+  ],
+  "member_projects": [
+    "Art Brut vs Satan"
+  ],
+  "commentary": "Formed in London in 2003, Art Brut emerged as one of the most distinctive bands of the mid-2000s indie boom through Eddie Argos' spoken-word delivery and self-aware lyrics about music, relationships and everyday life. Their debut album Bang Bang Rock & Roll earned widespread critical acclaim, including a placing in Pitchfork's Albums of the Year list for 2005, and helped the band develop an unexpectedly strong following in the United States. Although later albums never matched the impact of their debut, Art Brut remained active, surviving lineup changes and a lengthy hiatus during which Argos recovered from a life-threatening illness, before returning with new music and continuing their cult career.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk",
+    "Garage Rock",
+    "Power Pop"
+  ],
+  "track_commentary": "Released in 2005, Emily Kane became one of Art Brut's best-known songs. Combining Eddie Argos' distinctive spoken-word delivery with a heartfelt tale of unrequited love, it balances humour, self-awareness and genuine emotion in a way that became characteristic of the band.",
+  "album_commentary": "Bang Bang Rock & Roll (2005) was Art Brut's debut album. Featuring Formed A Band, Emily Kane and My Little Brother, it helped establish the band as one of the most distinctive acts of the mid-2000s UK indie scene and remains their best-known release.",
+  "influences": [
+    "The Fall",
+    "Wire",
+    "Talking Heads",
+    "David Bowie",
+    "Buzzcocks"
+  ],
+  "album_artwork": "/images/artwork/album-bang-bang-rock-roll.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/15508274-Art-Brut-Emily-Kane",
+  "tags": [
+    "Cult Favourite"
+  ]
+}

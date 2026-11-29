@@ -1,0 +1,57 @@
+{
+  "slug": "the-rifles",
+  "band": "The Rifles",
+  "logo": "/images/logos/the-rifles.png",
+  "track": "Local Boy",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2004",
+  "end_year": "",
+  "label": [
+    "Red Ink",
+    "679"
+  ],
+  "scene": [],
+  "description": "The Rifles are a London band known for punchy guitar songs, strong melodies and an affection for classic British mod and indie-rock traditions. Their music combines energetic hooks with anthemic songwriting.",
+  "photo": "/images/bands/the-rifles.jpg",
+  "artwork": "/images/artwork/local-boy.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Rifles",
+  "discogs": "https://www.discogs.com/artist/567301-The-Rifles",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/DsLIlB4Dr-Q",
+  "key_tracks": [
+    "Local Boy",
+    "Peace & Quiet",
+    "Repeat Offender"
+  ],
+  "key_album": "No Love Lost",
+  "key_album_discogs": "https://www.discogs.com/master/105641-The-Rifles-No-Love-Lost",
+  "similar_artists": [
+    "The Cribs",
+    "The Enemy",
+    "Hard-Fi"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Chingford, East London, The Rifles emerged during the mid-2000s indie revival and quickly developed a strong grassroots following. Their debut album No Love Lost introduced the band's blend of mod influences and modern indie rock, while later releases helped them maintain a loyal audience even as many contemporaries faded away. The band remain active and continue to record and perform.",
+  "genre": [
+    "Indie Rock",
+    "Power Pop"
+  ],
+  "track_commentary": "Released in 2006, Local Boy became The Rifles' breakthrough single. Its catchy melody and celebration of local identity made it a favourite among fans and an ideal introduction to the band.",
+  "album_commentary": "No Love Lost (2006) was The Rifles' debut album. Featuring Local Boy, Repeated Offender and Peace & Quiet, it established the group's mod-influenced guitar sound and helped launch a long-lasting career.",
+  "influences": [
+    "The Jam",
+    "Oasis",
+    "The Clash",
+    "Small Faces"
+  ],
+  "album_artwork": "/images/artwork/album-no-love-lost.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/105638-The-Rifles-Local-Boy",
+  "tags": [
+    "Cult Favourite"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "franz-ferdinand",
+  "band": "Franz Ferdinand",
+  "logo": "/images/logos/franz-ferdinand.png",
+  "track": "Matinée",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Glasgow",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Domino"
+  ],
+  "scene": [],
+  "description": "Franz Ferdinand are a Glasgow band known for sharp guitar riffs, danceable rhythms and stylish songwriting. Their music helped bridge the gap between indie rock and the dancefloor, becoming a defining sound of the mid-2000s.",
+  "photo": "/images/bands/franz-ferdinand.jpg",
+  "artwork": "/images/artwork/matinee.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Franz_Ferdinand_(band)",
+  "discogs": "https://www.discogs.com/artist/170994-Franz-Ferdinand",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/cKyG1dRoDlA",
+  "key_tracks": [
+    "Matinée",
+    "Take Me Out",
+    "Michael"
+  ],
+  "key_album": "Franz Ferdinand",
+  "key_album_discogs": "https://www.discogs.com/master/4334-Franz-Ferdinand-Franz-Ferdinand",
+  "similar_artists": [
+    "Bloc Party",
+    "The Futureheads",
+    "Maxïmo Park"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Glasgow in 2002, Franz Ferdinand became one of the most successful bands of the post-punk revival through a run of acclaimed singles and a hugely successful debut album. Songs such as Take Me Out, The Dark of the Matinée and Michael helped establish an international following, while later albums expanded their sound without abandoning their core identity. The band have remained active through lineup changes and continued experimentation.",
+  "genre": [
+    "Indie Rock",
+    "Dance-Punk",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2004, Matinée became one of Franz Ferdinand's signature songs. Its restless groove, clever lyrics and instantly recognisable guitar work exemplified the qualities that made the band one of the era's most celebrated acts.",
+  "album_commentary": "Franz Ferdinand (2004) was the band's debut album. Featuring Take Me Out, Matinée and Michael, it won the Mercury Music Prize and established the group as one of the leading bands of the post-punk revival.",
+  "influences": [
+    "Gang of Four",
+    "David Bowie",
+    "Sparks",
+    "Franz Kafka-inspired art pop"
+  ],
+  "album_artwork": "/images/artwork/album-franz-ferdinand.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/2152313-Franz-Ferdinand-The-Dark-Of-The-Matinee",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

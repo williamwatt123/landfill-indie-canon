@@ -1,0 +1,59 @@
+{
+  "slug": "kaiser-chiefs",
+  "band": "Kaiser Chiefs",
+  "logo": "/images/logos/kaiser-chiefs.png",
+  "track": "Ruby",
+  "country": [
+    "England"
+  ],
+  "city": "Leeds",
+  "start_year": "2000",
+  "end_year": "",
+  "label": [
+    "B-Unique Records",
+    "Polydor"
+  ],
+  "scene": [
+    "Landfill Indie"
+  ],
+  "description": "Kaiser Chiefs are a Leeds band known for sharp hooks, witty lyrics and highly energetic songwriting. Their music combines indie rock, post-punk influences and singalong choruses with a distinctly British sensibility.",
+  "photo": "/images/bands/kaiser-chiefs.jpg",
+  "artwork": "/images/artwork/ruby.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kaiser_Chiefs",
+  "discogs": "https://www.discogs.com/artist/289775-Kaiser-Chiefs",
+  "bandcamp": "",
+  "website": "https://www.kaiserchiefs.com/",
+  "youtube": "https://www.youtube.com/embed/qObzgUfCl28",
+  "key_tracks": [
+    "Ruby",
+    "I Predict a Riot",
+    "Everyday I Love You Less and Less"
+  ],
+  "key_album": "Yours Truly, Angry Mob",
+  "key_album_discogs": "https://www.discogs.com/master/95676-Kaiser-Chiefs-Yours-Truly-Angry-Mob",
+  "similar_artists": [
+    "The Fratellis",
+    "The Cribs",
+    "Hard-Fi"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Leeds in 2000 under the name Parva, the band reinvented themselves as Kaiser Chiefs before emerging as one of the biggest success stories of the mid-2000s indie boom. Their debut album Employment established them internationally, while Yours Truly, Angry Mob produced some of their biggest hits. Although later albums explored different directions, the band remained a popular live attraction and one of Britain's most recognisable guitar groups.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2007, Ruby became Kaiser Chiefs' first UK No. 1 single and one of the defining indie anthems of the decade. Its irresistible chorus helped cement the band's mainstream success.",
+  "album_commentary": "Yours Truly, Angry Mob (2007) was Kaiser Chiefs' second album. Featuring Ruby, Everything Is Average Nowadays and The Angry Mob, it debuted at No. 1 in the UK and became one of the band's most successful releases.",
+  "influences": [
+    "Blur",
+    "XTC",
+    "Madness",
+    "David Bowie"
+  ],
+  "album_artwork": "/images/artwork/album-yours-truly-angry-mob.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/3084599-Kaiser-Chiefs-Ruby-Jakob-Carrison-Remixes",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

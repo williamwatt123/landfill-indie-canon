@@ -1,0 +1,54 @@
+{
+  "slug": "maximo-park",
+  "band": "Maxïmo Park",
+  "logo": "/images/logos/maximo-park.png",
+  "track": "Apply Some Pressure",
+  "country": [
+    "England"
+  ],
+  "city": "Newcastle upon Tyne",
+  "start_year": "2000",
+  "end_year": "",
+  "label": [
+    "Warp Records"
+  ],
+  "scene": [],
+  "description": "Maxïmo Park are a Newcastle band known for angular guitars, intelligent lyrics and Paul Smith's distinctive vocal delivery. Their music combines post-punk influences with energetic songwriting and sharp pop instincts.",
+  "photo": "/images/bands/max-mo-park.jpg",
+  "artwork": "/images/artwork/apply-some-pressure.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Max%C3%AFmo_Park",
+  "discogs": "https://www.discogs.com/artist/384412-Maxïmo-Park",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/-Ue193sAcrE",
+  "key_tracks": [
+    "Apply Some Pressure",
+    "Graffiti",
+    "Books from Boxes"
+  ],
+  "key_album": "A Certain Trigger",
+  "key_album_discogs": "https://www.discogs.com/master/33922-Max%C3%AFmo-Park-A-Certain-Trigger",
+  "similar_artists": [
+    "Bloc Party",
+    "Franz Ferdinand",
+    "Editors"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Newcastle in 2000, Maxïmo Park became one of the leading bands of the post-punk revival through a run of acclaimed singles and energetic live performances. Their debut album A Certain Trigger earned a Mercury Prize nomination and established them nationally, while subsequent albums demonstrated a willingness to evolve beyond their early sound. The band have remained active and continue to release music.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2005, Apply Some Pressure became Maxïmo Park's breakthrough single. Its urgent energy, memorable chorus and instantly recognisable guitar riff helped establish the band as one of the standout acts of the era.",
+  "album_commentary": "A Certain Trigger (2005) was Maxïmo Park's debut album. Featuring Apply Some Pressure, Graffiti and Going Missing, it received a Mercury Prize nomination and established the group as one of the leading bands of the post-punk revival.",
+  "influences": [
+    "XTC",
+    "Wire",
+    "The Smiths",
+    "Gang of Four"
+  ],
+  "album_artwork": "/images/artwork/album-a-certain-trigger.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/9370239-Max%C3%AFmo-Park-Apply-Some-Pressure",
+  "tags": []
+}

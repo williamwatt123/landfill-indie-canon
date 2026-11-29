@@ -1,0 +1,56 @@
+{
+  "slug": "the-walkmen",
+  "band": "The Walkmen",
+  "logo": "/images/logos/the-walkmen.png",
+  "track": "Little House of Savages",
+  "country": [
+    "USA"
+  ],
+  "city": "New York City",
+  "start_year": "2000",
+  "end_year": "2013",
+  "label": [
+    "Record Collection"
+  ],
+  "scene": [],
+  "description": "The Walkmen were a New York band known for atmospheric guitars, emotional songwriting and Hamilton Leithauser's distinctive vocals. Their music combined post-punk influences with a timeless, often nostalgic approach to rock music.",
+  "photo": "/images/bands/the-walkmen.jpg",
+  "artwork": "/images/artwork/little-house-of-savages.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Walkmen",
+  "discogs": "https://www.discogs.com/artist/138073-The-Walkmen",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/T5rZ_uEtV70",
+  "key_tracks": [
+    "Little House of Savages",
+    "The Rat",
+    "In the New Year"
+  ],
+  "key_album": "Bows + Arrows",
+  "key_album_discogs": "https://www.discogs.com/master/117233-The-Walkmen-Bows-Arrows",
+  "similar_artists": [
+    "Interpol",
+    "The National",
+    "The Stills"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in New York from the remnants of several local bands, The Walkmen became one of the most respected American indie groups of the 2000s. Their breakthrough arrived with Bows + Arrows, which established them beyond the New York scene and attracted widespread critical acclaim. Across a series of increasingly ambitious albums they developed a reputation for consistency and artistic integrity before entering an indefinite hiatus in 2013.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2004, Little House of Savages became one of The Walkmen's defining songs. Its relentless energy and distinctive percussion showcased the band's ability to balance raw intensity with memorable songwriting.",
+  "album_commentary": "Bows + Arrows (2004) was The Walkmen's breakthrough album. Featuring Little House of Savages and The Rat, it established the band as one of the leading American indie-rock acts of the decade and remains their most celebrated release.",
+  "influences": [
+    "Television",
+    "The Velvet Underground",
+    "Talking Heads",
+    "Bob Dylan"
+  ],
+  "album_artwork": "/images/artwork/album-bows-arrows.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1630216-The-Walkmen-Little-House-Of-Savages",
+  "tags": [
+    "Cult Favourite"
+  ]
+}

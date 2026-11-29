@@ -1,0 +1,53 @@
+{
+  "slug": "captain",
+  "band": "Captain",
+  "logo": "/images/logos/captain.png",
+  "track": "Glorious",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2004",
+  "end_year": "2008",
+  "label": [
+    "EMI"
+  ],
+  "scene": [],
+  "description": "Captain blended melodic indie-pop with orchestral arrangements, layered harmonies and classic songwriting influences. Their music combined the accessibility of guitar pop with a grander, more cinematic approach to arrangement.",
+  "photo": "/images/bands/captain.jpg",
+  "artwork": "/images/artwork/glorious.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Captain_(band)",
+  "discogs": "https://www.discogs.com/artist/119009-Captain-Beefheart",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/bOjBXArU33M",
+  "key_tracks": [
+    "Glorious",
+    "Broke",
+    "Frontline"
+  ],
+  "key_album": "This Is Hazelville",
+  "key_album_discogs": "https://www.discogs.com/master/153174-Captain-This-Is-Hazelville",
+  "similar_artists": [
+    "Guillemots",
+    "Elbow",
+    "The Magic Numbers"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London in 2004, Captain quickly attracted attention during the mid-2000s indie boom through their ambitious songwriting and expansive sound. Their debut album This Is Hazelville produced a number of well-received singles, including Glorious and Broke, earning favourable reviews and extensive radio support. Despite early promise, the group struggled to build commercial momentum and disbanded in 2008 after releasing a second album that remained largely unreleased at the time.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2006, Glorious became Captain's best-known song. With its soaring melody, rich instrumentation and uplifting chorus, it perfectly captured the band's ambitious approach to melodic indie-pop.",
+  "album_commentary": "This Is Hazelville (2006) was Captain's debut album. Featuring Glorious, Broke and Frontline, it showcased the band's orchestral indie-pop sound and earned praise for its strong melodies and polished arrangements during the height of the UK's mid-2000s guitar-band boom.",
+  "influences": [
+    "Elton John",
+    "Electric Light Orchestra",
+    "The Beach Boys",
+    "David Bowie"
+  ],
+  "album_artwork": "/images/artwork/album-this-is-hazelville.jpg",
+  "confidence": "Medium",
+  "key_track_discogs": "https://www.discogs.com/release/3999796-Captain-Glorious",
+  "tags": []
+}

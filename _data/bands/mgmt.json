@@ -1,0 +1,54 @@
+{
+  "slug": "mgmt",
+  "band": "MGMT",
+  "logo": "/images/logos/mgmt.png",
+  "track": "Kids",
+  "country": [
+    "USA"
+  ],
+  "city": "Middletown, Connecticut",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Columbia"
+  ],
+  "scene": [],
+  "description": "MGMT are an American duo whose music combines psychedelic pop, electronic experimentation and infectious melodies. Their songs often balance accessible hooks with a playful and unpredictable creative approach.",
+  "photo": "/images/bands/mgmt.jpg",
+  "artwork": "/images/artwork/kids.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/MGMT",
+  "discogs": "https://www.discogs.com/artist/985480-MGMT",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/fe4EK4HSPkI",
+  "key_tracks": [
+    "Kids",
+    "Time to Pretend",
+    "Electric Feel"
+  ],
+  "key_album": "Oracular Spectacular",
+  "key_album_discogs": "https://www.discogs.com/master/26303-MGMT-Oracular-Spectacular",
+  "similar_artists": [
+    "Empire of the Sun",
+    "Passion Pit",
+    "Neon Indian"
+  ],
+  "member_projects": [],
+  "commentary": "Formed by Ben Goldwasser and Andrew VanWyngarden while studying at university, MGMT achieved international success with their debut album Oracular Spectacular. Singles such as Kids, Time to Pretend and Electric Feel became defining tracks of the late 2000s and introduced the duo to a global audience. Rather than repeat that formula, MGMT spent much of their subsequent career pursuing increasingly experimental musical directions.",
+  "genre": [
+    "Neo-Psychedelia",
+    "Indietronica"
+  ],
+  "track_commentary": "Released in 2008, Kids became MGMT's signature song and one of the defining indie-pop tracks of its era. Its euphoric synth line and irresistible melody helped turn the duo into international stars.",
+  "album_commentary": "Oracular Spectacular (2007) was MGMT's debut album. Featuring Kids, Electric Feel and Time to Pretend, it became one of the most successful indie releases of the decade and established the duo's international reputation.",
+  "influences": [
+    "David Bowie",
+    "Flaming Lips",
+    "Prince",
+    "Brian Eno"
+  ],
+  "album_artwork": "/images/artwork/album-oracular-spectacular.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/26525-MGMT-Kids",
+  "tags": []
+}

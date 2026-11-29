@@ -1,0 +1,54 @@
+{
+  "slug": "the-view",
+  "band": "The View",
+  "logo": "/images/logos/the-view.png",
+  "track": "Superstar Tradesman",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Dundee",
+  "start_year": "2005",
+  "end_year": "",
+  "label": [
+    "1965 Records"
+  ],
+  "scene": [],
+  "description": "The View were a Scottish band known for energetic guitar songs, strong melodies and lyrics rooted in everyday life. Their music combined indie-rock immediacy with influences from punk, folk and classic British guitar music.",
+  "photo": "/images/bands/the-view.jpg",
+  "artwork": "/images/artwork/superstar-tradesman.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_View_(band)",
+  "discogs": "https://www.discogs.com/artist/669093-The-View-2",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/idz_8QxUJtw",
+  "key_tracks": [
+    "Superstar Tradesman",
+    "Same Jeans",
+    "Wasted Little DJs"
+  ],
+  "key_album": "Hats Off to the Buskers",
+  "key_album_discogs": "https://www.discogs.com/master/114735-The-View-Hats-Off-To-The-Buskers",
+  "similar_artists": [
+    "The Fratellis",
+    "The Pigeon Detectives",
+    "The Courteeners"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Dundee in the early 2000s, The View became one of the biggest success stories of the Scottish indie scene. Their debut album Hats Off to the Buskers reached No. 1 in the UK and established them as one of the leading bands of the late-2000s guitar revival. Although later releases explored broader musical territory, they remained popular live performers and retained a loyal fanbase.",
+  "genre": [
+    "Indie Rock",
+    "Power Pop"
+  ],
+  "track_commentary": "Released in 2007, Superstar Tradesman became one of The View's defining songs. Its catchy melody and youthful energy helped establish the band as one of Scotland's most exciting new acts.",
+  "album_commentary": "Hats Off to the Buskers (2007) was The View's debut album. Featuring Superstar Tradesman, Same Jeans and Wasted Little DJs, it topped the UK Albums Chart and introduced the band's energetic blend of indie rock and storytelling.",
+  "influences": [
+    "The Libertines",
+    "The Clash",
+    "The Undertones",
+    "The Jam"
+  ],
+  "album_artwork": "/images/artwork/album-hats-off-to-the-buskers.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/16202450-The-View-Superstar-Tradesman",
+  "tags": []
+}

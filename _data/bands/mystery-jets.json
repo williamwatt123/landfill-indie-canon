@@ -1,0 +1,53 @@
+{
+  "slug": "mystery-jets",
+  "band": "Mystery Jets",
+  "logo": "/images/logos/mystery-jets.png",
+  "track": "Two Doors Down",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2003",
+  "end_year": "",
+  "label": [
+    "679"
+  ],
+  "scene": [],
+  "description": "Mystery Jets are an English band known for inventive songwriting, colourful arrangements and a willingness to experiment across different styles. Their music has drawn from indie rock, psychedelia, folk and electronic influences while retaining a strong pop sensibility.",
+  "photo": "/images/bands/mystery-jets.jpg",
+  "artwork": "/images/artwork/two-doors-down.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mystery_Jets",
+  "discogs": "https://www.discogs.com/artist/337145-Mystery-Jets",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/K2Dl3VQ2K2U",
+  "key_tracks": [
+    "Two Doors Down",
+    "Young Love",
+    "You Can't Fool Me Dennis"
+  ],
+  "key_album": "Twenty One",
+  "key_album_discogs": "https://www.discogs.com/master/152805-Mystery-Jets-Twenty-One",
+  "similar_artists": [
+    "Bombay Bicycle Club",
+    "The Maccabees",
+    "Foals"
+  ],
+  "member_projects": [],
+  "commentary": "Formed on Eel Pie Island in west London, Mystery Jets built a reputation as one of the most inventive bands of the mid-2000s indie scene. Their breakthrough came with Twenty One, which produced several successful singles and expanded their audience considerably. Over the following years the band continued to reinvent their sound while maintaining a loyal following and a reputation for adventurous songwriting.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2008, Two Doors Down became Mystery Jets' biggest hit and most recognisable song. Its infectious melody and classic pop influences helped introduce the band to a wider audience.",
+  "album_commentary": "Twenty One (2008) was Mystery Jets' third album and commercial breakthrough. Featuring Two Doors Down, Young Love and Half in Love with Elizabeth, it combined polished pop songwriting with the band's characteristically inventive approach.",
+  "influences": [
+    "David Bowie",
+    "Syd Barrett",
+    "XTC",
+    "Talking Heads"
+  ],
+  "album_artwork": "/images/artwork/album-twenty-one.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/3462979-Mystery-Jets-Two-Doors-Down",
+  "tags": []
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "lcd-soundsystem",
+  "band": "LCD Soundsystem",
+  "logo": "/images/logos/lcd-soundsystem.png",
+  "track": "All My Friends",
+  "country": [
+    "USA"
+  ],
+  "city": "New York City",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "DFA",
+    "Parlophone"
+  ],
+  "scene": [],
+  "description": "LCD Soundsystem are an American project led by James Murphy that combines dance music, post-punk influences and sharp observational songwriting. Their music balances club rhythms, electronic experimentation and emotional depth.",
+  "photo": "/images/bands/lcd-soundsystem.jpg",
+  "artwork": "/images/artwork/all-my-friends.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/LCD_Soundsystem",
+  "discogs": "https://www.discogs.com/artist/38948-LCD-Soundsystem",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/aygY5OqMuKE",
+  "key_tracks": [
+    "All My Friends",
+    "Daft Punk Is Playing at My House",
+    "Someone Great"
+  ],
+  "key_album": "Sound of Silver",
+  "key_album_discogs": "https://www.discogs.com/master/42446-LCD-Soundsystem-Sound-Of-Silver",
+  "similar_artists": [
+    "Hot Chip",
+    "The Rapture",
+    "Cut Copy"
+  ],
+  "member_projects": [
+    "James Murphy (solo)"
+  ],
+  "commentary": "Created by James Murphy in New York in 2002, LCD Soundsystem became one of the defining acts of the 2000s indie-dance movement. Through a series of acclaimed albums, Murphy successfully bridged the worlds of electronic music and indie rock. The group's farewell concert at Madison Square Garden in 2011 became legendary, but the project returned in 2016 with renewed creative energy and continued critical success.",
+  "genre": [
+    "Dance-Punk",
+    "Indietronica",
+    "Electropop"
+  ],
+  "track_commentary": "Released in 2007, All My Friends is widely regarded as LCD Soundsystem's defining song. Built around a hypnotic piano motif and an emotional reflection on ageing and friendship, it became one of the most acclaimed tracks of the decade.",
+  "album_commentary": "Sound of Silver (2007) was LCD Soundsystem's second album. Featuring All My Friends, North American Scum and Someone Great, it established James Murphy as one of the most important voices in modern electronic music and remains the project's most celebrated release.",
+  "influences": [
+    "Talking Heads",
+    "David Bowie",
+    "Kraftwerk",
+    "Brian Eno"
+  ],
+  "album_artwork": "/images/artwork/album-sound-of-silver.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/71415-LCD-Soundsystem-All-My-Friends",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

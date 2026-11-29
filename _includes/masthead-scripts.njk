@@ -1,0 +1,59 @@
+<script>
+
+document.getElementById('current-date')
+  .textContent =
+    new Date().toLocaleDateString(
+      'en-GB',
+      {
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric'
+      }
+    );
+
+</script>
+
+<script>
+
+const menuButton =
+  document.getElementById('menu-button');
+
+const siteMenu =
+  document.getElementById('site-menu');
+
+menuButton.addEventListener(
+  'click',
+  function () {
+
+    if (
+      siteMenu.style.display === 'block'
+    ) {
+      siteMenu.style.display = 'none';
+    } else {
+      siteMenu.style.display = 'block';
+    }
+
+  }
+);
+
+</script>
+<script>
+
+document.addEventListener(
+  'click',
+  function (event) {
+
+    if (
+      !menuButton.contains(event.target) &&
+      !siteMenu.contains(event.target)
+    ) {
+
+      siteMenu.style.display = 'none';
+
+    }
+
+  }
+);
+
+</script>

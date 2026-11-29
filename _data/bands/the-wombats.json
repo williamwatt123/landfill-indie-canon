@@ -1,0 +1,58 @@
+{
+  "slug": "the-wombats",
+  "band": "The Wombats",
+  "logo": "/images/logos/the-wombats.png",
+  "track": "Let's Dance to Joy Division",
+  "country": [
+    "England"
+  ],
+  "city": "Liverpool",
+  "start_year": "2003",
+  "end_year": "",
+  "label": [
+    "14th Floor",
+    "Warner Bros. Records"
+  ],
+  "scene": [
+    "Landfill Indie"
+  ],
+  "description": "The Wombats are a Liverpool band known for witty lyrics, infectious melodies and upbeat indie-pop songwriting. Their music combines sharp observations of modern life with energetic hooks and danceable rhythms.",
+  "photo": "/images/bands/the-wombats.jpg",
+  "artwork": "/images/artwork/lets-dance-to-joy-division.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Wombats",
+  "discogs": "https://www.discogs.com/artist/793943-The-Wombats",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/ayuooyWPEUc",
+  "key_tracks": [
+    "Let's Dance to Joy Division",
+    "Kill the Director",
+    "Moving to New York"
+  ],
+  "key_album": "A Guide to Love, Loss & Desperation",
+  "key_album_discogs": "https://www.discogs.com/master/219001-The-Wombats-A-Guide-To-Love-Loss-Desperation",
+  "similar_artists": [
+    "The Kooks",
+    "The Pigeon Detectives",
+    "The Wombats"
+  ],
+  "member_projects": [],
+  "commentary": "Formed while studying at the Liverpool Institute for Performing Arts, The Wombats broke through during the late-2000s indie boom with a string of catchy singles and high-energy live shows. Their debut album became a major success and established the group internationally, while later releases incorporated stronger electronic influences. The band have remained active and continued to attract new audiences long after many of their contemporaries faded.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2007, Let's Dance to Joy Division became The Wombats' defining song. Its contrast between upbeat music and darker lyrical themes helped turn it into an enduring indie-disco favourite.",
+  "album_commentary": "A Guide to Love, Loss & Desperation (2007) was The Wombats' debut album. Featuring Let's Dance to Joy Division, Moving to New York and Kill the Director, it established the band as one of the most popular acts of the late-2000s indie scene.",
+  "influences": [
+    "Talking Heads",
+    "The Cure",
+    "The Smiths",
+    "Pixies"
+  ],
+  "album_artwork": "/images/artwork/album-a-guide-to-love-loss-desperation.jpg",
+  "confidence": "High",
+  "key_track_discogs": "",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

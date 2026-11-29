@@ -1,0 +1,54 @@
+{
+  "slug": "dogs",
+  "band": "Dogs",
+  "logo": "/images/logos/dogs.png",
+  "track": "London Bridge",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2004",
+  "end_year": "2011",
+  "label": [
+    "Island Records"
+  ],
+  "scene": [],
+  "description": "Dogs were a London indie-rock band whose music combined pub-rock attitude, garage-rock energy and sharply observed lyrics. Their songs often reflected modern London life through a blend of humour, romance and social commentary.",
+  "photo": "/images/bands/dogs.jpg",
+  "artwork": "/images/artwork/london-bridge.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dogs_(band)",
+  "discogs": "https://www.discogs.com/artist/262774-Dogs",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/JRz3IRXPjKU",
+  "key_tracks": [
+    "London Bridge",
+    "Tarred and Feathered",
+    "Selfish Ways"
+  ],
+  "key_album": "Turn Against This Land",
+  "key_album_discogs": "https://www.discogs.com/master/170239-Dogs-Turn-Against-This-Land",
+  "similar_artists": [
+    "Dirty Pretty Things",
+    "The Rakes",
+    "The Paddingtons"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London in 2000, Dogs spent several years building a reputation on the capital's live circuit before securing wider attention during the mid-2000s guitar-band boom. Their debut album Turn Against This Land earned praise for its vivid storytelling and raw energy, establishing the group as cult favourites within the period's indie scene. Although they never achieved major commercial success, the band developed a loyal following before eventually disbanding.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2005, London Bridge became one of Dogs' signature songs. Its sharp observations, energetic delivery and vivid sense of place reflected many of the qualities that made the band stand out from their contemporaries.",
+  "album_commentary": "Turn Against This Land (2005) was Dogs' debut album. Featuring London Bridge, Selfish Ways and Tuned to a Different Station, it captured the band's blend of London storytelling, garage-rock energy and classic British songwriting.",
+  "influences": [
+    "The Clash",
+    "The Jam",
+    "The Libertines",
+    "The Kinks"
+  ],
+  "album_artwork": "/images/artwork/album-turn-against-this-land.jpg",
+  "confidence": "Medium",
+  "key_track_discogs": "https://www.discogs.com/release/5956299-Dogs-London-Bridge",
+  "tags": []
+}

@@ -1,0 +1,50 @@
+<div class="global-nav">
+
+  <div class="menu-container">
+
+    <button
+      id="menu-button"
+      class="menu-button">
+
+      ☰
+
+    </button>
+
+    <div
+      id="site-menu"
+      class="site-menu">
+
+      {% if currentPage != "archive" %}
+        <a href="/archive/">Archive</a>
+      {% endif %}
+
+      {% if currentPage != "about" %}
+        <a href="/about/">About</a>
+      {% endif %}
+
+      {% if currentPage != "links" %}
+        <a href="/links/">Links & References</a>
+      {% endif %}
+
+      {% if currentPage != "feedback" %}
+        <a href="/feedback/">Feedback</a>
+      {% endif %}
+
+    </div>
+
+  </div>
+
+  <div class="global-title">
+    The Indiepop Pages -
+    <span id="current-date"></span>
+  </div>
+
+  <a href="/" class="home-dolphin">
+    <img
+      src="/images/site/dolphins.png"
+      alt="Home">
+  </a>
+
+</div>
+
+<div class="masthead-rule"></div>

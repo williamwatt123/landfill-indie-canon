@@ -1,0 +1,55 @@
+{
+  "slug": "the-subways",
+  "band": "The Subways",
+  "logo": "/images/logos/the-subways.png",
+  "track": "Oh Yeah",
+  "country": [
+    "England"
+  ],
+  "city": "Welwyn Garden City",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Warner Bros. Records",
+    "Infectious Records"
+  ],
+  "scene": [],
+  "description": "The Subways are an English rock band known for energetic guitar-driven songs, youthful enthusiasm and explosive live performances. Their music combines garage-rock riffs, punk influences and highly memorable choruses.",
+  "photo": "/images/bands/the-subways.jpg",
+  "artwork": "/images/artwork/oh-yeah.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Subways",
+  "discogs": "https://www.discogs.com/artist/366150-The-Subways",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/nkJZptg-iac",
+  "key_tracks": [
+    "Oh Yeah",
+    "Rock & Roll Queen",
+    "With You"
+  ],
+  "key_album": "Young for Eternity",
+  "key_album_discogs": "https://www.discogs.com/master/155845-The-Subways-Young-For-Eternity",
+  "similar_artists": [
+    "The Paddingtons",
+    "The Rakes",
+    "The Vines"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Hertfordshire by Billy Lunn, Charlotte Cooper and Josh Morgan, The Subways achieved rapid success while still in their teens. Their debut album Young for Eternity produced several popular singles and established them as festival favourites across Europe. The band's energetic live reputation helped sustain a long career that extended well beyond the initial indie-rock boom.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2005, Oh Yeah became The Subways' breakthrough single. Its infectious chorus and energetic delivery helped introduce the band to a global audience and remains one of their best-known songs.",
+  "album_commentary": "Young for Eternity (2005) was The Subways' debut album. Featuring Oh Yeah, Rock & Roll Queen and With You, it captured the youthful energy that made the band one of the standout acts of the mid-2000s indie scene.",
+  "influences": [
+    "Nirvana",
+    "The Ramones",
+    "The Strokes",
+    "The White Stripes"
+  ],
+  "album_artwork": "/images/artwork/album-young-for-eternity.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/4770378-The-Subways-Oh-Yeah",
+  "tags": []
+}

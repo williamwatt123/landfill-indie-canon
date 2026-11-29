@@ -1,0 +1,56 @@
+{
+  "slug": "kings-of-convenience",
+  "band": "Kings of Convenience",
+  "logo": "/images/logos/kings-of-convenience.png",
+  "track": "Misread",
+  "country": [
+    "Norway"
+  ],
+  "city": "Bergen",
+  "start_year": "1999",
+  "end_year": "",
+  "label": [
+    "Source",
+    "Astralwerks"
+  ],
+  "scene": [],
+  "description": "Kings of Convenience are a Norwegian duo known for delicate acoustic arrangements, close vocal harmonies and understated songwriting. Their music draws from folk, bossa nova and classic singer-songwriter traditions.",
+  "photo": "/images/bands/kings-of-convenience.jpg",
+  "artwork": "/images/artwork/misread.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kings_of_Convenience",
+  "discogs": "https://www.discogs.com/artist/12634-Kings-Of-Convenience",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/WOxE7IRizjI",
+  "key_tracks": [
+    "Misread",
+    "I'd Rather Dance With You",
+    "Homesick"
+  ],
+  "key_album": "Riot on an Empty Street",
+  "key_album_discogs": "https://www.discogs.com/master/9332-Kings-Of-Convenience-Riot-On-An-Empty-Street",
+  "similar_artists": [
+    "Belle and Sebastian",
+    "José González",
+    "Kings of Convenience"
+  ],
+  "member_projects": [
+    "Erlend Øye (solo)"
+  ],
+  "commentary": "Formed in Bergen by childhood friends Erlend Øye and Eirik Glambek Bøe, Kings of Convenience gained international recognition for their quiet, intimate approach during an era dominated by louder guitar bands. Albums such as Quiet Is the New Loud and Riot on an Empty Street established them as leading figures in modern acoustic music. Despite long gaps between releases, the duo have remained influential and continued to record together.",
+  "genre": [
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2004, Misread became one of Kings of Convenience's most popular songs. Its gentle melody and beautifully intertwined vocals made it an ideal introduction to the duo's understated style.",
+  "album_commentary": "Riot on an Empty Street (2004) was the duo's second album. Featuring Misread, I'd Rather Dance with You and Know-How, it refined their acoustic sound and remains one of their most beloved releases.",
+  "influences": [
+    "Simon & Garfunkel",
+    "Nick Drake",
+    "Belle and Sebastian",
+    "João Gilberto"
+  ],
+  "album_artwork": "/images/artwork/album-riot-on-an-empty-street.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/52072-Kings-Of-Convenience-Misread",
+  "tags": []
+}

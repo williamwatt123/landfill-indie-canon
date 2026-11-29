@@ -1,0 +1,58 @@
+{
+  "slug": "yeah-yeah-yeahs",
+  "band": "Yeah Yeah Yeahs",
+  "logo": "/images/logos/yeah-yeah-yeahs.png",
+  "track": "Gold Lion",
+  "country": [
+    "USA"
+  ],
+  "city": "New York City",
+  "start_year": "2000",
+  "end_year": "",
+  "label": [
+    "Interscope"
+  ],
+  "scene": [],
+  "description": "Yeah Yeah Yeahs are a New York band known for explosive energy, angular guitar work and Karen O's charismatic stage presence. Their music combines garage rock, art punk and experimental influences with a strong pop sensibility.",
+  "photo": "/images/bands/yeah-yeah-yeahs.jpg",
+  "artwork": "/images/artwork/gold-lion.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yeah_Yeah_Yeahs",
+  "discogs": "https://www.discogs.com/artist/95405-Yeah-Yeah-Yeahs",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/w0XWeyOZxI8",
+  "key_tracks": [
+    "Gold Lion",
+    "Maps",
+    "Heads Will Roll"
+  ],
+  "key_album": "Show Your Bones",
+  "key_album_discogs": "https://www.discogs.com/master/33469-Yeah-Yeah-Yeahs-Show-Your-Bones",
+  "similar_artists": [
+    "The Kills",
+    "Interpol",
+    "The Strokes"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in New York in 2000, Yeah Yeah Yeahs emerged as one of the most important bands of the city's early-2000s rock revival. Their debut album Fever to Tell established a reputation built on powerful live performances and distinctive songwriting, while later releases demonstrated an ability to balance experimentation with mainstream appeal. The band remained critically acclaimed throughout their career and continued to influence successive generations of alternative artists.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2006, Gold Lion became one of Yeah Yeah Yeahs' most recognisable songs. Its tribal rhythms and memorable chorus marked a confident evolution from the raw sound of their earliest recordings.",
+  "album_commentary": "Show Your Bones (2006) was the band's second album. Featuring Gold Lion, Cheated Hearts and Turn Into, it expanded the group's sound while retaining the creativity and energy that had made them one of New York's standout bands.",
+  "influences": [
+    "The Velvet Underground",
+    "Siouxsie and the Banshees",
+    "The Birthday Party",
+    "ESG"
+  ],
+  "album_artwork": "/images/artwork/album-show-your-bones.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/33465-Yeah-Yeah-Yeahs-Gold-Lion",
+  "tags": [
+    "Female Fronted",
+    "Indie Disco Classics"
+  ]
+}

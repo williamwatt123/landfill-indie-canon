@@ -1,0 +1,56 @@
+{
+  "slug": "milburn",
+  "band": "Milburn",
+  "logo": "/images/logos/milburn.png",
+  "track": "Send in the Boys",
+  "country": [
+    "England"
+  ],
+  "city": "Sheffield",
+  "start_year": "2001",
+  "end_year": "2008",
+  "label": [
+    "Mercury"
+  ],
+  "scene": [
+    "Sheffield Indie"
+  ],
+  "description": "Milburn were a Sheffield band known for energetic guitar-driven songs, everyday storytelling and strong local support. Their music combined observations of working-class life with infectious indie-rock hooks.",
+  "photo": "/images/bands/milburn.jpg",
+  "artwork": "/images/artwork/send-in-the-boys.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Milburn_(band)",
+  "discogs": "https://www.discogs.com/artist/446142-Milburn",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/JvNTG7nphqg",
+  "key_tracks": [
+    "Send in the Boys",
+    "What Will You Do (When the Money Goes)?",
+    "Lipstick Lickin'"
+  ],
+  "key_album": "Well Well Well",
+  "key_album_discogs": "https://www.discogs.com/master/145341-Milburn-Well-Well-Well",
+  "similar_artists": [
+    "Arctic Monkeys",
+    "Little Man Tate",
+    "The Courteeners"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Sheffield in the early 2000s, Milburn built a substantial following through relentless touring and strong word of mouth, becoming part of the same local scene that produced Arctic Monkeys. Their debut album Well Well Well reached the UK Top 40 and established them as one of the leading bands of Sheffield's indie resurgence. After two albums the group split in 2008 before later reuniting for live performances.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2006, Send in the Boys became Milburn's signature song. Its singalong chorus and sharply observed lyrics captured the band's appeal and helped build their loyal fanbase.",
+  "album_commentary": "Well Well Well (2006) was Milburn's debut album. Featuring Send in the Boys, What You Could've Won and Cheshire Cat Smile, it introduced the band's energetic take on Sheffield indie rock.",
+  "influences": [
+    "Arctic Monkeys",
+    "Pulp",
+    "The Jam",
+    "The Clash"
+  ],
+  "album_artwork": "/images/artwork/album-well-well-well.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/145340-Milburn-Send-In-The-Boys",
+  "tags": []
+}

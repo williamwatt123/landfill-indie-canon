@@ -1,0 +1,57 @@
+{
+  "slug": "mew",
+  "band": "Mew",
+  "logo": "/images/logos/mew.png",
+  "track": "Am I Wry? No",
+  "country": [
+    "Denmark"
+  ],
+  "city": "Copenhagen",
+  "start_year": "1995",
+  "end_year": "",
+  "label": [
+    "Sony",
+    "Evil Office"
+  ],
+  "scene": [],
+  "description": "Mew are a Danish band whose music combines dreamlike atmospheres, progressive song structures and soaring melodies. Their sound blends indie rock, shoegaze and art-pop influences into something expansive and highly distinctive.",
+  "photo": "/images/bands/mew.jpg",
+  "artwork": "/images/artwork/am-i-wry-no.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mew_(band)",
+  "discogs": "https://www.discogs.com/artist/263514-Peter-Mew",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/R_3u7aspmDY",
+  "key_tracks": [
+    "Am I Wry? No",
+    "Comforting Sounds",
+    "156"
+  ],
+  "key_album": "Frengers",
+  "key_album_discogs": "https://www.discogs.com/master/9413-Mew-Frengers",
+  "similar_artists": [
+    "Sigur Rós",
+    "The Dears",
+    "British Sea Power"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Copenhagen in 1995, Mew gradually built an international following through their ambitious and imaginative approach to songwriting. The release of Frengers brought wider recognition and established the band beyond Denmark, while later albums expanded their reputation for intricate arrangements and cinematic soundscapes. Although lineup changes followed, Mew remained one of the most acclaimed Scandinavian bands of their generation.",
+  "genre": [
+    "Indie Rock",
+    "Dream Pop"
+  ],
+  "track_commentary": "Released in 2003, Am I Wry? No became one of Mew's defining songs. Its mixture of dreamlike melodies and powerful guitar work introduced many listeners to the band's unique musical world.",
+  "album_commentary": "Frengers (2003) was Mew's breakthrough album. Featuring Am I Wry? No, Comforting Sounds and 156, it brought the band international recognition and remains widely regarded as their defining release.",
+  "influences": [
+    "My Bloody Valentine",
+    "Mercury Rev",
+    "Dinosaur Jr.",
+    "Pixies"
+  ],
+  "album_artwork": "/images/artwork/album-frengers.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/18642103-Mew-Am-I-Wry-No",
+  "tags": [
+    "Cult Favourite"
+  ]
+}

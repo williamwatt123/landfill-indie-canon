@@ -1,0 +1,57 @@
+{
+  "slug": "two-door-cinema-club",
+  "band": "Two Door Cinema Club",
+  "logo": "/images/logos/two-door-cinema-club.png",
+  "track": "What You Know",
+  "country": [
+    "Northern Ireland"
+  ],
+  "city": "Bangor",
+  "start_year": "2007",
+  "end_year": "",
+  "label": [
+    "Kitsuné",
+    "Parlophone"
+  ],
+  "scene": [],
+  "description": "Two Door Cinema Club are a Northern Irish band known for bright guitar melodies, danceable rhythms and tightly crafted pop songs. Their music combines indie rock and electronic influences with an energetic and highly accessible sound.",
+  "photo": "/images/bands/two-door-cinema-club.jpg",
+  "artwork": "/images/artwork/what-you-know.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Two_Door_Cinema_Club",
+  "discogs": "https://www.discogs.com/artist/1413091-Two-Door-Cinema-Club",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/YXwYJyrKK5A",
+  "key_tracks": [
+    "What You Know",
+    "Something Good Can Work",
+    "Undercover Martyn"
+  ],
+  "key_album": "Tourist History",
+  "key_album_discogs": "https://www.discogs.com/master/247264-Two-Door-Cinema-Club-Tourist-History",
+  "similar_artists": [
+    "Bombay Bicycle Club",
+    "Friendly Fires",
+    "Phoenix"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Bangor, County Down, in 2007, Two Door Cinema Club quickly became one of the breakout bands of the late-2000s indie scene. Their debut album Tourist History earned widespread acclaim and introduced a string of popular singles that found audiences around the world. Subsequent albums expanded their sound with stronger electronic influences while maintaining the melodic songwriting that defined their early success.",
+  "genre": [
+    "Indietronica",
+    "Synth-Pop"
+  ],
+  "track_commentary": "Released in 2010, What You Know became Two Door Cinema Club's signature song. Its shimmering guitar hooks and infectious energy helped establish the band as one of the defining indie acts of the early 2010s.",
+  "album_commentary": "Tourist History (2010) was the band's debut album. Featuring What You Know, Undercover Martyn and Something Good Can Work, it earned widespread acclaim and established Two Door Cinema Club as one of the leading new indie bands of their generation.",
+  "influences": [
+    "Phoenix",
+    "Death Cab for Cutie",
+    "New Order",
+    "The Cure"
+  ],
+  "album_artwork": "/images/artwork/album-tourist-history.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/1176012-Two-Door-Cinema-Club-What-You-Know",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "the-ting-tings",
+  "band": "The Ting Tings",
+  "logo": "/images/logos/the-ting-tings.png",
+  "track": "Great DJ",
+  "country": [
+    "England"
+  ],
+  "city": "Salford",
+  "start_year": "2007",
+  "end_year": "",
+  "label": [
+    "Columbia"
+  ],
+  "scene": [],
+  "description": "The Ting Tings were an English duo whose music combined minimalist arrangements, danceable rhythms and catchy pop hooks. Their sound blended indie-pop, new-wave and dance-punk influences into a highly distinctive style.",
+  "photo": "/images/bands/the-ting-tings.jpg",
+  "artwork": "/images/artwork/great-dj.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Ting_Tings",
+  "discogs": "https://www.discogs.com/artist/844278-The-Ting-Tings",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/FH6wpO66J4k",
+  "key_tracks": [
+    "Great DJ",
+    "That's Not My Name",
+    "Shut Up and Let Me Go"
+  ],
+  "key_album": "We Started Nothing",
+  "key_album_discogs": "https://www.discogs.com/master/122426-The-Ting-Tings-We-Started-Nothing",
+  "similar_artists": [
+    "CSS",
+    "New Young Pony Club",
+    "Black Kids"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Salford by Katie White and Jules De Martino, The Ting Tings rose rapidly from small club shows to international recognition. Their debut album We Started Nothing produced several hit singles and established the pair as one of the most successful British pop acts of the late 2000s. Although later releases explored different directions, the duo remained closely associated with the sharp and playful sound that first brought them success.",
+  "genre": [
+    "Electropop"
+  ],
+  "track_commentary": "Released in 2008, Great DJ became one of The Ting Tings' defining songs. Its infectious rhythm and instantly recognisable vocal hook helped make it an indie-disco favourite.",
+  "album_commentary": "We Started Nothing (2008) was The Ting Tings' debut album. Featuring Great DJ, That's Not My Name and Shut Up and Let Me Go, it established the duo internationally and became one of the most successful British pop debuts of the decade.",
+  "influences": [
+    "Blondie",
+    "Talking Heads",
+    "Le Tigre",
+    "Devo"
+  ],
+  "album_artwork": "/images/artwork/album-we-started-nothing.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1618900-The-Ting-Tings-Great-DJ-Club-Remixes",
+  "tags": [
+    "Female Fronted",
+    "Indie Disco Classics"
+  ]
+}

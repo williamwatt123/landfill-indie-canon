@@ -1,0 +1,56 @@
+{
+  "slug": "mountaineers",
+  "band": "Mountaineers",
+  "logo": "/images/logos/mountaineers.png",
+  "track": "Ripen",
+  "country": [
+    "Wales"
+  ],
+  "city": "Wrexham",
+  "start_year": "2001",
+  "end_year": "2005",
+  "label": [
+    "Mute"
+  ],
+  "scene": [],
+  "description": "Mountaineers were a Welsh band whose music combined lush orchestration, folk influences and expansive melodies. Their sound blended chamber pop and indie rock with an ambitious, cinematic approach to arrangement.",
+  "photo": "/images/bands/mountaineers.jpg",
+  "artwork": "/images/artwork/ripen.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mountaineers",
+  "discogs": "https://www.discogs.com/artist/96869-Mountaineers",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/RR0oO2LdI-4",
+  "key_tracks": [
+    "Ripen",
+    "Belgium",
+    "Red Admiral"
+  ],
+  "key_album": "Messy Century",
+  "key_album_discogs": "https://www.discogs.com/master/92586-Mountaineers-Messy-Century",
+  "similar_artists": [
+    "Guillemots",
+    "British Sea Power",
+    "The Dears"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in North Wales by Gareth Jones and Ciarán Coppage, Mountaineers attracted attention through their richly textured sound and pastoral songwriting. Signing to Mute Records, they released their debut album Messy Century in 2004 and received favourable reviews for their ambitious blend of indie rock and orchestral pop. Despite early promise, the project remained short-lived and quietly faded from view after a handful of releases.",
+  "genre": [
+    "Indie Rock",
+    "Baroque Pop"
+  ],
+  "track_commentary": "Released in 2004, Ripen became Mountaineers' best-known song. Its layered instrumentation and uplifting melody provided an ideal showcase for the band's orchestral indie-pop sound.",
+  "album_commentary": "Messy Century (2004) was Mountaineers' debut album. Featuring Ripen and a collection of richly arranged songs, it established the group as one of the more ambitious acts emerging from the Welsh music scene in the early 2000s.",
+  "influences": [
+    "Mercury Rev",
+    "Flaming Lips",
+    "Sigur Rós",
+    "Brian Wilson"
+  ],
+  "album_artwork": "/images/artwork/album-messy-century.jpg",
+  "confidence": "Manual Review",
+  "key_track_discogs": "https://www.discogs.com/release/5727029-Mountaineers-Ripen",
+  "tags": [
+    "One Album Wonder"
+  ]
+}

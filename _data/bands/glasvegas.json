@@ -1,0 +1,57 @@
+{
+  "slug": "glasvegas",
+  "band": "Glasvegas",
+  "logo": "/images/logos/glasvegas.png",
+  "track": "Daddy's Gone",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Glasgow",
+  "start_year": "2003",
+  "end_year": "",
+  "label": [
+    "Columbia"
+  ],
+  "scene": [
+    "2000s UK Indie"
+  ],
+  "description": "Glasvegas were a Scottish band known for blending towering walls of guitar noise with emotional songwriting and a strong sense of working-class identity. Their music combined post-punk influences, pop melodies and dramatic production to create an expansive and distinctive sound.",
+  "photo": "/images/bands/glasvegas.jpg",
+  "artwork": "/images/artwork/daddys-gone.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Glasvegas",
+  "discogs": "https://www.discogs.com/artist/911890-Glasvegas",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/zT4s3uP9_J0",
+  "key_tracks": [
+    "Daddy's Gone",
+    "Geraldine",
+    "Flowers & Football Tops"
+  ],
+  "key_album": "Glasvegas",
+  "key_album_discogs": "https://www.discogs.com/master/115764-Glasvegas-Glasvegas",
+  "similar_artists": [
+    "The Twilight Sad",
+    "Editors",
+    "White Lies"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Glasgow by cousins James Allan and Rab Allan, Glasvegas emerged in the late 2000s with a sound that contrasted sharply with much of the era's indie music. Their self-titled debut album earned widespread acclaim and helped establish them as one of Scotland's most talked-about new bands. Although lineup changes and long gaps between releases followed, Glasvegas continued to record and tour while maintaining a dedicated fanbase.",
+  "genre": [
+    "Indie Rock",
+    "Noise Pop",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2008, Daddy's Gone became Glasvegas' breakthrough song. Written as a reflection on absent fatherhood, its emotional lyrics and dramatic production captured the qualities that made the band stand out from their contemporaries.",
+  "album_commentary": "Glasvegas (2008) was the band's debut album. Featuring Daddy's Gone, Geraldine and Flowers & Football Tops, it received widespread acclaim and helped establish the group as one of Scotland's most distinctive bands of the decade.",
+  "influences": [
+    "Jesus and Mary Chain",
+    "The Velvet Underground",
+    "The Clash",
+    "Phil Spector"
+  ],
+  "album_artwork": "/images/artwork/album-glasvegas.jpg",
+  "confidence": "High",
+  "key_track_discogs": "",
+  "tags": []
+}

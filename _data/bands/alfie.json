@@ -1,0 +1,59 @@
+{
+  "slug": "alfie",
+  "band": "Alfie",
+  "logo": "/images/logos/alfie.png",
+  "track": "Your Own Religion",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "1998",
+  "end_year": "2005",
+  "label": [
+    "Twisted Nerve",
+    "Regal Recordings"
+  ],
+  "scene": [
+    "New Acoustic Movement"
+  ],
+  "description": "Alfie were a Manchester indie-rock band whose music combined acoustic guitars, folk influences and melodic songwriting. Emerging during the early-2000s wave of British guitar bands, they developed a distinctive sound that drew as much from classic pop and folk music as contemporary indie rock.",
+  "photo": "/images/bands/alfie.jpg",
+  "artwork": "/images/artwork/your-own-religion.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alfie_(band)",
+  "discogs": "https://www.discogs.com/artist/16376-Alfie",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/nMf-TFEq664",
+  "key_tracks": [
+    "Your Own Religion",
+    "You Make No Bones",
+    "Not Half"
+  ],
+  "key_album": "Crying at Teatime",
+  "key_album_discogs": "https://www.discogs.com/master/249882-Alfie-Crying-At-Teatime",
+  "similar_artists": [
+    "I Am Kloot",
+    "Doves",
+    "Elbow"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Manchester in 1998, Alfie were signed to Twisted Nerve Records and worked closely with Damon Gough (Badly Drawn Boy), performing as his live backing band. After releasing two albums on Twisted Nerve they moved to EMI's Regal Recordings, where they released Do You Imagine Things? and Crying at Teatime. Despite favourable reviews throughout their career, the band struggled to achieve a commercial breakthrough and split in 2005.",
+  "genre": [
+    "Indie Rock",
+    "Indie Folk"
+  ],
+  "track_commentary": "Released as the lead single from Crying at Teatime in 2005, Your Own Religion showcases the melodic songwriting and rich arrangements with a move to a slightly bigger and poppier sound.",
+  "album_commentary": "Crying at Teatime (2005) was Alfie's fourth and final studio album. Issued through Regal Recordings, it featured Your Own Religion and Where Did Our Loving Go? and was released shortly before the band announced their split. The album marked the end of Alfie's recording career.",
+  "influences": [
+    "Tortoise",
+    "Mogwai",
+    "Nick Drake",
+    "The Turtles"
+  ],
+  "album_artwork": "/images/artwork/album-crying-at-teatime.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/4444724-Alfie-Your-Own-Religion",
+  "tags": [
+    "Cult Favourite"
+  ]
+}

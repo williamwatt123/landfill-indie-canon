@@ -1,0 +1,57 @@
+{
+  "slug": "the-killers",
+  "band": "The Killers",
+  "logo": "/images/logos/the-killers.png",
+  "track": "Mr Brightside",
+  "country": [
+    "USA"
+  ],
+  "city": "Las Vegas, Nevada",
+  "start_year": "2001",
+  "end_year": "",
+  "label": [
+    "Island Records"
+  ],
+  "scene": [],
+  "description": "The Killers are a Las Vegas band known for anthemic songwriting, grand melodies and Brandon Flowers' distinctive vocals. Their music blends indie rock, new wave and heartland rock influences into a highly accessible and ambitious sound.",
+  "photo": "/images/bands/the-killers.jpg",
+  "artwork": "/images/artwork/mr-brightside.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Killers",
+  "discogs": "https://www.discogs.com/artist/220651-The-Killers",
+  "bandcamp": "",
+  "website": "https://www.thekillersmusic.com/",
+  "youtube": "https://www.youtube.com/embed/gGdGFtwCNBE",
+  "key_tracks": [
+    "Mr Brightside",
+    "Somebody Told Me",
+    "When You Were Young"
+  ],
+  "key_album": "Hot Fuss",
+  "key_album_discogs": "https://www.discogs.com/master/71471-The-Killers-Hot-Fuss",
+  "similar_artists": [
+    "Franz Ferdinand",
+    "The Bravery",
+    "Interpol"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Las Vegas in 2001, The Killers became one of the biggest rock bands of the 21st century following the success of Hot Fuss. A string of hugely successful albums and arena tours followed, while songs such as Mr. Brightside and When You Were Young became modern rock standards. The band's ability to evolve while retaining a strong identity has ensured enduring popularity across multiple generations.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk",
+    "Electropop"
+  ],
+  "track_commentary": "Released in 2003, Mr. Brightside became one of the most successful and enduring rock songs of the century. Its instantly recognisable lyrics and dramatic sense of longing helped transform The Killers into global stars.",
+  "album_commentary": "Hot Fuss (2004) was The Killers' debut album. Featuring Mr. Brightside, Somebody Told Me and All These Things That I've Done, it established the band internationally and remains one of the defining albums of the 2000s indie-rock boom.",
+  "influences": [
+    "New Order",
+    "David Bowie",
+    "Bruce Springsteen",
+    "Duran Duran"
+  ],
+  "album_artwork": "/images/artwork/album-hot-fuss.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/3257774-The-Killers-Mr-Brightside",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "editors",
+  "band": "Editors",
+  "logo": "/images/logos/editors.png",
+  "track": "Munich",
+  "country": [
+    "England"
+  ],
+  "city": "Birmingham",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Kitchenware",
+    "PIAS"
+  ],
+  "scene": [],
+  "description": "Editors are an English indie-rock band known for dark, atmospheric songwriting, soaring vocals and dramatic guitar-driven arrangements. Their music combines post-punk influences with expansive melodies and an unmistakably melancholic tone.",
+  "photo": "/images/bands/editors.jpg",
+  "artwork": "/images/artwork/munich.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Editors_(band)",
+  "discogs": "https://www.discogs.com/artist/332911-Editors",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/NXisq5jOrPk",
+  "key_tracks": [
+    "Munich",
+    "Blood",
+    "Smokers Outside the Hospital Doors"
+  ],
+  "key_album": "The Back Room",
+  "key_album_discogs": "https://www.discogs.com/master/8108-Editors-The-Back-Room",
+  "similar_artists": [
+    "Interpol",
+    "White Lies",
+    "The National"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Stafford before relocating to Birmingham, Editors emerged as part of the mid-2000s post-punk revival alongside bands such as Interpol and Bloc Party. Their debut album The Back Room became a major commercial and critical success, establishing them as one of Britain's leading guitar bands. Despite lineup changes and an increasingly electronic direction on later releases, the band have continued to evolve while maintaining a large international following.",
+  "genre": [
+    "Post-Punk",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2005, Munich became Editors' breakthrough single and remains one of their defining songs. Its driving bassline, urgent atmosphere and Tom Smith's distinctive vocal performance helped establish the band's identity.",
+  "album_commentary": "The Back Room (2005) was Editors' debut album. Featuring Munich, Blood and Bullets, it reached No. 13 in the UK Albums Chart and received a Mercury Prize nomination. The album established the band as one of the leading acts of the post-punk revival.",
+  "influences": [
+    "Joy Division",
+    "Interpol",
+    "Echo & The Bunnymen",
+    "R.E.M."
+  ],
+  "album_artwork": "/images/artwork/album-the-back-room.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/599004-Editors-Munich",
+  "tags": []
+}

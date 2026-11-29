@@ -1,0 +1,53 @@
+{
+  "slug": "el-presidente",
+  "band": "El Presidente",
+  "logo": "/images/logos/el-presidente.png",
+  "track": "Rocket",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Glasgow",
+  "start_year": "2002",
+  "end_year": "2008",
+  "label": [
+    "One Records"
+  ],
+  "scene": [],
+  "description": "El Presidente were a Glasgow band whose music combined glam-rock influences, polished pop songwriting and an exuberant sense of theatricality. Their sound blended big hooks, electronic textures and colourful arrangements.",
+  "photo": "/images/bands/el-presidente.jpg",
+  "artwork": "/images/artwork/rocket.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/El_Presidente_(band)",
+  "discogs": "https://www.discogs.com/artist/903133-El-Presidente-4",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/El Presidente",
+  "key_tracks": [
+    "Rocket",
+    "Turn This Thing Around",
+    "Without You"
+  ],
+  "key_album": "El Presidente",
+  "key_album_discogs": "https://www.discogs.com/master/194001-El-Presidente-El-Presidente",
+  "similar_artists": [
+    "The Scissor Sisters",
+    "The Feeling",
+    "The Sleepy Jackson"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Glasgow by former Bis member Dante Gizzi, El Presidente attracted attention through their flamboyant image and highly polished pop songs. Their self-titled debut album generated considerable interest and produced several successful singles, but the project proved relatively short-lived. Despite their brief existence, the band remain a memorable part of Scotland's mid-2000s indie landscape.",
+  "genre": [
+    "Glam Rock"
+  ],
+  "track_commentary": "Released in 2005, Rocket became El Presidente's best-known single. Its glam-inspired energy, singalong chorus and polished production showcased the band's ambitious pop sensibilities.",
+  "album_commentary": "El Presidente (2005) was the band's only studio album. Featuring Rocket, Without You and Turn This Thing Around, it showcased a colourful blend of glam rock, indie pop and electronic influences.",
+  "influences": [
+    "David Bowie",
+    "Roxy Music",
+    "T. Rex",
+    "Pulp"
+  ],
+  "album_artwork": "/images/artwork/album-el-presidente.jpg",
+  "confidence": "Medium",
+  "key_track_discogs": "https://www.discogs.com/release/1674918-El-Presidente-Rocket",
+  "tags": []
+}

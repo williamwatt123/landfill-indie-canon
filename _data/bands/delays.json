@@ -1,0 +1,54 @@
+{
+  "slug": "delays",
+  "band": "Delays",
+  "logo": "/images/logos/delays.png",
+  "track": "Long Time Coming",
+  "country": [
+    "England"
+  ],
+  "city": "Southampton",
+  "start_year": "2001",
+  "end_year": "2020",
+  "label": [
+    "Rough Trade"
+  ],
+  "scene": [],
+  "description": "Delays were a Southampton band known for shimmering guitar pop, soaring melodies and Greg Gilbert's distinctive falsetto vocals. Their music combined indie-pop songwriting with atmospheric arrangements and an optimistic sense of melody.",
+  "photo": "/images/bands/delays.jpg",
+  "artwork": "/images/artwork/long-time-coming.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Delays",
+  "discogs": "https://www.discogs.com/artist/273871-Delays",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/tqRnGdD_WV4",
+  "key_tracks": [
+    "Long Time Coming",
+    "Nearer Than Heaven",
+    "Valentine"
+  ],
+  "key_album": "Faded Seaside Glamour",
+  "key_album_discogs": "https://www.discogs.com/master/135711-Delays-Faded-Seaside-Glamour",
+  "similar_artists": [
+    "The Magic Numbers",
+    "Guillemots",
+    "The Concretes"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Southampton in the early 2000s, Delays emerged through a series of well-received singles before signing to Rough Trade. Their debut album Faded Seaside Glamour earned widespread praise and established them as one of the most promising British guitar bands of the period. Although later albums explored broader musical directions, they struggled to match the impact of their debut. The band remained active until the early 2010s, with Greg Gilbert later becoming an inspiration to many after publicly documenting his battle with cancer.",
+  "genre": [
+    "Dream Pop",
+    "Twee Pop"
+  ],
+  "track_commentary": "Released in 2004, Long Time Coming became one of Delays' best-known songs. Its uplifting melody, falsetto vocals and expansive production helped introduce the band to a wider audience.",
+  "album_commentary": "Faded Seaside Glamour (2004) was Delays' debut album. Featuring Long Time Coming, Nearer Than Heaven and Hey Girl, it earned widespread critical acclaim and showcased the band's melodic, atmospheric take on indie pop.",
+  "influences": [
+    "The Beach Boys",
+    "The La's",
+    "Prefab Sprout",
+    "Echo & The Bunnymen"
+  ],
+  "album_artwork": "/images/artwork/album-faded-seaside-glamour.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1429684-Delays-Long-Time-Coming",
+  "tags": []
+}

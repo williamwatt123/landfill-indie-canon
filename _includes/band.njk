@@ -1,0 +1,470 @@
+---
+layout: base.njk
+title: "{{ band.band }} | The Indiepop Pages"
+---
+{% include "masthead.njk" %}
+<div class="homepage-section">
+
+{% if band.logo %}
+<div class="band-logo-area">
+  <img src="{{ band.logo }}" alt="{{ band.band }} logo" class="band-logo">
+</div>
+{% endif %}
+
+  {% if band.description %}
+    <p class="band-description">
+      {{ band.description }}
+    </p>
+  {% endif %}
+
+  <div class="band-context-row">
+
+    {% if band.photo %}
+      <div class="band-photo-panel">
+        <img
+          src="{{ band.photo }}"
+          alt="{{ band.band }} photo"
+          class="band-photo">
+      </div>
+    {% endif %}
+
+    <div class="band-info-panel">
+
+  <div class="quick-guide-box">
+
+    <div class="section-heading">
+
+  <img
+    src="/images/site/book.png"
+    alt=""
+    class="section-icon">
+
+  <h3>Quick Guide</h3>
+
+</div>
+
+   {% if band.city %}
+<div class="guide-item">
+  <span class="guide-label">Location</span>
+  <span class="guide-value">
+
+    <a href="/archive/?browse=city&value={{ band.city | urlencode }}">
+      {{ band.city }}
+    </a>
+
+    {% if band.country %}
+      (
+      {% for country in band.country %}
+        <a href="/archive/?browse=country&value={{ country | urlencode }}">
+          {{ country }}
+        </a>{% if not loop.last %} / {% endif %}
+      {% endfor %}
+      )
+    {% endif %}
+
+  </span>
+</div>
+{% endif %}
+
+    {% if band.start_year %}
+    <div class="guide-item">
+      <span class="guide-label">Active</span>
+      <span class="guide-value">
+        {{ band.start_year }}
+        {% if band.end_year %}
+          – {{ band.end_year }}
+        {% else %}
+          –
+        {% endif %}
+      </span>
+    </div>
+    {% endif %}
+
+   {% if band.genre %}
+<div class="guide-item">
+  <span class="guide-label">Genre</span>
+  <span class="guide-value">
+
+    {% for genre in band.genre %}
+      <a href="/archive/?browse=genre&value={{ genre | urlencode }}">
+        {{ genre }}
+      </a>{% if not loop.last %} • {% endif %}
+    {% endfor %}
+
+  </span>
+</div>
+{% endif %}
+
+   {% if band.label %}
+<div class="guide-item">
+  <span class="guide-label">Label</span>
+  <span class="guide-value">
+
+    {% for label in band.label %}
+      <a href="/archive/?browse=label&value={{ label | urlencode }}">
+        {{ label }}
+      </a>{% if not loop.last %} • {% endif %}
+    {% endfor %}
+
+  </span>
+</div>
+{% endif %}
+
+{% if band.influences and band.influences.length %}
+<div class="guide-item">
+  <span class="guide-label">Influenced By</span>
+
+  <span class="guide-value">
+
+    {% for influence in band.influences %}
+
+      {% set influenceSlug = null %}
+
+      {% for b in bands %}
+        {% if b.band == influence %}
+          {% set influenceSlug = b.slug %}
+        {% endif %}
+      {% endfor %}
+
+      {% if influenceSlug %}
+        <a href="/bands/{{ influenceSlug }}/">
+          {{ influence }}
+        </a>
+      {% else %}
+        {{ influence }}
+      {% endif %}
+
+      {% if not loop.last %} • {% endif %}
+
+    {% endfor %}
+
+  </span>
+</div>
+{% endif %}
+
+  </div>
+
+</div>
+  </div>
+
+  {% if band.commentary %}
+    <div class="nutshell-panel">
+
+    <div class="section-heading">
+
+  <img
+    src="/images/site/nut.png"
+    alt=""
+    class="section-icon">
+
+  <h2>In a Nutshell</h2>
+
+</div>
+
+      <p>
+        {{ band.commentary }}
+      </p>
+
+    </div>
+  {% endif %}
+
+</div>
+
+
+<div class="homepage-section">
+
+  <div class="section-heading">
+
+  <img
+    src="/images/site/star.png"
+    alt=""
+    class="section-icon">
+
+  <h2>Star Song: {{ band.track }}</h2>
+
+</div>
+  <div class="media-row">
+
+    {% if band.artwork %}
+      <div class="media-artwork">
+        <img
+          src="{{ band.artwork }}"
+          alt="{{ band.track }} artwork"
+          class="track-artwork">
+      </div>
+    {% endif %}
+
+    {% if band.youtube %}
+      <div class="media-video">
+        <iframe
+          width="560"
+          height="315"
+          src="{{ band.youtube }}"
+          title="YouTube video player"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+      </div>
+    {% endif %}
+
+  </div>
+
+  {% if band.track_commentary %}
+    <p>{{ band.track_commentary }}</p>
+  {% endif %}
+
+</div>
+{% if band.key_album and band.key_album != "#NO#ALBUM#" %}
+
+<div class="homepage-section">
+
+<div class="section-heading">
+
+  <img
+    src="/images/site/spade.png"
+    alt=""
+    class="section-icon">
+
+  <h2>Ace Album: {{ band.key_album }}</h2>
+
+</div>
+
+  <div class="album-row">
+
+    {% if band.artwork %}
+      <div class="album-artwork">
+
+        <img
+          src="{{ band.album_artwork }}"
+          alt="{{ band.key_album }} artwork"
+          class="track-artwork">
+
+      </div>
+    {% endif %}
+
+<div class="album-details">
+
+  <div class="album-commentary-box">
+
+    <h4>Why This Album?</h4>
+
+    {% if band.album_commentary %}
+      <p>{{ band.album_commentary }}</p>
+    {% endif %}
+
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+
+{% endif %}
+
+
+<div class="homepage-section">
+
+  <div class="section-heading">
+
+    <img
+      src="/images/site/strawberry.png"
+      alt=""
+      class="section-icon">
+
+    <h2>I Want More</h2>
+
+  </div>
+
+  <div class="more-grid">
+
+<div class="more-panel">
+
+  <h3>Essential Tracks</h3>
+
+  {% if band.key_tracks %}
+    <ul>
+      {% for track in band.key_tracks %}
+        <li>{{ track }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+
+</div>
+
+<div class="more-panel">
+
+  <h3>You Might Also Like</h3>
+
+  {% if band.similar_artists %}
+    <ul>
+
+      {% for artist in band.similar_artists %}
+        {% set slug = null %}
+
+        {% for b in bands %}
+          {% if b.band == artist %}
+            {% set slug = b.slug %}
+          {% endif %}
+        {% endfor %}
+
+        {% if slug %}
+          <li>
+            <a href="/bands/{{ slug }}/">
+              {{ artist }}
+            </a>
+          </li>
+        {% else %}
+          <li>{{ artist }}</li>
+        {% endif %}
+
+      {% endfor %}
+
+    </ul>
+  {% endif %}
+
+</div>
+
+    <div class="more-panel">
+
+  <h3>Useful Links</h3>
+
+  <ul>
+
+    {% if band.wikipedia %}
+      <li>
+        <a href="{{ band.wikipedia }}" target="_blank">
+          Wikipedia
+        </a>
+      </li>
+    {% endif %}
+
+    {% if band.discogs %}
+      <li>
+        <a href="{{ band.discogs }}" target="_blank">
+          Discogs
+        </a>
+      </li>
+    {% endif %}
+
+    {% if band.bandcamp %}
+      <li>
+        <a href="{{ band.bandcamp }}" target="_blank">
+          Bandcamp
+        </a>
+      </li>
+    {% endif %}
+
+    {% if band.website %}
+      <li>
+        <a href="{{ band.website }}" target="_blank">
+          Official Website
+        </a>
+      </li>
+    {% endif %}
+
+  </ul>
+
+</div>
+
+{% if band.member_projects and band.member_projects.length %}
+
+<div class="more-projects-panel">
+
+  <h3>Other Projects</h3>
+
+  <ul>
+
+    {% for project in band.member_projects %}
+
+      {% set projectSlug = null %}
+
+      {% for b in bands %}
+        {% if b.band == project %}
+          {% set projectSlug = b.slug %}
+        {% endif %}
+      {% endfor %}
+
+      {% if projectSlug %}
+        <li>
+          <a href="/bands/{{ projectSlug }}/">
+            {{ project }}
+          </a>
+        </li>
+      {% else %}
+        <li>{{ project }}</li>
+      {% endif %}
+
+    {% endfor %}
+
+  </ul>
+
+</div>
+
+{% endif %}
+
+
+
+  </div>
+
+</div>
+
+  <hr>
+
+<div class="discovery-footer">
+
+  <a href="/archive/" class="archive-return">
+
+    <img
+      src="/images/site/mixtape.png"
+      alt="Back to the Archive"
+      title="Back to the Archive"
+      class="archive-return-icon">
+
+  </a>
+
+  <button
+    id="random-band-button"
+    class="reroll-button">
+
+    <span class="dice-icon">🎲</span>
+    Pick Something Else!
+
+  </button>
+
+</div>
+<script>
+
+const allBands =
+  {{ bands | dump | safe }};
+
+const currentSlug =
+  "{{ band.slug }}";
+
+document
+  .getElementById('random-band-button')
+  .addEventListener('click', function () {
+
+    const candidates =
+      allBands.filter(
+        b => b.slug !== currentSlug
+      );
+
+    const randomBand =
+      candidates[
+        Math.floor(
+          Math.random() *
+          candidates.length
+        )
+      ];
+
+    window.location.href =
+      '/bands/' +
+      randomBand.slug +
+      '/';
+
+  });
+
+</script>
+{% include "masthead-scripts.njk" %}
+

@@ -1,0 +1,54 @@
+{
+  "slug": "interpol",
+  "band": "Interpol",
+  "logo": "/images/logos/interpol.png",
+  "track": "Evil",
+  "country": [
+    "USA"
+  ],
+  "city": "New York City",
+  "start_year": "1997",
+  "end_year": "",
+  "label": [
+    "Matador Records"
+  ],
+  "scene": [],
+  "description": "Interpol are a New York band known for atmospheric guitars, driving basslines and Paul Banks' distinctive baritone vocals. Their music helped revive interest in post-punk during the early 2000s and became highly influential within indie rock.",
+  "photo": "/images/bands/interpol.jpg",
+  "artwork": "/images/artwork/evil.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Interpol_(band)",
+  "discogs": "https://www.discogs.com/artist/71725-Interpol",
+  "bandcamp": "",
+  "website": "https://www.interpolnyc.com/",
+  "youtube": "https://www.youtube.com/embed/dkpgz3uQ58U",
+  "key_tracks": [
+    "Evil",
+    "Obstacle 1",
+    "Slow Hands"
+  ],
+  "key_album": "Antics",
+  "key_album_discogs": "https://www.discogs.com/master/9238-Interpol-Antics",
+  "similar_artists": [
+    "Editors",
+    "The Stills",
+    "White Lies"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in New York City in 1997, Interpol emerged as one of the key bands of the early-2000s post-punk revival. Their debut album Turn on the Bright Lights established a devoted following and was later recognised as one of the defining indie records of its era. Subsequent albums including Antics and Our Love to Admire expanded their audience internationally, helping secure the band's place among the most significant guitar bands of the decade.",
+  "genre": [
+    "Post-Punk",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2004, Evil became one of Interpol's signature songs. Its memorable bassline, haunting melody and distinctive vocal delivery helped cement the band's reputation beyond their core fanbase.",
+  "album_commentary": "Antics (2004) was Interpol's second album and their commercial breakthrough. Featuring Evil, Slow Hands and C'mere, it refined the sound introduced on their debut while expanding their audience internationally.",
+  "influences": [
+    "Joy Division",
+    "Television",
+    "The Chameleons",
+    "The Cure"
+  ],
+  "album_artwork": "/images/artwork/album-antics.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/2915519-Interpol-Evil",
+  "tags": []
+}

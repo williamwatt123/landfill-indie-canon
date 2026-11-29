@@ -1,0 +1,55 @@
+{
+  "slug": "the-dears",
+  "band": "The Dears",
+  "logo": "/images/logos/the-dears.png",
+  "track": "Lost in the Plot",
+  "country": [
+    "Canada"
+  ],
+  "city": "Montreal",
+  "start_year": "1995",
+  "end_year": "",
+  "label": [
+    "MapleMusic",
+    "Dangerbird"
+  ],
+  "scene": [],
+  "description": "The Dears are a Canadian band known for orchestral arrangements, emotional songwriting and Murray Lightburn's distinctive vocals. Their music combines indie rock, chamber pop and dramatic, large-scale compositions.",
+  "photo": "/images/bands/the-dears.jpg",
+  "artwork": "/images/artwork/lost-in-the-plot.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Dears",
+  "discogs": "https://www.discogs.com/artist/296667-The-Dears",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/u0zRxxBKZ1A",
+  "key_tracks": [
+    "Lost in the Plot",
+    "22: The Death of All the Romance",
+    "You and I Are a Gang of Losers"
+  ],
+  "key_album": "No Cities Left",
+  "key_album_discogs": "https://www.discogs.com/master/152721-The-Dears-No-Cities-Left",
+  "similar_artists": [
+    "Arcade Fire",
+    "The Stills",
+    "Broken Social Scene"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Montreal during the 1990s, The Dears developed a reputation for ambitious albums and emotionally intense performances. Their breakthrough came with No Cities Left, which attracted international acclaim and earned comparisons with some of the most ambitious indie bands of the era. Although they never achieved the commercial success of some contemporaries, The Dears remained a respected and influential presence within Canadian indie music.",
+  "genre": [
+    "Indie Rock",
+    "Baroque Pop"
+  ],
+  "track_commentary": "Released in 2003, Lost in the Plot became The Dears' breakthrough song. Its sweeping arrangement and emotional intensity helped establish the band's reputation beyond Canada.",
+  "album_commentary": "No Cities Left (2003) is widely regarded as The Dears' defining album. Featuring Lost in the Plot and 22: The Death of All the Romance, it earned widespread critical acclaim and established the band's international profile.",
+  "influences": [
+    "The Smiths",
+    "Suede",
+    "Radiohead",
+    "Echo & The Bunnymen"
+  ],
+  "album_artwork": "/images/artwork/album-no-cities-left.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/19014100-The-Dears-Lost-In-The-Plot",
+  "tags": []
+}

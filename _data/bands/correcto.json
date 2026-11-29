@@ -1,0 +1,58 @@
+{
+  "slug": "correcto",
+  "band": "Correcto",
+  "logo": "/images/logos/correcto.png",
+  "track": "Do It Better",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Glasgow",
+  "start_year": "2006",
+  "end_year": "2009",
+  "label": [
+    "Domino"
+  ],
+  "scene": [],
+  "description": "Correcto were a Scottish indie-rock supergroup whose music combined jagged post-punk influences, angular guitars and deadpan humour. Their songs balanced melodic hooks with an eccentric and often unpredictable approach.",
+  "photo": "/images/bands/correcto.jpg",
+  "artwork": "/images/artwork/do-it-better.jpg",
+  "wikipedia": "",
+  "discogs": "https://www.discogs.com/artist/948184-Correcto",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/iybkWOl_MFE",
+  "key_tracks": [
+    "Do It Better",
+    "Joni",
+    "Inuit"
+  ],
+  "key_album": "Correcto",
+  "key_album_discogs": "https://www.discogs.com/master/297215-Correcto-Correcto",
+  "similar_artists": [
+    "Young Knives",
+    "Art Brut",
+    "The Rakes"
+  ],
+  "member_projects": [
+    "Franz Ferdinand"
+  ],
+  "commentary": "Formed in Glasgow in 2006, Correcto brought together Franz Ferdinand bassist Paul Thomson with Danny Saunders, Patrick Doyle and Richard Wright. Originally conceived as a side project, the band quickly developed its own identity through a series of live performances and a self-titled album released on Domino Records. Although short-lived, Correcto earned a reputation as an entertaining cult favourite within Scotland's indie scene.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2008, Do It Better became one of Correcto's most recognisable tracks. Its wiry guitars, offbeat lyrics and energetic delivery captured the spirit of the band's brief but memorable existence.",
+  "album_commentary": "Correcto (2008) was the band's only studio album. Released through Domino Records, it featured Do It Better and showcased the group's blend of post-punk influences, humour and DIY energy. The album remains the sole document of the project's short lifespan.",
+  "influences": [
+    "The Fall",
+    "Wire",
+    "Buzzcocks",
+    "Pixies"
+  ],
+  "album_artwork": "/images/artwork/album-correcto.jpg",
+  "confidence": "Medium",
+  "key_track_discogs": "https://www.discogs.com/release/13381147-Correcto-Do-It-Better",
+  "tags": [
+    "One Album Wonder"
+  ]
+}

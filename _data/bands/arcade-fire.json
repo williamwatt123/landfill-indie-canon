@@ -1,0 +1,61 @@
+{
+  "slug": "arcade-fire",
+  "band": "Arcade Fire",
+  "logo": "/images/logos/arcade-fire.png",
+  "track": "Rebellion (Lies)",
+  "country": [
+    "Canada"
+  ],
+  "city": "Montreal",
+  "start_year": "2001",
+  "end_year": "",
+  "label": [
+    "Merge Records"
+  ],
+  "scene": [],
+  "description": "Arcade Fire are a Montreal-based indie-rock collective whose music combines orchestral arrangements, multiple instruments and ambitious songcraft. Their sound draws on indie rock, art rock and baroque pop, with a focus on large-scale themes and ensemble performances.",
+  "photo": "/images/bands/arcade-fire.jpg",
+  "artwork": "/images/artwork/rebellion-lies.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arcade_Fire",
+  "discogs": "https://www.discogs.com/artist/281232-Arcade-Fire",
+  "bandcamp": "",
+  "website": "https://www.arcadefire.com/",
+  "youtube": "https://www.youtube.com/embed/8vN2vqaEBhM",
+  "key_tracks": [
+    "Rebellion (Lies)",
+    "Wake Up",
+    "Neighborhood #1 (Tunnels)"
+  ],
+  "key_album": "Funeral",
+  "key_album_discogs": "https://www.discogs.com/master/1945-Arcade-Fire-Funeral",
+  "similar_artists": [
+    "LCD Soundsystem",
+    "Wolf Parade",
+    "Broken Social Scene"
+  ],
+  "member_projects": [
+    "Bell Orchestre"
+  ],
+  "commentary": "Formed in Montreal in 2001 by Win Butler and Régine Chassagne, Arcade Fire emerged as one of the defining indie bands of the 2000s following the success of Funeral. Subsequent albums including Neon Bible, The Suburbs and Reflektor expanded their audience internationally, with The Suburbs winning the Grammy Award for Album of the Year in 2011. The band remain active and have released seven studio albums.",
+  "genre": [
+    "Indie Rock",
+    "Baroque Pop",
+    "Post-Punk",
+    "Synth-Pop"
+  ],
+  "track_commentary": "Released in 2005, Rebellion (Lies) remains one of Arcade Fire's most recognisable songs. Combining communal vocals with beautifully arranged instrumentation, it captures both the energy and emotional intensity of Funeral.",
+  "album_commentary": "Funeral (2004) was Arcade Fire's debut album. Written during a period when several band members experienced family bereavements, the album featured songs including Wake Up, Rebellion (Lies) and Neighborhood #1 (Tunnels). It topped several year-end critics' lists and established the band's international reputation.",
+  "influences": [
+    "Neutral Milk Hotel",
+    "The Smiths",
+    "Echo & The Bunnymen",
+    "David Bowie",
+    "New Order"
+  ],
+  "album_artwork": "/images/artwork/album-funeral.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/5436-Arcade-Fire-Rebellion-Lies",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

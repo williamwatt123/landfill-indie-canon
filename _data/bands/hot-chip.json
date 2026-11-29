@@ -1,0 +1,60 @@
+{
+  "slug": "hot-chip",
+  "band": "Hot Chip",
+  "logo": "/images/logos/hot-chip.png",
+  "track": "Ready for the Floor",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2000",
+  "end_year": "",
+  "label": [
+    "DFA",
+    "EMI"
+  ],
+  "scene": [],
+  "description": "Hot Chip are an English group whose music combines electronic dance music, synth-pop and quirky pop songwriting. Their sound balances emotional warmth, inventive production and an unmistakable sense of fun.",
+  "photo": "/images/bands/hot-chip.jpg",
+  "artwork": "/images/artwork/ready-for-the-floor.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hot_Chip",
+  "discogs": "https://www.discogs.com/artist/159840-Hot-Chip",
+  "bandcamp": "",
+  "website": "https://www.hotchip.co.uk/",
+  "youtube": "https://www.youtube.com/embed/Ah_QkwK4FY8",
+  "key_tracks": [
+    "Ready for the Floor",
+    "Over and Over",
+    "Boy from School"
+  ],
+  "key_album": "Made in the Dark",
+  "key_album_discogs": "https://www.discogs.com/master/44269-Hot-Chip-Made-In-The-Dark",
+  "similar_artists": [
+    "LCD Soundsystem",
+    "Cut Copy",
+    "Friendly Fires"
+  ],
+  "member_projects": [
+    "The 2 Bears"
+  ],
+  "commentary": "Formed in London in the early 2000s by Alexis Taylor and Joe Goddard, Hot Chip gradually evolved from a bedroom recording project into one of Britain's most respected electronic acts. Albums such as The Warning, Made in the Dark and One Life Stand established the band internationally, while their ability to combine dancefloor rhythms with heartfelt songwriting earned them a loyal following. The group remain active and continue to release music.",
+  "genre": [
+    "Indietronica",
+    "Synth-Pop",
+    "Electropop"
+  ],
+  "track_commentary": "Released in 2008, Ready for the Floor became Hot Chip's biggest hit and one of the defining electronic singles of the decade. Its irresistible groove and playful songwriting helped bring the band to a mainstream audience.",
+  "album_commentary": "Made in the Dark (2008) was Hot Chip's fourth album. Featuring Ready for the Floor, One Pure Thought and Wrestlers, it showcased the group's ability to combine emotional songwriting with inventive electronic production.",
+  "influences": [
+    "Prince",
+    "Kraftwerk",
+    "Tom Tom Club",
+    "Brian Eno"
+  ],
+  "album_artwork": "/images/artwork/album-made-in-the-dark.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/12964433-Hot-Chip-Ready-For-The-Floor",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}

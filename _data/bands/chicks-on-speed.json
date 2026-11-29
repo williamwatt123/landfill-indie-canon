@@ -1,0 +1,58 @@
+{
+  "slug": "chicks-on-speed",
+  "band": "Chicks On Speed",
+  "logo": "/images/logos/chicks-on-speed.png",
+  "track": "Wordy Rappinghood",
+  "country": [
+    "Germany",
+    "USA"
+  ],
+  "city": "Munich",
+  "start_year": "1997",
+  "end_year": "",
+  "label": [
+    "Chicks On Speed Records"
+  ],
+  "scene": [],
+  "description": "Chicks On Speed were a multimedia collective whose music combined electroclash, performance art, fashion and experimental pop. Their work blurred the boundaries between visual art, electronic music and cultural commentary.",
+  "photo": "/images/bands/chicks-on-speed.jpg",
+  "artwork": "/images/artwork/wordy-rappinghood.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chicks_on_Speed",
+  "discogs": "https://www.discogs.com/artist/21747-Chicks-On-Speed",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/g_1kziD6Lec",
+  "key_tracks": [
+    "Wordy Rappinghood",
+    "We Don't Play Guitars",
+    "Kaltes Klares Wasser"
+  ],
+  "key_album": "99 Cents",
+  "key_album_discogs": "https://www.discogs.com/master/39865-Chicks-On-Speed-99-",
+  "similar_artists": [
+    "Ladytron",
+    "Peaches",
+    "The Knife"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Munich during the late 1990s by art-school collaborators Melissa Logan, Alex Murray-Leslie and Kiki Moorse, Chicks On Speed became one of the defining acts of the electroclash movement. Blending music, fashion, design and performance art, they built an international following through provocative live shows and a series of genre-defying releases. Albums such as 99 Cents expanded their audience beyond the art world while maintaining the group's experimental approach.",
+  "genre": [
+    "Electroclash",
+    "Indietronica",
+    "Electropop"
+  ],
+  "track_commentary": "Released in 2003, Wordy Rappinghood reimagined the Tom Tom Club classic for a new generation. Its playful vocal delivery and electronic production captured the group's irreverent approach and became one of their best-known recordings.",
+  "album_commentary": "99 Cents (2003) was Chicks On Speed's breakthrough album. Featuring Wordy Rappinghood, We Don't Play Guitars and Fashion Rules, it helped establish the collective as one of the leading voices of the electroclash era while showcasing their mix of art, fashion and electronic music.",
+  "influences": [
+    "Le Tigre",
+    "Peaches",
+    "Kraftwerk",
+    "Yoko Ono"
+  ],
+  "album_artwork": "/images/artwork/album-99-cents.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1382750-Chicks-On-Speed-Wordy-Rappinghood",
+  "tags": [
+    "Female Fronted"
+  ]
+}

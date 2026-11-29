@@ -1,0 +1,56 @@
+{
+  "slug": "filthy-dukes",
+  "band": "Filthy Dukes",
+  "logo": "/images/logos/filthy-dukes.png",
+  "track": "This Rhythm",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2008",
+  "end_year": "",
+  "label": [
+    "Fiction Records"
+  ],
+  "scene": [],
+  "description": "Filthy Dukes combined dance-punk, electronic music and indie-rock influences into a sleek club-oriented sound. Their music blended synthesizers, driving rhythms and collaborations with a range of guest vocalists.",
+  "photo": "/images/bands/filthy-dukes.jpg",
+  "artwork": "/images/artwork/this-rhythm.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Filthy_Dukes",
+  "discogs": "https://www.discogs.com/artist/426480-Filthy-Dukes",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/dPD0jB53Vbo",
+  "key_tracks": [
+    "This Rhythm",
+    "Messages",
+    "Nonsense in the Dark"
+  ],
+  "key_album": "Nonsense in the Dark",
+  "key_album_discogs": "https://www.discogs.com/master/149072-Filthy-Dukes-Nonsense-In-The-Dark",
+  "similar_artists": [
+    "Friendly Fires",
+    "Cut Copy",
+    "Hot Chip"
+  ],
+  "member_projects": [],
+  "commentary": "Originally known as DJs and promoters within London's club scene, Filthy Dukes evolved into a recording project that captured the crossover between indie music and dance culture during the late 2000s. Their debut album Nonsense in the Dark featured contributions from artists including Tommy Sparks and We Have Band, helping establish the project as a notable part of Britain's indie-electronic movement.",
+  "genre": [
+    "Indietronica",
+    "Dance-Punk"
+  ],
+  "track_commentary": "Released in 2009, This Rhythm became Filthy Dukes' best-known track. Built around pulsing electronics and dancefloor momentum, it exemplified the indie-disco sound that defined the project.",
+  "album_commentary": "Nonsense in the Dark (2009) was Filthy Dukes' debut album. Featuring This Rhythm and a number of high-profile guest appearances, it captured the collision of indie rock and electronic music that characterised the era.",
+  "influences": [
+    "New Order",
+    "LCD Soundsystem",
+    "David Bowie",
+    "Daft Punk"
+  ],
+  "album_artwork": "/images/artwork/album-nonsense-in-the-dark.jpg",
+  "confidence": "Medium",
+  "key_track_discogs": "https://www.discogs.com/master/149070-Filthy-Dukes-This-Rhythm",
+  "tags": [
+    "One Album Wonder"
+  ]
+}

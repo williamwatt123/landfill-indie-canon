@@ -1,0 +1,56 @@
+{
+  "slug": "hard-fi",
+  "band": "Hard-Fi",
+  "logo": "/images/logos/hard-fi.png",
+  "track": "Hard to Beat",
+  "country": [
+    "England"
+  ],
+  "city": "Staines-upon-Thames",
+  "start_year": "2003",
+  "end_year": "",
+  "label": [
+    "Atlantic"
+  ],
+  "scene": [
+    "Landfill Indie"
+  ],
+  "description": "Hard-Fi were a Staines band whose music combined indie rock, ska, dub and Britpop influences with sharp observations of modern British life. Their songs blended catchy hooks with stories of work, nightlife and suburban frustrations.",
+  "photo": "/images/bands/hard-fi.jpg",
+  "artwork": "/images/artwork/hard-to-beat.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hard-Fi",
+  "discogs": "https://www.discogs.com/artist/311651-Hard-Fi",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/ch6qy0qdifc",
+  "key_tracks": [
+    "Hard to Beat",
+    "Living for the Weekend",
+    "Cash Machine"
+  ],
+  "key_album": "Stars of CCTV",
+  "key_album_discogs": "https://www.discogs.com/master/70683-Hard-Fi-Stars-Of-CCTV",
+  "similar_artists": [
+    "The Enemy",
+    "The Twang",
+    "Razorlight"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Staines in the early 2000s, Hard-Fi recorded much of their early material in a disused taxi office before attracting industry attention. Their debut album Stars of CCTV became one of the surprise success stories of 2005, earning a Mercury Prize nomination and producing a string of hit singles. Although later albums could not match the impact of their debut, the band remained one of the defining British guitar acts of the era.",
+  "genre": [
+    "Indie Rock",
+    "Ska"
+  ],
+  "track_commentary": "Released in 2005, Hard to Beat became Hard-Fi's breakthrough single. Its blend of everyday storytelling, infectious hooks and danceable rhythms helped propel the band from local hopefuls to national success.",
+  "album_commentary": "Stars of CCTV (2005) was Hard-Fi's debut album. Featuring Hard to Beat, Cash Machine and Living for the Weekend, it earned a Mercury Prize nomination and established the band as one of Britain's most successful new acts of the decade.",
+  "influences": [
+    "The Clash",
+    "The Specials",
+    "The Jam",
+    "Dexys Midnight Runners"
+  ],
+  "album_artwork": "/images/artwork/album-stars-of-cctv.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/699918-Hard-Fi-Hard-To-Beat",
+  "tags": []
+}

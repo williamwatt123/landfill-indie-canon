@@ -1,0 +1,55 @@
+{
+  "slug": "snow-patrol",
+  "band": "Snow Patrol",
+  "logo": "/images/logos/snow-patrol.png",
+  "track": "Chasing Cars",
+  "country": [
+    "Scotland",
+    "Northern Ireland"
+  ],
+  "city": "Dundee / Belfast",
+  "start_year": "1994",
+  "end_year": "",
+  "label": [
+    "Polydor",
+    "Fiction Records"
+  ],
+  "scene": [],
+  "description": "Snow Patrol are a Scottish-Northern Irish band known for emotional songwriting, atmospheric arrangements and anthemic melodies. Their music combines alternative rock with heartfelt lyrics and a strong sense of widescreen drama.",
+  "photo": "/images/bands/snow-patrol.jpg",
+  "artwork": "/images/artwork/chasing-cars.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Snow_Patrol",
+  "discogs": "https://www.discogs.com/artist/21757-Snow-Patrol",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/GemKqzILV4w",
+  "key_tracks": [
+    "Chasing Cars",
+    "Run",
+    "Open Your Eyes"
+  ],
+  "key_album": "Eyes Open",
+  "key_album_discogs": "https://www.discogs.com/master/120075-Snow-Patrol-Eyes-Open",
+  "similar_artists": [
+    "Keane",
+    "Coldplay",
+    "Athlete"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Dundee in 1994, Snow Patrol spent several years building an audience before achieving a breakthrough with Final Straw. Their success grew dramatically with Eyes Open, which became one of the best-selling albums in British chart history and transformed the band into international stars. Led by Gary Lightbody's songwriting, Snow Patrol remained one of the most successful British guitar bands of the 2000s while continuing to release new music.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2006, Chasing Cars became Snow Patrol's defining song and one of the most successful singles of the decade. Its simple arrangement and emotional directness helped it become a global hit and a fixture of television, film and radio.",
+  "album_commentary": "Eyes Open (2006) was Snow Patrol's fourth album and commercial peak. Featuring Chasing Cars, Open Your Eyes and You're All I Have, it became one of the best-selling albums of the decade and established the band as global stars.",
+  "influences": [
+    "R.E.M.",
+    "U2",
+    "Teenage Fanclub",
+    "Grandaddy"
+  ],
+  "album_artwork": "/images/artwork/album-eyes-open.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/11782069-Snow-Patrol-Chasing-Cars",
+  "tags": []
+}

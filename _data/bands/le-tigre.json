@@ -1,0 +1,60 @@
+{
+  "slug": "le-tigre",
+  "band": "Le Tigre",
+  "logo": "/images/logos/le-tigre.png",
+  "track": "TKO",
+  "country": [
+    "USA"
+  ],
+  "city": "New York City",
+  "start_year": "1998",
+  "end_year": "",
+  "label": [
+    "Mr. Lady",
+    "Universal Music"
+  ],
+  "scene": [],
+  "description": "Le Tigre were a New York group whose music combined punk politics, electronic production and playful pop sensibilities. Their songs fused danceable beats with confrontational lyrics and a strong DIY ethos.",
+  "photo": "/images/bands/le-tigre.jpg",
+  "artwork": "/images/artwork/tko.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Le_Tigre",
+  "discogs": "https://www.discogs.com/artist/40310-Le-Tigre",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/aqhntKPh2EY",
+  "key_tracks": [
+    "TKO",
+    "Deceptacon",
+    "Hot Topic"
+  ],
+  "key_album": "This Island",
+  "key_album_discogs": "https://www.discogs.com/master/96934-Le-Tigre-This-Island",
+  "similar_artists": [
+    "Chicks On Speed",
+    "Fischerspooner",
+    "Peaches"
+  ],
+  "member_projects": [
+    "Julie Ruin"
+  ],
+  "commentary": "Formed in 1998 by Kathleen Hanna after the breakup of Bikini Kill, Le Tigre became one of the most influential groups to emerge from the feminist punk underground. Their fusion of electronic music, activism and pop culture references earned them a devoted following while helping shape the electroclash movement. Through a series of acclaimed releases, the group expanded beyond the riot grrrl scene before disbanding in the mid-2000s.",
+  "genre": [
+    "Electroclash",
+    "Dance-Punk"
+  ],
+  "track_commentary": "Released in 2004, TKO became one of Le Tigre's best-known songs. Combining infectious electronic production with a sharp pop sensibility, it introduced the group to a wider audience.",
+  "album_commentary": "This Island (2004) was Le Tigre's third and final studio album. Featuring TKO and New Kicks, it marked their move toward a more polished sound while retaining the political edge and energy that defined the band.",
+  "influences": [
+    "The Slits",
+    "ESG",
+    "Bikini Kill",
+    "Devo"
+  ],
+  "album_artwork": "/images/artwork/album-this-island.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1035221-Le-Tigre-TKO",
+  "tags": [
+    "Female Fronted",
+    "Cult Favourite"
+  ]
+}

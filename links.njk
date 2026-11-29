@@ -1,0 +1,156 @@
+---
+layout: base.njk
+title: Links & References
+permalink: /links/
+currentPage: links
+---
+{% set books = [
+
+{
+  title: "Meet Me In The Bathroom",
+  author: "Lizzy Goodman",
+  year: "2017",
+  description: "Oral history of the New York indie scene."
+},
+
+{
+  title: "Rip It Up And Start Again",
+  author: "Simon Reynolds",
+  year: "2005",
+  description: "Essential guide to post-punk and alternative music."
+},
+{
+  title: "The World Was a Mess But His Hair Was Perfect: The Last Indie Music Scene 2000-2010",
+  author: "Janine Warren",
+  year: "2026",
+  description: "Overview of Noughties UK Indie Scene"
+}
+] %}
+{% set links = [
+
+{
+  name: "The Quiet Rise of Acoustic Indie",
+  source: "The Independent",
+  url: "https://www.independent.co.uk/arts-entertainment/music/features/acoustic-indie-kings-of-convenience-dido-b1862577.html",
+  description: "Acoustic indie and artists such as Kings of Convenience."
+},
+
+{
+  name: "One Great Summer",
+  source: "Lord Gloom",
+  url: "https://lordgloom.org/2025/10/17/one-great-summer/",
+  description: "Personal reflections on indie music discoveries."
+},
+
+{
+  name: "Romo, Skunk Rock and Shroomadelica",
+  source: "The Guardian",
+  url: "https://www.theguardian.com/music/musicblog/2014/mar/17/romo-skunk-rock-shroomadelica-music-genres",
+  description: "Guide to forgotten and unusual music genres."
+},
+
+{
+  name: "The Rise and Fall of New Rave",
+  source: "Vice",
+  url: "https://www.vice.com/en/article/the-glorious-messy-rise-and-fall-of-new-rave/",
+  description: "Overview of the New Rave movement and its key bands."
+},
+
+{
+  name: "The 50 Greatest Landfill Indie Songs",
+  source: "Vice",
+  url: "https://www.vice.com/en/article/the-top-50-greatest-landfill-indie-songs-of-all-time/",
+  description: "A celebration of the Landfill Indie era."
+}
+
+] %}
+{% include "masthead.njk" %}
+<h1 class="page-title">
+Be My Light Be My Guide
+</h1>
+<div class="links-page-layout">
+
+  <div class="links-main-content">
+
+    <div class="homepage-section">
+
+      <p>
+        Every journey needs a few signposts.
+      </p>
+
+      <p>
+        The Indiepop Pages has benefited enormously from the work of music writers, archivists, collectors and enthusiasts who have documented independent music through the years.
+      </p>
+
+
+    </div>
+
+    <div class="homepage-section">
+
+  <h2>Read It In Books</h2>
+
+  {% for book in books %}
+
+    <div class="reference-row">
+
+      <div class="reference-title">
+        • {{ book.title }}
+      </div>
+
+      <div class="reference-detail">
+        {{ book.author }} ({{ book.year }})
+        |
+        {{ book.description }}
+      </div>
+
+    </div>
+
+  {% endfor %}
+
+</div>
+
+<div class="homepage-section">
+
+  <h2>I Need Direction</h2>
+
+  {% for link in links %}
+
+    <div class="reference-row">
+
+      <div class="reference-title">
+
+        • <a
+            href="{{ link.url }}"
+            target="_blank">
+
+            {{ link.name }}
+
+          </a>
+
+      </div>
+
+      <div class="reference-detail">
+
+        {{ link.source }}
+        |
+        {{ link.description }}
+
+      </div>
+
+    </div>
+
+  {% endfor %}
+
+</div>
+
+  </div>
+
+  <div class="links-side-image">
+
+    <img
+      src="/images/site/signpost.png"
+      alt="The Indiepop Pages Signpost"
+      class="links-image">
+
+  </div>
+  {% include "masthead-scripts.njk" %}

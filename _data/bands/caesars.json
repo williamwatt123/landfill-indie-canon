@@ -1,0 +1,55 @@
+{
+  "slug": "caesars",
+  "band": "Caesars",
+  "logo": "/images/logos/caesars.png",
+  "track": "Jerk It Out",
+  "country": [
+    "Sweden"
+  ],
+  "city": "Stockholm",
+  "start_year": "1995",
+  "end_year": "2012",
+  "label": [
+    "Virgin",
+    "Dolores"
+  ],
+  "scene": [],
+  "description": "Caesars were a Swedish band whose music combined garage-rock guitars, infectious melodies and classic pop songwriting. Their sound balanced raw energy with catchy hooks, producing a string of upbeat singles that found audiences well beyond Scandinavia.",
+  "photo": "/images/bands/caesars.jpg",
+  "artwork": "/images/artwork/jerk-it-out.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Caesars_(band)",
+  "discogs": "https://www.discogs.com/artist/164109-Caesars",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/w869Avr_fXI",
+  "key_tracks": [
+    "Jerk It Out",
+    "It's Not the Fall That Hurts",
+    "Paper Tigers"
+  ],
+  "key_album": "Paper Tigers",
+  "key_album_discogs": "https://www.discogs.com/master/150608-Caesars-Paper-Tigers",
+  "similar_artists": [
+    "Peter Bjorn & John",
+    "The Hives",
+    "The Sounds"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Stockholm in the mid-1990s, Caesars built a strong reputation in Sweden before achieving international recognition with Jerk It Out. The song became a global hit through its use in advertising campaigns, video games and television, introducing the band to a much wider audience. Although they remained particularly successful in Scandinavia, Caesars continued releasing music until their eventual split in 2012.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2002, Jerk It Out became Caesars' signature song and international breakthrough. Its instantly recognisable organ riff and infectious melody helped it find success around the world, becoming one of the most widely recognised indie tracks of the decade.",
+  "album_commentary": "Paper Tigers (2005) was the album that brought Caesars their greatest international exposure. Featuring Jerk It Out, It's Not the Fall That Hurts and Paper Tigers, it perfectly captured the band's blend of garage-rock energy and classic pop hooks.",
+  "influences": [
+    "The Kinks",
+    "The Ramones",
+    "David Bowie",
+    "T. Rex"
+  ],
+  "album_artwork": "/images/artwork/album-paper-tigers.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/4419274-Caesars-Jerk-It-Out-The-Jason-Nevins-Remixes",
+  "tags": []
+}

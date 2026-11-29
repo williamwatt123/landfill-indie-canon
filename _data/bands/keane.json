@@ -1,0 +1,54 @@
+{
+  "slug": "keane",
+  "band": "Keane",
+  "logo": "/images/logos/keane.png",
+  "track": "Somewhere Only We Know",
+  "country": [
+    "England"
+  ],
+  "city": "Battle, East Sussex",
+  "start_year": "1995",
+  "end_year": "",
+  "label": [
+    "Island Records"
+  ],
+  "scene": [],
+  "description": "Keane are an English band known for piano-led songwriting, emotional vocals and anthemic melodies. Their music achieved a distinctive sound by largely dispensing with guitars and placing the piano at the centre of their arrangements.",
+  "photo": "/images/bands/keane.jpg",
+  "artwork": "/images/artwork/somewhere-only-we-know.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Keane_(band)",
+  "discogs": "https://www.discogs.com/artist/234647-Keane",
+  "bandcamp": "",
+  "website": "https://www.keaneofficial.com/",
+  "youtube": "https://www.youtube.com/embed/Oextk-If8HQ",
+  "key_tracks": [
+    "Somewhere Only We Know",
+    "Everybody's Changing",
+    "This Is the Last Time"
+  ],
+  "key_album": "Hopes and Fears",
+  "key_album_discogs": "https://www.discogs.com/master/101340-Keane-Hopes-And-Fears",
+  "similar_artists": [
+    "Coldplay",
+    "Snow Patrol",
+    "Athlete"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in East Sussex by school friends Tom Chaplin, Tim Rice-Oxley and Richard Hughes, Keane rose rapidly to prominence following the release of their debut album Hopes and Fears. The album became one of the UK's best-selling records of the decade and established the group internationally. Subsequent albums expanded their sound while maintaining a reputation for melodic songwriting, and the band returned in 2019 after a prolonged hiatus.",
+  "genre": [
+    "Indie Rock",
+    "Synth-Pop"
+  ],
+  "track_commentary": "Released in 2004, Somewhere Only We Know became Keane's breakthrough single. Its memorable piano motif and heartfelt lyrics helped introduce the band to a worldwide audience.",
+  "album_commentary": "Hopes and Fears (2004) was Keane's debut album. Featuring Somewhere Only We Know, Everybody's Changing and Bedshaped, it became one of the best-selling albums in UK chart history and established the band as international stars.",
+  "influences": [
+    "U2",
+    "Coldplay",
+    "The Beatles",
+    "David Bowie"
+  ],
+  "album_artwork": "/images/artwork/album-hopes-and-fears.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/101343-Keane-Somewhere-Only-We-Know",
+  "tags": []
+}

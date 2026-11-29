@@ -1,0 +1,56 @@
+{
+  "slug": "foals",
+  "band": "Foals",
+  "logo": "/images/logos/foals.png",
+  "track": "Hummer",
+  "country": [
+    "England"
+  ],
+  "city": "Oxford",
+  "start_year": "2005",
+  "end_year": "",
+  "label": [
+    "Transgressive Records",
+    "Warner Bros. Records"
+  ],
+  "scene": [],
+  "description": "Foals are an English band whose music combines intricate guitar work, rhythmic complexity and an evolving approach to songwriting. Their sound has expanded from angular dance-punk beginnings into a broader blend of indie rock, electronic textures and arena-sized melodies.",
+  "photo": "/images/bands/foals.jpg",
+  "artwork": "/images/artwork/hummer.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Foals",
+  "discogs": "https://www.discogs.com/artist/648691-Foals",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/c1XCjp5Q_Bw",
+  "key_tracks": [
+    "Hummer",
+    "Cassius",
+    "Balloons"
+  ],
+  "key_album": "Antidotes",
+  "key_album_discogs": "https://www.discogs.com/master/8248-Foals-Antidotes",
+  "similar_artists": [
+    "Bloc Party",
+    "Late of the Pier",
+    "Friendly Fires"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Oxford in 2005 from the ashes of several local bands, Foals quickly emerged as one of the most ambitious acts of the late-2000s indie scene. Their debut album Antidotes established their reputation for inventive musicianship, while subsequent releases saw the band broaden their sound and audience. Following the departure of bassist Walter Gervers and later keyboardist Edwin Congreave, Foals continued to evolve, becoming one of Britain's most successful festival headliners.",
+  "genre": [
+    "Indie Rock",
+    "Dance-Punk",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2007, Hummer captured the frenetic energy of Foals' early years. Its intricate rhythms, intertwining guitars and relentless momentum helped establish the band's reputation as one of the most exciting new acts in British indie music.",
+  "album_commentary": "Antidotes (2008) was Foals' debut album. Featuring Cassius, Red Socks Pugie and Olympic Airways, it introduced the band's distinctive blend of math rock, dance-punk and indie rock, laying the foundations for their later success.",
+  "influences": [
+    "Talking Heads",
+    "Bloc Party",
+    "Battles",
+    "Fugazi"
+  ],
+  "album_artwork": "/images/artwork/album-antidotes.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/223618-Foals-Hummer",
+  "tags": []
+}

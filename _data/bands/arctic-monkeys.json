@@ -1,0 +1,62 @@
+{
+  "slug": "arctic-monkeys",
+  "band": "Arctic Monkeys",
+  "logo": "/images/logos/arctic-monkeys.jpg",
+  "track": "Mardy Bum",
+  "country": [
+    "England"
+  ],
+  "city": "Sheffield",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Domino"
+  ],
+  "scene": [],
+  "description": "Arctic Monkeys are a Sheffield indie-rock band whose music combines sharp observational lyrics with memorable guitar riffs. Their work has encompassed indie rock, post-punk revival, psychedelic rock and lounge-influenced pop.",
+  "photo": "/images/bands/arctic-monkeys.jpg",
+  "artwork": "/images/artwork/mardy-bum.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arctic_Monkeys",
+  "discogs": "https://www.discogs.com/artist/391170-Arctic-Monkeys",
+  "bandcamp": "",
+  "website": "https://www.arcticmonkeys.com/",
+  "youtube": "https://www.youtube.com/embed/Sy3-CYrFpWw",
+  "key_tracks": [
+    "Mardy Bum",
+    "I Bet You Look Good On The Dancefloor",
+    "A Certain Romance"
+  ],
+  "key_album": "Whatever People Say I Am, That's What I'm Not",
+  "key_album_discogs": "https://www.discogs.com/master/76279-Arctic-Monkeys-Whatever-People-Say-I-Am-Thats-What-Im-Not",
+  "similar_artists": [
+    "The Libertines",
+    "The Cribs",
+    "Milburn"
+  ],
+  "member_projects": [
+    "The Last Shadow Puppets"
+  ],
+  "commentary": "Formed in Sheffield in 2002, Arctic Monkeys became one of the defining British bands of the 21st century after building an audience through internet file-sharing and releasing the record-breaking debut album Whatever People Say I Am, That's What I'm Not. Successive albums including Favourite Worst Nightmare, Humbug, AM and The Car saw the band continually reinvent their sound while remaining one of Britain's most commercially and critically successful groups.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock",
+    "Post-Punk",
+    "Neo-Psychedelia",
+    "Baroque Pop"
+  ],
+  "tags": [
+    "Indie Disco Classics"
+  ],
+  "track_commentary": "Mardy-bum is a much loved album track from the Arctics' debut, Whatever People Say I Am, That's What I'm Not (2006), its a prime example of Alex Turner's witty lyrics and brings us back to a time when he still sang in his sheffield accent",
+  "album_commentary": "AM (2013) was Arctic Monkeys' fifth studio album. Featuring Do I Wanna Know?, Arabella, R U Mine? and Why'd You Only Call Me When You're High?, it became the band's biggest international success and won the Brit Award for British Album of the Year.",
+  "influences": [
+    "The Strokes",
+    "The Libertines",
+    "The Smiths",
+    "The Jam",
+    "Serge Gainsbourg"
+  ],
+  "album_artwork": "/images/artwork/album-whatever-people-say-i-am-that-s-what-i-m-not.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/13223840-Arctic-Monkeys-Four-Out-Of-Five"
+}

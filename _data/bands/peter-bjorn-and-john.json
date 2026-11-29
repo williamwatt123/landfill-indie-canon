@@ -1,0 +1,55 @@
+{
+  "slug": "peter-bjorn-and-john",
+  "band": "Peter Bjorn & John",
+  "logo": "/images/logos/peter-bjorn-and-john.png",
+  "track": "Young Folks",
+  "country": [
+    "Sweden"
+  ],
+  "city": "Stockholm",
+  "start_year": "1999",
+  "end_year": "",
+  "label": [
+    "V2",
+    "Wichita"
+  ],
+  "scene": [],
+  "description": "Peter Bjorn and John are a Swedish trio known for melodic songwriting, inventive arrangements and an effortless blend of indie rock and pop. Their music combines Scandinavian indie sensibilities with timeless pop craftsmanship.",
+  "photo": "/images/bands/peter-bjorn-and-john.jpg",
+  "artwork": "/images/artwork/young-folks.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Peter_Bjorn_and_John",
+  "discogs": "https://www.discogs.com/artist/540163-Peter-Bjorn-And-John",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/iArXv64tCJA",
+  "key_tracks": [
+    "Young Folks",
+    "Amsterdam",
+    "Objects of My Affection"
+  ],
+  "key_album": "Writer's Block",
+  "key_album_discogs": "https://www.discogs.com/master/3937-Peter-Bjorn-And-John-Writers-Block",
+  "similar_artists": [
+    "Lykke Li",
+    "Kings of Convenience",
+    "The Concretes"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Stockholm in 1999, Peter Bjorn and John spent several years building an audience before achieving international recognition with Writer's Block. The success of Young Folks transformed the group from respected indie musicians into global stars, while later albums demonstrated a willingness to experiment beyond the sound that first made them famous. The trio have remained active while also pursuing a variety of solo projects.",
+  "genre": [
+    "Neo-Psychedelia",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2006, Young Folks became one of the most recognisable indie songs of the decade. Its whistled melody and guest vocal from Victoria Bergsman helped turn the track into an international hit.",
+  "album_commentary": "Writer's Block (2006) was Peter Bjorn and John's breakthrough album. Featuring Young Folks, Amsterdam and Objects of My Affection, it brought the Swedish trio worldwide attention and remains their defining release.",
+  "influences": [
+    "The Beach Boys",
+    "Belle and Sebastian",
+    "Television",
+    "Depeche Mode"
+  ],
+  "album_artwork": "/images/artwork/album-writer-s-block.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/754371-Peter-Bjorn-John-Young-Folks",
+  "tags": []
+}

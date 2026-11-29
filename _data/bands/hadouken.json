@@ -1,0 +1,59 @@
+{
+  "slug": "hadouken",
+  "band": "Hadouken!",
+  "logo": "/images/logos/hadouken.png",
+  "track": "That Boy This Girl",
+  "country": [
+    "England"
+  ],
+  "city": "Leeds / London",
+  "start_year": "2006",
+  "end_year": "2014",
+  "label": [
+    "Surface Noise",
+    "Ministry of Sound"
+  ],
+  "scene": [
+    "New Rave"
+  ],
+  "description": "Hadouken! were an English band who fused electronic music, grime, indie rock and rave influences into a loud and energetic hybrid. Their music reflected the internet-driven youth culture of the late 2000s and became closely associated with the New Rave movement.",
+  "photo": "/images/bands/hadouken.jpg",
+  "artwork": "/images/artwork/that-boy-this-girl.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hadouken!",
+  "discogs": "https://www.discogs.com/artist/744317-Hadouken!",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/Vya-GTQaz5w",
+  "key_tracks": [
+    "That Boy This Girl",
+    "Liquid Lives",
+    "Crank It Up"
+  ],
+  "key_album": "Music for an Accelerated Culture",
+  "key_album_discogs": "https://www.discogs.com/master/150967-Hadouken-Music-For-An-Accelerated-Culture",
+  "similar_artists": [
+    "Klaxons",
+    "Does It Offend You",
+    "Yeah?",
+    "Shitdisco"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Leeds in 2006, Hadouken! quickly became one of the most visible bands associated with New Rave. Their debut album Music for an Accelerated Culture captured the energy of the era and helped build a dedicated following through touring, festivals and online communities. The group later embraced heavier electronic influences before eventually announcing an indefinite hiatus in 2014.",
+  "genre": [
+    "Dance-Punk",
+    "Electropop",
+    "Electroclash"
+  ],
+  "track_commentary": "Released in 2007, That Boy This Girl became Hadouken!'s breakthrough single. Mixing electronic beats, shouted vocals and indie-rock energy, it helped establish the band as one of the leading names of the New Rave era.",
+  "album_commentary": "Music for an Accelerated Culture (2008) was Hadouken!'s debut album. Featuring That Boy This Girl, Liquid Lives and Leap of Faith, it captured the collision of indie rock, rave culture and electronic music that defined the band's early years.",
+  "influences": [
+    "The Prodigy",
+    "Dizzee Rascal",
+    "Justice",
+    "The Streets"
+  ],
+  "album_artwork": "/images/artwork/album-music-for-an-accelerated-culture.jpg",
+  "confidence": "High",
+  "key_track_discogs": "",
+  "tags": []
+}

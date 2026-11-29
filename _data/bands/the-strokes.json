@@ -1,0 +1,58 @@
+{
+  "slug": "the-strokes",
+  "band": "The Strokes",
+  "logo": "/images/logos/the-strokes.png",
+  "track": "Reptilia",
+  "country": [
+    "USA"
+  ],
+  "city": "New York City",
+  "start_year": "1998",
+  "end_year": "",
+  "label": [
+    "RCA"
+  ],
+  "scene": [],
+  "description": "The Strokes are a New York band whose music combines sharp guitar interplay, streamlined songwriting and Julian Casablancas' distinctive vocal style. Their sound helped redefine guitar music at the start of the 21st century.",
+  "photo": "/images/bands/the-strokes.jpg",
+  "artwork": "/images/artwork/reptilia.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Strokes",
+  "discogs": "https://www.discogs.com/artist/55980-The-Strokes",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/b8-tXG8KrWs",
+  "key_tracks": [
+    "Reptilia",
+    "Last Nite",
+    "Someday"
+  ],
+  "key_album": "Room on Fire",
+  "key_album_discogs": "https://www.discogs.com/master/1711966-The-Strokes-Room-On-Fire",
+  "similar_artists": [
+    "The Hives",
+    "The Libertines",
+    "The Vines"
+  ],
+  "member_projects": [
+    "Julian Casablancas + The Voidz"
+  ],
+  "commentary": "Formed in New York City in 1998, The Strokes became one of the most influential rock bands of their generation following the release of Is This It. Their stripped-back sound and effortless style inspired countless artists and helped spark the garage-rock revival of the early 2000s. Although later albums explored broader musical territory, the band retained a central role in modern rock music and remained a major influence on subsequent generations.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2003, Reptilia became one of The Strokes' most celebrated songs. Its driving guitar riff and relentless energy captured the band at their most immediate and exciting.",
+  "album_commentary": "Room on Fire (2003) was The Strokes' second album. Featuring Reptilia, 12:51 and The End Has No End, it successfully expanded on the sound of their debut while reinforcing their status as one of the world's most important rock bands.",
+  "influences": [
+    "Television",
+    "The Velvet Underground",
+    "The Stooges",
+    "The Cars"
+  ],
+  "album_artwork": "/images/artwork/album-room-on-fire.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/9969999-The-Strokes-Reptilia-Live-Big-Day-Out-2004",
+  "tags": [
+    "Indie Disco Classics"
+  ]
+}
