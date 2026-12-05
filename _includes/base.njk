@@ -2,8 +2,26 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>{{ title or "The Indiepop Pages" }}</title>
+
+  <title>
+    {% if band %}
+      {{ band.band }} | The Indiepop Pages
+    {% else %}
+      {{ title or "The Indiepop Pages" }}
+    {% endif %}
+  </title>
+
+  <meta
+    name="description"
+    content="{{ description or 'The Indiepop Pages is a celebration of lost bands, classic labels and hidden treasures from the world of independent music.' }}">
+
   <link rel="stylesheet" href="/assets/styles.css">
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="/images/site/dolphin.png">
+
 </head>
 
 <body>
