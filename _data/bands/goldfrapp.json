@@ -1,0 +1,59 @@
+{
+  "slug": "goldfrapp",
+  "band": "Goldfrapp",
+  "logo": "/images/logos/goldfrapp.png",
+  "track": "Ooh La La",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "1999",
+  "end_year": "",
+  "label": [
+    "Mute"
+  ],
+  "scene": [
+    "Electro Glam"
+  ],
+  "description": "Goldfrapp are an English electronic duo known for combining cinematic atmospheres, electronic experimentation and glamorous pop songwriting. Their work ranges from folktronica and ambient music to synth-pop and dancefloor anthems.",
+  "photo": "/images/bands/goldfrapp.jpg",
+  "artwork": "/images/artwork/goldfrapp-ooh-la-la.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Goldfrapp",
+  "discogs": "https://www.discogs.com/artist/2720",
+  "bandcamp": "https://goldfrapp.bandcamp.com/",
+  "website": "https://www.goldfrapp.com/",
+  "youtube": "https://www.youtube.com/embed/uco-2V4ytYQ",
+  "key_tracks": [
+    "Ooh La La",
+    "Strict Machine",
+    "Lovely Head"
+  ],
+  "key_album": "Felt Mountain",
+  "key_album_discogs": "https://www.discogs.com/master/37121-Goldfrapp-Felt-Mountain",
+  "key_track_discogs": "https://www.discogs.com/master/37271-Goldfrapp-Ooh-La-La",
+  "similar_artists": [
+    "Ladytron",
+    "Client",
+    "Röyksopp"
+  ],
+  "member_projects": [],
+  "commentary": "Formed by Alison Goldfrapp and Will Gregory, Goldfrapp first gained attention through the atmospheric debut Felt Mountain before reinventing themselves as one of the leading synth-pop acts of the 2000s. Albums such as Black Cherry and Supernature became hugely influential within indie-disco and electronic music circles, helping define the era's crossover between indie and dance music.",
+  "genre": [
+    "Synth-Pop",
+    "Electropop",
+    "Glam Rock"
+  ],
+  "track_commentary": "Released in 2005, Ooh La La became one of Goldfrapp's most recognisable songs. Its glam-rock influences and playful electronic production made it a defining indie-disco anthem.",
+  "album_commentary": "Felt Mountain (2000) was Goldfrapp's debut album. Featuring Utopia and Lovely Head, it introduced a cinematic and highly original sound that established the duo as one of Britain's most innovative electronic acts.",
+  "influences": [
+    "Kate Bush",
+    "T. Rex",
+    "Donna Summer",
+    "Brian Eno"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/goldfrapp-album-felt-mountain.jpg",
+  "tags": [
+    "New"
+  ]
+}

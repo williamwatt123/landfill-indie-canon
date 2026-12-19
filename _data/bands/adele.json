@@ -1,0 +1,57 @@
+{
+  "slug": "adele",
+  "band": "Adele",
+  "logo": "/images/logos/adele.png",
+  "track": "Chasing Pavements",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2006",
+  "end_year": "",
+  "label": [
+    "XL Recordings"
+  ],
+  "scene": [],
+  "description": "Adele is an English singer-songwriter known for powerful vocals, emotionally direct lyrics and classic soul influences. Her music combines timeless songwriting with contemporary pop production.",
+  "photo": "/images/bands/adele.jpg",
+  "artwork": "/images/artwork/adele-chasing-pavements.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adele",
+  "discogs": "https://www.discogs.com/artist/819015",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/08DjMT-qR9g",
+  "key_tracks": [
+    "Chasing Pavements",
+    "Rolling in the Deep",
+    "Hello"
+  ],
+  "key_album": "21",
+  "key_album_discogs": "https://www.discogs.com/master/303567-Adele-21",
+  "key_track_discogs": "https://www.discogs.com/master/57647-Adele-Chasing-Pavements",
+  "similar_artists": [
+    "Amy Winehouse",
+    "Duffy",
+    "Florence + The Machine"
+  ],
+  "member_projects": [],
+  "commentary": "Emerging from the BRIT School and signed to XL Recordings, Adele quickly established herself as one of Britain's most successful artists. Her breakthrough came with 21, which became one of the best-selling albums of the century and transformed her into a global superstar. Subsequent releases continued to break commercial records while cementing her reputation as one of her generation's defining voices.",
+  "genre": [
+    "Soul",
+    "Pop",
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2008, Chasing Pavements became Adele's breakthrough hit. Its emotional honesty and unforgettable chorus introduced audiences worldwide to her songwriting.",
+  "album_commentary": "21 (2011) was Adele's commercial and critical breakthrough. Featuring Rolling in the Deep, Someone Like You and Set Fire to the Rain, it became one of the best-selling albums of the modern era.",
+  "influences": [
+    "Etta James",
+    "Dusty Springfield",
+    "Ella Fitzgerald",
+    "Amy Winehouse"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/adele-album-21.jpg",
+  "tags": [
+    "New"
+  ]
+}

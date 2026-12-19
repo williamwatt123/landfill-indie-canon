@@ -1,0 +1,60 @@
+{
+  "slug": "monaco",
+  "band": "Monaco",
+  "logo": "/images/logos/monaco.png",
+  "track": "What Do You Want From Me?",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "1995",
+  "end_year": "2000",
+  "label": [
+    "Polydor",
+    "Mercury"
+  ],
+  "scene": [],
+  "description": "Monaco combined melodic rock songwriting with electronic textures and dance influences. The project blended New Order's rhythmic sensibilities with a more guitar-focused approach.",
+  "photo": "/images/bands/monaco.jpg",
+  "artwork": "/images/artwork/monaco-what-do-you-want-from-me.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Monaco_(band)",
+  "discogs": "https://www.discogs.com/artist/23667",
+  "bandcamp": "https://monacouk.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/WxZ9IFsGeXs",
+  "key_tracks": [
+    "What Do You Want From Me?",
+    "Sweet Lips",
+    "Shine"
+  ],
+  "key_album": "Music for Pleasure",
+  "key_album_discogs": "https://www.discogs.com/master/94750-Monaco-Music-For-Pleasure",
+  "key_track_discogs": "https://www.discogs.com/master/94755-Monaco-What-Do-You-Want-From-Me",
+  "similar_artists": [
+    "Electronic",
+    "Revenge",
+    "New Order"
+  ],
+  "member_projects": [
+    "New Order",
+    "Revenge"
+  ],
+  "commentary": "Created by New Order bassist Peter Hook and musician David Potts, Monaco emerged during a period of inactivity for New Order. The project achieved chart success with its debut single and produced two albums before members returned to other commitments.",
+  "genre": [
+    "Indie Rock",
+    "Synth-Pop"
+  ],
+  "track_commentary": "Released in 1997, What Do You Want From Me? became Monaco's breakthrough hit. Its memorable chorus and blend of guitars and electronics helped the project achieve widespread recognition.",
+  "album_commentary": "Music for Pleasure (1997) was Monaco's debut album. Featuring What Do You Want From Me?, it successfully translated Peter Hook's songwriting into a new context outside New Order.",
+  "influences": [
+    "New Order",
+    "Roxy Music",
+    "David Bowie",
+    "Electronic Pop"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/monaco-album-music-for-pleasure.jpg",
+  "tags": [
+    "New"
+  ]
+}

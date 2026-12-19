@@ -1,0 +1,61 @@
+{
+  "slug": "broadcast",
+  "band": "Broadcast",
+  "logo": "/images/logos/broadcast.png",
+  "track": "Paper Cuts",
+  "country": [
+    "England"
+  ],
+  "city": "Birmingham",
+  "start_year": "1995",
+  "end_year": "2011",
+  "label": [
+    "Warp Records"
+  ],
+  "scene": [
+    "Birmingham Experimental Indie"
+  ],
+  "description": "Broadcast were a Birmingham group whose music combined vintage electronic sounds, dreamlike vocals and experimental production. Their work merged psychedelic pop with a fascination for analogue technology and library music.",
+  "photo": "/images/bands/broadcast.jpg",
+  "artwork": "/images/artwork/broadcast-paper-cuts.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Broadcast_(band)",
+  "discogs": "https://www.discogs.com/artist/955",
+  "bandcamp": "https://broadcastband.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/31NMHu0kdRM",
+  "key_tracks": [
+    "Paper Cuts",
+    "Come On Let's Go",
+    "America's Boy"
+  ],
+  "key_album": "Tender Buttons",
+  "key_album_discogs": "https://www.discogs.com/master/4926-Broadcast-Tender-Buttons",
+  "key_track_discogs": "[object Object]",
+  "similar_artists": [
+    "Stereolab",
+    "Pram",
+    "The United States of America"
+  ],
+  "member_projects": [
+    "Children of Alice"
+  ],
+  "commentary": "Formed by Trish Keenan and James Cargill, Broadcast became one of the most acclaimed and influential British cult bands of their generation. Their releases on Warp Records carved out a unique space between electronic music, psychedelia and avant-pop. Following Keenan's death in 2011, the band's catalogue continued to grow in stature and influence.",
+  "genre": [
+    "Dream Pop",
+    "Electropop",
+    "Indietronica"
+  ],
+  "track_commentary": "Released in 2005, Paper Cuts became one of Broadcast's best-loved songs. Its hypnotic melody and vintage electronic textures perfectly encapsulated the band's distinctive sound.",
+  "album_commentary": "Tender Buttons (2005) marked a bold evolution in Broadcast's sound. Featuring Paper Cuts and America's Boy, it stripped back many of the earlier arrangements and remains one of the group's most celebrated releases.",
+  "influences": [
+    "United States of America",
+    "Silver Apples",
+    "The Velvet Underground",
+    "Stereolab"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/broadcast-album-tender-buttons.jpg",
+  "tags": [
+    "New"
+  ]
+}

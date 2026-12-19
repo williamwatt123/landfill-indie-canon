@@ -1,0 +1,59 @@
+{
+  "slug": "longcut",
+  "band": "The Longcut",
+  "logo": "/images/logos/longcut.png",
+  "track": "A Quiet Life",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Deltasonic",
+    "Independiente"
+  ],
+  "scene": [
+    "Manchester Indie"
+  ],
+  "description": "The Longcut were a Manchester band known for driving rhythms, atmospheric guitars and an intense live presence. Their music fused post-punk influences with expansive, often hypnotic arrangements.",
+  "photo": "/images/bands/longcut.jpg",
+  "artwork": "/images/artwork/longcut-a-quiet-life.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Longcut",
+  "discogs": "https://www.discogs.com/artist/629226",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/AqQiQKyOfXo",
+  "key_tracks": [
+    "A Quiet Life",
+    "Transition",
+    "Open Hearts"
+  ],
+  "key_album": "A Call and Response",
+  "key_album_discogs": "https://www.discogs.com/master/198831-The-Longcut-A-Call-And-Response",
+  "key_track_discogs": "https://www.discogs.com/master/274835-The-Longcut-A-Quiet-Life",
+  "similar_artists": [
+    "Editors",
+    "Interpol",
+    "iLiKETRAiNS"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Manchester in the early 2000s, The Longcut developed a reputation as one of the city's most respected underground bands. Their debut album A Call and Response earned strong critical praise and drew comparisons with contemporaries such as Editors and Interpol. Although they remained outside the mainstream, they became an important cult act within the UK's post-punk revival scene.",
+  "genre": [
+    "Post-Punk",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2004, A Quiet Life became The Longcut's defining song. Its relentless momentum and atmospheric production showcased the band's distinctive approach.",
+  "album_commentary": "A Call and Response (2006) was The Longcut's debut album. Featuring A Quiet Life, it established the band's reputation as one of Manchester's most compelling underground acts of the era.",
+  "influences": [
+    "Joy Division",
+    "New Order",
+    "Interpol",
+    "The Cure"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/longcut-album-a-call-and-response.jpg",
+  "tags": [
+    "New"
+  ]
+}

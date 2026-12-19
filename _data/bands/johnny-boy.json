@@ -1,0 +1,58 @@
+{
+  "slug": "johnny-boy",
+  "band": "Johnny Boy",
+  "logo": "/images/logos/johnny-boy.png",
+  "track": "You Are the Generation That Bought More Shoes and You Get What You Deserve",
+  "country": [
+    "England"
+  ],
+  "city": "Liverpool",
+  "start_year": "2002",
+  "end_year": "2006",
+  "label": [
+    "Twisted Nerve",
+    "EMI"
+  ],
+  "scene": [
+    "London Indie Pop"
+  ],
+  "description": "Johnny Boy were a London duo whose music combined classic pop songwriting, noise-pop textures and a fascination with Phil Spector-style production. Their sound balanced sweetness and distortion in equal measure.",
+  "photo": "/images/bands/johnny-boy.jpg",
+  "artwork": "/images/artwork/johnny-boy-you-are-the-generation-that-bought-more-shoes-and-you-get-what-you-deserve.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Johnny_Boy_(band)",
+  "discogs": "https://www.discogs.com/artist/182575",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/qp4GdI_bTD4",
+  "key_tracks": [
+    "You Are the Generation That Bought More Shoes and You Get What You Deserve",
+    "Johnny Boy Theme",
+    "Wall Street"
+  ],
+  "key_album": "Johnny Boy",
+  "key_album_discogs": "https://www.discogs.com/master/311942-Johnny-Boy-Johnny-Boy",
+  "key_track_discogs": "https://www.discogs.com/master/221357-Johnny-Boy-You-Are-The-Generation-That-Bought-More-Shoes-And-You-Get-What-You-Deserve",
+  "similar_artists": [
+    "The Raveonettes",
+    "The Pipettes",
+    "The Long Blondes"
+  ],
+  "member_projects": [],
+  "commentary": "Formed by Lolly Hayes and Johnny Boy frontman Davo, the duo became favourites of the UK music press during the post-Libertines era. Their singles attracted intense critical attention and developed a cult following among NME readers. Although their recording career proved brief, they left behind one of the most celebrated indie singles of the decade.",
+  "genre": [
+    "Noise Pop"
+  ],
+  "track_commentary": "Released in 2004, You Are The Generation That Bought More Shoes And You Get What You Deserve became Johnny Boy's defining statement. Its huge production and memorable title made it an instant cult classic.",
+  "album_commentary": "Johnny Boy (2006) was the duo's only album. Featuring their signature single and a collection of richly produced pop songs, it remains a fascinating artifact of the mid-2000s indie scene.",
+  "influences": [
+    "Phil Spector",
+    "The Ronettes",
+    "My Bloody Valentine",
+    "The Jesus and Mary Chain"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/johnny-boy-album-johnny-boy.jpg",
+  "tags": [
+    "New"
+  ]
+}

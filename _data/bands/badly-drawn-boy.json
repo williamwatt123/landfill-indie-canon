@@ -1,0 +1,55 @@
+{
+  "slug": "badly-drawn-boy",
+  "band": "Badly Drawn Boy",
+  "logo": "/images/logos/badly-drawn-boy.png",
+  "track": "Once Around the Block",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "1998",
+  "end_year": "",
+  "label": [
+    "XL Recordings"
+  ],
+  "scene": [],
+  "description": "Badly Drawn Boy is the recording name of Damon Gough, whose music combines intimate songwriting, folk influences and melodic pop arrangements. His work balances personal storytelling with ambitious orchestral touches.",
+  "photo": "/images/bands/badly-drawn-boy.jpg",
+  "artwork": "/images/artwork/badly-drawn-boy-once-around-the-block.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Badly_Drawn_Boy",
+  "discogs": "https://www.discogs.com/artist/4851",
+  "bandcamp": "",
+  "website": "https://www.badlydrawnboy.co.uk/",
+  "youtube": "https://www.youtube.com/embed/RPVAipmV7jY",
+  "key_tracks": [
+    "Once Around the Block",
+    "Silent Sigh",
+    "Something to Talk About"
+  ],
+  "key_album": "About a Boy",
+  "key_album_discogs": "https://www.discogs.com/master/81303-Badly-Drawn-Boy-About-A-Boy",
+  "key_track_discogs": "https://www.discogs.com/master/81301-Badly-Drawn-Boy-Once-Around-The-Block",
+  "similar_artists": [
+    "I Am Kloot",
+    "Turin Brakes",
+    "David Gray"
+  ],
+  "member_projects": [],
+  "commentary": "Emerging from Manchester's independent music scene, Damon Gough attracted attention through a series of EPs before winning the Mercury Prize for The Hour of Bewilderbeast in 2000. His profile expanded further when he composed the soundtrack to the film About a Boy, which introduced his music to a much wider audience.",
+  "genre": [
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 1999, Once Around the Block became one of Badly Drawn Boy's most recognisable songs. Its gentle melody and reflective lyricism remain central to his catalogue.",
+  "album_commentary": "About a Boy (2002) served as the soundtrack to the Hugh Grant film of the same name. Produced by Damon Gough, it contained several of his best-known recordings and helped elevate his profile internationally.",
+  "influences": [
+    "Nick Drake",
+    "Elliott Smith",
+    "Ray Davies",
+    "Neil Young"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/badly-drawn-boy-album-about-a-boy.jpg",
+  "tags": [
+    "New"
+  ]
+}

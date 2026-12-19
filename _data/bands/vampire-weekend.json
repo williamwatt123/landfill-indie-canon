@@ -1,0 +1,59 @@
+{
+  "slug": "vampire-weekend",
+  "band": "Vampire Weekend",
+  "logo": "/images/logos/vampire-weekend.png",
+  "track": "A-Punk",
+  "country": [
+    "United States"
+  ],
+  "city": "New York",
+  "start_year": "2006",
+  "end_year": "",
+  "label": [
+    "XL Recordings"
+  ],
+  "scene": [
+    "NYC Indie"
+  ],
+  "description": "Vampire Weekend are a New York band known for combining literate songwriting, global musical influences and sharply crafted pop melodies. Their music blends indie rock with elements of African guitar music, chamber pop and new wave.",
+  "photo": "/images/bands/vampire-weekend.jpg",
+  "artwork": "/images/artwork/vampire-weekend-a-punk.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vampire_Weekend",
+  "discogs": "https://www.discogs.com/artist/861083",
+  "bandcamp": "https://vampireweekend.bandcamp.com/",
+  "website": "https://vampireweekend.com/",
+  "youtube": "",
+  "key_tracks": [
+    "A-Punk",
+    "Oxford Comma",
+    "Harmony Hall"
+  ],
+  "key_album": "Modern Vampires of the City",
+  "key_album_discogs": "https://www.discogs.com/master/553916-Vampire-Weekend-Modern-Vampires-Of-The-City",
+  "key_track_discogs": "https://www.discogs.com/master/3341-Vampire-Weekend-A-Punk",
+  "similar_artists": [
+    "Ra Ra Riot",
+    "Local Natives",
+    "Dirty Projectors"
+  ],
+  "member_projects": [
+    "Rostam"
+  ],
+  "commentary": "Formed at Columbia University in New York, Vampire Weekend rapidly became one of the defining indie bands of the late 2000s. Their self-titled debut transformed them into critical and commercial successes, while subsequent releases broadened their ambitions without sacrificing accessibility. Their influence can be heard across much of modern indie-pop.",
+  "genre": [
+    "Baroque Pop"
+  ],
+  "track_commentary": "Released in 2008, A-Punk became Vampire Weekend's breakthrough single. Its brisk pace and infectious melody encapsulated the band's distinctive early sound.",
+  "album_commentary": "Modern Vampires of the City (2013) is widely regarded as the band's masterpiece. Featuring Step and Hannah Hunt, it demonstrated the artistic growth that elevated Vampire Weekend beyond their indie-pop origins.",
+  "influences": [
+    "Paul Simon",
+    "Talking Heads",
+    "The Smiths",
+    "Afropop"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/vampire-weekend-album-modern-vampires-of-the-city.jpg",
+  "tags": [
+    "New"
+  ]
+}

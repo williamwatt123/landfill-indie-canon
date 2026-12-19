@@ -1,0 +1,58 @@
+{
+  "slug": "jet",
+  "band": "Jet",
+  "logo": "/images/logos/jet.png",
+  "track": "Are You Gonna Be My Girl",
+  "country": [
+    "Australia"
+  ],
+  "city": "Melbourne",
+  "start_year": "2001",
+  "end_year": "",
+  "label": [
+    "Elektra",
+    "Atlantic"
+  ],
+  "scene": [
+    "Australian Garage Rock"
+  ],
+  "description": "Jet were an Australian band whose music combined classic rock influences, swaggering guitar riffs and an unapologetically retro approach to songwriting. Their sound drew heavily from 1970s rock while finding a new audience in the 2000s.",
+  "photo": "/images/bands/jet.jpg",
+  "artwork": "/images/artwork/jet-are-you-gonna-be-my-girl.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jet_(Australian_band)",
+  "discogs": "https://www.discogs.com/artist/46819",
+  "bandcamp": "",
+  "website": "https://www.jettheband.com/",
+  "youtube": "https://www.youtube.com/embed/tuK6n2Lkza0",
+  "key_tracks": [
+    "Are You Gonna Be My Girl",
+    "Look What You've Done",
+    "Cold Hard Bitch"
+  ],
+  "key_album": "Get Born",
+  "key_album_discogs": "https://www.discogs.com/master/106280-Jet-Get-Born",
+  "key_track_discogs": "https://www.discogs.com/master/115408-Jet-Are-You-Gonna-Be-My-Girl",
+  "similar_artists": [
+    "The Vines",
+    "Wolfmother",
+    "The Datsuns"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Melbourne, Jet achieved international success almost immediately with their debut album Get Born. The band's revivalist approach divided critics but resonated strongly with audiences, producing a string of global hits and major festival appearances. They became one of the most commercially successful rock bands of the garage-rock revival.",
+  "genre": [
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2003, Are You Gonna Be My Girl became Jet's breakthrough hit. Its instantly recognisable riff and driving energy made it one of the defining rock singles of the decade.",
+  "album_commentary": "Get Born (2003) was Jet's debut album. Featuring Are You Gonna Be My Girl, Cold Hard Bitch and Look What You've Done, it became a huge commercial success and established the band internationally.",
+  "influences": [
+    "AC/DC",
+    "The Rolling Stones",
+    "T. Rex",
+    "The Faces"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/jet-album-get-born.jpg",
+  "tags": [
+    "New"
+  ]
+}

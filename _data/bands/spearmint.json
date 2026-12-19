@@ -1,0 +1,54 @@
+{
+  "slug": "spearmint",
+  "band": "Spearmint",
+  "logo": "/images/logos/spearmint.png",
+  "track": "Sweeping the Nation",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "1995",
+  "end_year": "",
+  "label": [
+    "Hitback",
+    "Static Caravan"
+  ],
+  "scene": [],
+  "description": "Spearmint are a London indie-pop band known for melodic songwriting, observational lyrics and a love of classic British guitar pop. Their music balances humour, melancholy and strong pop craftsmanship.",
+  "photo": "/images/bands/spearmint.jpg",
+  "artwork": "/images/artwork/spearmint-sweeping-the-nation.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Spearmint_(band)",
+  "discogs": "https://www.discogs.com/artist/243288",
+  "bandcamp": "https://spearmint.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/00vul0Ok578",
+  "key_tracks": [
+    "Sweeping the Nation",
+    "A Trip Into Space",
+    "Julie Christie"
+  ],
+  "key_album": "A Week Away",
+  "key_album_discogs": "https://www.discogs.com/master/43285-Spearmint-A-Week-Away",
+  "key_track_discogs": "https://www.discogs.com/master/385463-Spearmint-Sweeping-The-Nation-Best-Friends",
+  "similar_artists": [
+    "The Wedding Present",
+    "Darren Hayman",
+    "BMX Bandits"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London during the 1990s, Spearmint developed a devoted following through a long series of independent releases. Rather than pursuing mainstream success, the band focused on building a substantial catalogue that earned respect across the indie-pop community.",
+  "genre": [],
+  "track_commentary": "Released in 1999, Sweeping the Nation became one of Spearmint's best-known songs. Its combination of wit and melody made it a favourite among long-time fans.",
+  "album_commentary": "A Week Away (1999) is often regarded as one of the key releases in the band's catalogue. It demonstrated the songwriting strengths that would define Spearmint's enduring appeal.",
+  "influences": [
+    "The Kinks",
+    "Orange Juice",
+    "Belle and Sebastian",
+    "The Smiths"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/spearmint-album-a-week-away.jpg",
+  "tags": [
+    "New"
+  ]
+}

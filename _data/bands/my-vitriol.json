@@ -1,0 +1,58 @@
+{
+  "slug": "my-vitriol",
+  "band": "My Vitriol",
+  "logo": "/images/logos/my-vitriol.png",
+  "track": "Always: Your Way",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "1999",
+  "end_year": "",
+  "label": [
+    "Infectious Records"
+  ],
+  "scene": [
+    "London"
+  ],
+  "description": "My Vitriol were a London band whose music combined shoegaze textures, alternative-rock dynamics and emotionally charged songwriting. Their sound balanced dense layers of guitar with memorable melodies.",
+  "photo": "/images/bands/my-vitriol.jpg",
+  "artwork": "/images/artwork/my-vitriol-always-your-way.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/My_Vitriol",
+  "discogs": "https://www.discogs.com/artist/88636",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/egoef0mWIeo",
+  "key_tracks": [
+    "Always: Your Way",
+    "Grounded",
+    "Cemented Shoes"
+  ],
+  "key_album": "Finelines",
+  "key_album_discogs": "https://www.discogs.com/master/155823-My-Vitriol-Finelines",
+  "key_track_discogs": "https://www.discogs.com/master/155824-My-Vitriol-Grounded",
+  "similar_artists": [
+    "Hundred Reasons",
+    "Oceansize",
+    "Seafood"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London in the late 1990s, My Vitriol became one of the most acclaimed cult bands of the early 2000s. Their debut album Finelines earned significant praise and developed a devoted following among fans of alternative and shoegaze-inspired music. Although subsequent releases were sporadic, their reputation continued to grow.",
+  "genre": [
+    "Noise Pop",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2001, Always: Your Way became My Vitriol's defining song. Its huge guitar sound and emotional intensity helped establish the band's cult status.",
+  "album_commentary": "Finelines (2001) was My Vitriol's debut album. Featuring Always: Your Way and Grounded, it remains one of the most celebrated British alternative releases of its era.",
+  "influences": [
+    "My Bloody Valentine",
+    "Smashing Pumpkins",
+    "Ride",
+    "Radiohead"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/my-vitriol-album-finelines.jpg",
+  "tags": [
+    "New"
+  ]
+}

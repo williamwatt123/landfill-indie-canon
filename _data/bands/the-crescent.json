@@ -1,0 +1,57 @@
+{
+  "slug": "the-crescent",
+  "band": "The Crescent",
+  "logo": "/images/logos/the-crescent.png",
+  "track": "On the Run",
+  "country": [
+    "England"
+  ],
+  "city": "Liverpool",
+  "start_year": "2000",
+  "end_year": "2005",
+  "label": [
+    "Deltasonic"
+  ],
+  "scene": [
+    "Liverpool Indie"
+  ],
+  "description": "The Crescent were a Liverpool guitar band whose music combined melodic songwriting, jangling guitars and classic Merseyside influences. Their sound balanced youthful energy with a strong sense of melody.",
+  "photo": "/images/bands/the-crescent.jpg",
+  "artwork": "/images/artwork/the-crescent-on-the-run.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Crescent_(band)",
+  "discogs": "https://www.discogs.com/artist/387633",
+  "bandcamp": "https://thecrescent.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/ns6dexHAHFw",
+  "key_tracks": [
+    "On the Run",
+    "Jimmy",
+    "Mirrors"
+  ],
+  "key_album": "The Crescent",
+  "key_album_discogs": "https://www.discogs.com/master/333340-The-Crescent-The-Crescent",
+  "key_track_discogs": "https://www.discogs.com/master/372946-The-Crescent-On-The-Run",
+  "similar_artists": [
+    "The Coral",
+    "The Zutons",
+    "The La's"
+  ],
+  "member_projects": [],
+  "commentary": "Formed by former school friends from Liverpool, The Crescent quickly attracted attention through connections with The Coral and the wider Deltasonic scene. Their self-titled debut album earned positive reviews and suggested significant potential, but the band split shortly afterwards before fully capitalising on their early momentum.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2002, On the Run became the band's defining song. Its melodic immediacy and uplifting energy captured the promise that surrounded the group.",
+  "album_commentary": "The Crescent (2003) was the band's only album. Featuring On the Run, it documented a talented young group whose career ended before reaching its full potential.",
+  "influences": [
+    "The La's",
+    "The Coral",
+    "The Beatles",
+    "The Zutons"
+  ],
+  "confidence": "Medium",
+  "album_artwork": "/images/artwork/the-crescent-album-the-crescent.jpg",
+  "tags": [
+    "New"
+  ]
+}

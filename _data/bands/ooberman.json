@@ -1,0 +1,58 @@
+{
+  "slug": "ooberman",
+  "band": "Ooberman",
+  "logo": "/images/logos/ooberman.png",
+  "track": "Shorley Wall",
+  "country": [
+    "England"
+  ],
+  "city": "Wirral",
+  "start_year": "1996",
+  "end_year": "2002",
+  "label": [
+    "Independiente",
+    "Rotodisc"
+  ],
+  "scene": [],
+  "description": "Ooberman were a Liverpool band whose music combined psychedelic pop, whimsical lyrics and richly melodic songwriting. Their sound blended classic British pop influences with a colourful, eccentric approach.",
+  "photo": "/images/bands/ooberman.jpg",
+  "artwork": "/images/artwork/ooberman-shorley-wall.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ooberman",
+  "discogs": "https://www.discogs.com/artist/399611",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/plgFCatun_4",
+  "key_tracks": [
+    "Shorley Wall",
+    "Bliss",
+    "Running Girl"
+  ],
+  "key_album": "Hey Petrunko",
+  "key_album_discogs": "https://www.discogs.com/master/905774-Ooberman-Hey-Petrunko",
+  "key_track_discogs": "https://www.discogs.com/master/160740-Ooberman-Shorley-Wall",
+  "similar_artists": [
+    "The Electric Soft Parade",
+    "Super Furry Animals",
+    "Gorky's Zygotic Mynci"
+  ],
+  "member_projects": [
+    "The Magic Theatre"
+  ],
+  "commentary": "Formed in Wirral in the late 1990s, Ooberman built a dedicated cult following through a run of distinctive singles and imaginative live performances. Their debut album attracted substantial critical support and established them as one of the more unusual acts of the post-Britpop era. After splitting in 2002, members pursued a variety of musical projects before occasional reunions.",
+  "genre": [
+    "Neo-Psychedelia"
+  ],
+  "track_commentary": "Released in 2000, Shorley Wall became Ooberman's best-known song. Its vivid imagery and infectious melody perfectly captured the band's eccentric charm.",
+  "album_commentary": "Hey Petrunko (2000) was Ooberman's debut album. Released on Independiente Records, it featured Shorley Wall and Bliss, establishing the band's distinctive mix of psychedelia and indie pop.",
+  "influences": [
+    "XTC",
+    "The Kinks",
+    "Super Furry Animals",
+    "The Beatles"
+  ],
+  "confidence": "Medium",
+  "album_artwork": "/images/artwork/ooberman-album-hey-petrunko.jpg",
+  "tags": [
+    "New"
+  ]
+}

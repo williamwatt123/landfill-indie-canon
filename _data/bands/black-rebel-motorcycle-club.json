@@ -1,0 +1,60 @@
+{
+  "slug": "black-rebel-motorcycle-club",
+  "band": "Black Rebel Motorcycle Club",
+  "logo": "/images/logos/black-rebel-motorcycle-club.png",
+  "track": "Whatever Happened to My Rock 'n' Roll",
+  "country": [
+    "United States"
+  ],
+  "city": "San Francisco",
+  "start_year": "1998",
+  "end_year": "",
+  "label": [
+    "Virgin",
+    "RCA"
+  ],
+  "scene": [],
+  "description": "Black Rebel Motorcycle Club are an American band known for dense guitar textures, brooding atmospheres and a fusion of garage rock, psychedelia and blues. Their music balances noise and melody with a dark cinematic quality.",
+  "photo": "/images/bands/black-rebel-motorcycle-club.jpg",
+  "artwork": "/images/artwork/black-rebel-motorcycle-club-whatever-happened-to-my-rock-n-roll.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Black_Rebel_Motorcycle_Club",
+  "discogs": "https://www.discogs.com/artist/62807",
+  "bandcamp": "https://blackrebelmotorcycleclub.bandcamp.com/",
+  "website": "https://www.blackrebelmotorcycleclub.com/",
+  "youtube": "https://www.youtube.com/embed/jdTmk-YyUKg",
+  "key_tracks": [
+    "Whatever Happened to My Rock 'n' Roll",
+    "Spread Your Love",
+    "Ain't No Easy Way"
+  ],
+  "key_album": "B.R.M.C.",
+  "key_album_discogs": "https://www.discogs.com/master/80426-Black-Rebel-Motorcycle-Club-BRMC",
+  "key_track_discogs": "https://www.discogs.com/master/1792436-BRMC-Daft-Punk-Whatever-Happened-To-My-Rock-N-Roll-Punk-Song-Digital-Love",
+  "similar_artists": [
+    "The Dandy Warhols",
+    "The Brian Jonestown Massacre",
+    "The Warlocks"
+  ],
+  "member_projects": [
+    "The Call"
+  ],
+  "commentary": "Formed in San Francisco in 1998, Black Rebel Motorcycle Club became one of the leading bands of the garage-rock revival while carving out a distinct identity of their own. Their debut album established a loyal following, while subsequent releases explored everything from acoustic blues to expansive psychedelic rock. The band remain one of the most respected guitar acts to emerge from the early 2000s.",
+  "genre": [
+    "Garage Rock",
+    "Indie Rock",
+    "Neo-Psychedelia"
+  ],
+  "track_commentary": "Released in 2001, Whatever Happened To My Rock 'n' Roll became Black Rebel Motorcycle Club's breakthrough anthem. Its relentless energy and hypnotic groove captured the band's core appeal.",
+  "album_commentary": "B.R.M.C. (2001) was the band's debut album. Featuring Whatever Happened To My Rock 'n' Roll and Love Burns, it introduced a sound that would influence much of the garage-rock revival that followed.",
+  "influences": [
+    "The Jesus and Mary Chain",
+    "Spacemen 3",
+    "Velvet Underground",
+    "The Rolling Stones"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/black-rebel-motorcycle-club-album-b-r-m-c.jpg",
+  "tags": [
+    "New"
+  ]
+}

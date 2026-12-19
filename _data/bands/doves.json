@@ -1,0 +1,60 @@
+{
+  "slug": "doves",
+  "band": "Doves",
+  "logo": "/images/logos/doves.png",
+  "track": "There Goes the Fear",
+  "country": [
+    "England"
+  ],
+  "city": "Manchester",
+  "start_year": "1998",
+  "end_year": "",
+  "label": [
+    "Heavenly Recordings",
+    "EMI"
+  ],
+  "scene": [
+    "Manchester Indie"
+  ],
+  "description": "Doves are a Manchester band known for atmospheric songwriting, rich production and emotionally resonant melodies. Their music combines alternative rock, electronic influences and expansive arrangements.",
+  "photo": "/images/bands/doves.jpg",
+  "artwork": "/images/artwork/doves-there-goes-the-fear.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Doves_(band)",
+  "discogs": "https://www.discogs.com/artist/3855",
+  "bandcamp": "https://dovesofficial.bandcamp.com/",
+  "website": "https://dovesofficial.com/",
+  "youtube": "https://www.youtube.com/embed/SneuvKIkM3A",
+  "key_tracks": [
+    "There Goes the Fear",
+    "Pounding",
+    "Kingdom of Rust"
+  ],
+  "key_album": "The Last Broadcast",
+  "key_album_discogs": "https://www.discogs.com/master/109902-Doves-The-Last-Broadcast",
+  "key_track_discogs": "https://www.discogs.com/master/109906-Doves-There-Goes-The-Fear",
+  "similar_artists": [
+    "Elbow",
+    "I Am Kloot",
+    "Starsailor"
+  ],
+  "member_projects": [
+    "Sub Sub"
+  ],
+  "commentary": "Formed from the ashes of dance act Sub Sub after a studio fire destroyed much of their equipment, Doves reinvented themselves as a guitar band and became one of Britain's most acclaimed groups of the early 2000s. Albums such as Lost Souls, The Last Broadcast and Some Cities earned widespread praise and commercial success, helping establish the trio as one of the defining acts of their era.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2002, There Goes the Fear became Doves' breakthrough hit. Its uplifting atmosphere and ambitious structure helped establish the band as major figures in British indie music.",
+  "album_commentary": "The Last Broadcast (2002) was Doves' commercial and critical breakthrough. Featuring There Goes the Fear, Pounding and Caught by the River, it remains one of the defining British albums of the early 2000s.",
+  "influences": [
+    "New Order",
+    "David Bowie",
+    "The Stone Roses",
+    "Talk Talk"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/doves-album-the-last-broadcast.jpg",
+  "tags": [
+    "New"
+  ]
+}

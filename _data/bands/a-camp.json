@@ -1,0 +1,58 @@
+{
+  "slug": "a-camp",
+  "band": "A Camp",
+  "logo": "/images/logos/a-camp.png",
+  "track": "I Can Buy You",
+  "country": [
+    "Sweden"
+  ],
+  "city": "Stockholm",
+  "start_year": "1998",
+  "end_year": "2009",
+  "label": [
+    "Stockholm Records"
+  ],
+  "scene": [],
+  "description": "A Camp was the solo project of Nina Persson, combining indie pop, folk influences and polished songwriting. The music balanced intimate storytelling with warm melodies and sophisticated arrangements.",
+  "photo": "/images/bands/a-camp.jpg",
+  "artwork": "/images/artwork/a-camp-i-can-buy-you.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/A_Camp",
+  "discogs": "https://www.discogs.com/artist/41384",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/K5ZuFGdYF6s",
+  "key_tracks": [
+    "I Can Buy You",
+    "Song for the Leftovers",
+    "Stronger Than Jesus"
+  ],
+  "key_album": "A Camp",
+  "key_album_discogs": "https://www.discogs.com/master/43445-A-Camp-A-Camp",
+  "key_track_discogs": "https://www.discogs.com/master/95112-A-Camp-I-Can-Buy-You",
+  "similar_artists": [
+    "The Cardigans",
+    "Nina Kinert",
+    "Anna Ternheim"
+  ],
+  "member_projects": [
+    "The Cardigans",
+    "Colonia"
+  ],
+  "commentary": "Created by Nina Persson during a break from The Cardigans, A Camp allowed her to explore a more personal and roots-influenced sound. The self-titled debut album earned widespread acclaim and introduced another side of one of Sweden's most recognisable voices. Although the project remained occasional rather than permanent, it developed a devoted following and produced some of Persson's strongest songwriting.",
+  "genre": [
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2001, I Can Buy You became A Camp's best-known song. Its memorable melody and confident vocal performance made it an ideal introduction to Nina Persson's solo work.",
+  "album_commentary": "A Camp (2001) was the debut album from Nina Persson's side project. Featuring I Can Buy You and Song for the Leftovers, it showcased a more personal and Americana-influenced style than her work with The Cardigans.",
+  "influences": [
+    "Fleetwood Mac",
+    "The Cardigans",
+    "Joni Mitchell",
+    "Tom Petty"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/a-camp-album-a-camp.jpg",
+  "tags": [
+    "New"
+  ]
+}

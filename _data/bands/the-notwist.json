@@ -1,0 +1,60 @@
+{
+  "slug": "the-notwist",
+  "band": "The Notwist",
+  "logo": "/images/logos/the-notwist.png",
+  "track": "Pilot",
+  "country": [
+    "Germany"
+  ],
+  "city": "Weilheim in Oberbayern",
+  "start_year": "1989",
+  "end_year": "",
+  "label": [
+    "City Slang",
+    "Domino"
+  ],
+  "scene": [],
+  "description": "The Notwist are a German band whose music combines electronic production, indie-rock instrumentation and subtle pop songwriting. Their sound blends organic and digital elements in a highly distinctive way.",
+  "photo": "/images/bands/the-notwist.jpg",
+  "artwork": "/images/artwork/the-notwist-pilot.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Notwist",
+  "discogs": "https://www.discogs.com/artist/616",
+  "bandcamp": "https://thenotwist.bandcamp.com/",
+  "website": "https://www.thenotwist.com/",
+  "youtube": "https://www.youtube.com/embed/dhZjKaZHtlc",
+  "key_tracks": [
+    "Pilot",
+    "One with the Freaks",
+    "Consequence"
+  ],
+  "key_album": "Neon Golden",
+  "key_album_discogs": "https://www.discogs.com/master/9468-The-Notwist-Neon-Golden",
+  "key_track_discogs": "https://www.discogs.com/master/82236-The-Notwist-Pilot",
+  "similar_artists": [
+    "Lali Puna",
+    "Ms. John Soda",
+    "The Postal Service"
+  ],
+  "member_projects": [
+    "13 & God",
+    "Tied & Tickled Trio"
+  ],
+  "commentary": "Originally formed as a guitar-driven alternative-rock band, The Notwist gradually evolved into one of Europe's most respected electronic-indie crossover acts. Their breakthrough came with Neon Golden, which introduced a wider international audience to their innovative blend of electronics and songwriting.",
+  "genre": [
+    "Indietronica",
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2002, Pilot became one of the group's defining songs. Its intricate production and understated melody captured the approach that made The Notwist unique.",
+  "album_commentary": "Neon Golden (2002) marked the band's international breakthrough. Produced by Mario Thaler, it featured Pilot and One with the Freaks and became a landmark release in the development of indietronica.",
+  "influences": [
+    "Talk Talk",
+    "Kraftwerk",
+    "My Bloody Valentine",
+    "Can"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/the-notwist-album-neon-golden.jpg",
+  "tags": [
+    "New"
+  ]
+}

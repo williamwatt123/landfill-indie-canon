@@ -913,3 +913,31 @@ Following public launch, the next major phase of development will focus on creat
 Move from a project focused on site construction to a sustainable archive growth model.
 
 The objective is to make adding a new artist a structured, repeatable process using the tooling developed during Phase 1 rather than a manual exercise.
+ ## SEO & Discoverability Sprint
+
+Objectives
+
+- Improve search appearance
+- Improve indexing
+- Improve discoverability
+- Improve metadata quality
+
+Potential Deliverables
+
+- Google Search Console
+- Sitemap
+- Robots Review
+- Artist-specific meta descriptions
+- Open Graph metadata
+- Structured data
+- Discoverability-focused landing pages
+
+Unique Value Proposition
+
+The Indiepop Pages focuses on bands that are:
+- Forgotten
+- Under-documented
+- Difficult to research
+- Part of overlooked scenes
+
+Priority should be given to creating unique content for artists where little quality information exists elsewhere.

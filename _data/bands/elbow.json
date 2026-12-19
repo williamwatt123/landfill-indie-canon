@@ -1,0 +1,57 @@
+{
+  "slug": "elbow",
+  "band": "Elbow",
+  "logo": "/images/logos/elbow.png",
+  "track": "Fugitive Motel",
+  "country": [
+    "England"
+  ],
+  "city": "Bury",
+  "start_year": "1990",
+  "end_year": "",
+  "label": [
+    "Fiction Records"
+  ],
+  "scene": [
+    "Manchester Indie"
+  ],
+  "description": "Elbow are a Manchester band known for atmospheric arrangements, literate songwriting and Guy Garvey's distinctive voice. Their music combines thoughtful lyrics with expansive and emotionally resonant production.",
+  "photo": "/images/bands/elbow.jpg",
+  "artwork": "/images/artwork/elbow-fugitive-motel.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elbow_(band)",
+  "discogs": "https://www.discogs.com/artist/41658",
+  "bandcamp": "https://elbow.bandcamp.com/",
+  "website": "https://elbow.co.uk/",
+  "youtube": "https://www.youtube.com/embed/pJDf1atIuBc",
+  "key_tracks": [
+    "Fugitive Motel",
+    "One Day Like This",
+    "Grounds for Divorce"
+  ],
+  "key_album": "The Seldom Seen Kid",
+  "key_album_discogs": "https://www.discogs.com/master/81185-Elbow-The-Seldom-Seen-Kid",
+  "key_track_discogs": "https://www.discogs.com/master/1088248-Elbow-Cast-Of-Thousands",
+  "similar_artists": [
+    "Doves",
+    "I Am Kloot",
+    "Athlete"
+  ],
+  "member_projects": [],
+  "commentary": "Formed while still at school in Bury, Elbow spent years developing their sound before releasing their debut album Asleep in the Back. A run of Mercury Prize nominations followed before The Seldom Seen Kid finally won the award in 2008. The band went on to achieve multiple UK number-one albums while remaining one of Britain's most respected alternative acts.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2001, Fugitive Motel became one of the key songs from Elbow's early period. Its cinematic scope and emotional depth showcased the qualities that would define their career.",
+  "album_commentary": "The Seldom Seen Kid (2008) won the Mercury Prize and became Elbow's breakthrough album. Produced by Craig Potter, it featured One Day Like This and Grounds for Divorce and transformed the band's commercial fortunes.",
+  "influences": [
+    "Talk Talk",
+    "R.E.M.",
+    "Radiohead",
+    "Peter Gabriel"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/elbow-album-the-seldom-seen-kid.jpg",
+  "tags": [
+    "New"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "exactMappings": {
+    "30:30 Records": "30:30 Recordings",
+    "A&M": "A&M Records",
+    "Atlantic Records": "Atlantic",
+    "B-Unique": "B-Unique Records",
+    "Deltasonic Records": "Deltasonic",
+    "Domino Records": "Domino",
+    "DreamWorks": "DreamWorks Records",
+    "FatCat": "FatCat Records",
+    "Fiction": "Fiction Records",
+    "Heavenly": "Heavenly Recordings",
+    "Infectious": "Infectious Records",
+    "Island": "Island Records",
+    "Mercury Records": "Mercury",
+    "Mute Records": "Mute",
+    "Polydor Records": "Polydor",
+    "Rough Trade Records": "Rough Trade",
+    "Sire Records": "Sire",
+    "Transgressive": "Transgressive Records",
+    "Universal": "Universal Music",
+    "V2 Records": "V2",
+    "Vertigo Records": "Vertigo",
+    "Virgin Records": "Virgin",
+    "Warner": "Warner Bros. Records",
+    "XL": "XL Recordings"
+  }
+}

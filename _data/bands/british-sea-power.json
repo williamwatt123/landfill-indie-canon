@@ -1,0 +1,61 @@
+{
+  "slug": "british-sea-power",
+  "band": "British Sea Power",
+  "logo": "/images/logos/british-sea-power.png",
+  "track": "Remember Me",
+  "country": [
+    "England"
+  ],
+  "city": "Brighton",
+  "start_year": "2000",
+  "end_year": "",
+  "label": [
+    "Rough Trade"
+  ],
+  "scene": [
+    "Brighton"
+  ],
+  "description": "British Sea Power combined expansive guitar rock, literary influences and a fascination with British history and landscapes. Their music balanced post-punk intensity with grand, atmospheric arrangements.",
+  "photo": "/images/bands/british-sea-power.jpg",
+  "artwork": "/images/artwork/british-sea-power-remember-me.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sea_Power_(band)",
+  "discogs": "https://www.discogs.com/artist/113826",
+  "bandcamp": "https://seapowerband.bandcamp.com/",
+  "website": "https://www.seapowerband.com/",
+  "youtube": "https://www.youtube.com/embed/ua4BiBV6i6o",
+  "key_tracks": [
+    "Remember Me",
+    "Carrion",
+    "Waving Flags"
+  ],
+  "key_album": "The Decline of British Sea Power",
+  "key_album_discogs": "https://www.discogs.com/master/25877-British-Sea-Power-The-Decline-Of-British-Sea-Power",
+  "key_track_discogs": "https://www.discogs.com/master/294015-British-Sea-Power-Remember-Me",
+  "similar_artists": [
+    "The Wedding Present",
+    "Idlewild",
+    "The Electric Soft Parade"
+  ],
+  "member_projects": [
+    "Sea Power",
+    "Brakes"
+  ],
+  "commentary": "Formed in Brighton by brothers Yan and Hamilton Wilkinson, British Sea Power became one of the most distinctive bands of the early-2000s indie scene. Renowned for imaginative live shows featuring foliage and theatrical elements, they built a devoted cult following through critically acclaimed albums and relentless touring. Although they never achieved mainstream breakthrough success, they became one of the era's most respected and enduring bands.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2003, Remember Me became British Sea Power's breakthrough single. Its soaring melody and emotional intensity introduced many listeners to the band's uniquely expansive vision.",
+  "album_commentary": "The Decline of British Sea Power (2003) was the band's debut album. Featuring Remember Me and Carrion, it established their reputation for combining post-punk influences with ambitious storytelling and atmosphere.",
+  "influences": [
+    "Wire",
+    "Joy Division",
+    "Echo & The Bunnymen",
+    "The Fall"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/british-sea-power-album-the-decline-of-british-sea-power.jpg",
+  "tags": [
+    "New"
+  ]
+}

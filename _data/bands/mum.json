@@ -1,0 +1,59 @@
+{
+  "slug": "mum",
+  "band": "múm",
+  "logo": "/images/logos/mum.png",
+  "track": "Green Grass of Tunnel",
+  "country": [
+    "Iceland"
+  ],
+  "city": "Reykjavík",
+  "start_year": "1997",
+  "end_year": "",
+  "label": [
+    "FatCat Records",
+    "Morr Music"
+  ],
+  "scene": [],
+  "description": "Múm blend electronic textures, found sounds, delicate vocals and acoustic instrumentation into a highly distinctive sound. Their music combines folktronica and ambient influences with a strong sense of atmosphere.",
+  "photo": "/images/bands/mum.jpg",
+  "artwork": "/images/artwork/mum-green-grass-of-tunnel.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/M%C3%BAm",
+  "discogs": "https://www.discogs.com/artist/8298",
+  "bandcamp": "https://mumband.bandcamp.com/",
+  "website": "https://mum.is/",
+  "youtube": "https://www.youtube.com/embed/l5hBkQT3-C8",
+  "key_tracks": [
+    "Green Grass of Tunnel",
+    "We Have a Map of the Piano",
+    "If I Were a Fish"
+  ],
+  "key_album": "Finally We Are No One",
+  "key_album_discogs": "https://www.discogs.com/master/9361-m%C3%BAm-Finally-We-Are-No-One",
+  "key_track_discogs": "https://www.discogs.com/master/44851-m%C3%BAm-Green-Grass-Of-Tunnel",
+  "similar_artists": [
+    "Sigur Rós",
+    "Amiina",
+    "The Album Leaf"
+  ],
+  "member_projects": [
+    "Seabear"
+  ],
+  "commentary": "Formed in Reykjavík in the late 1990s, Múm emerged as part of Iceland's internationally recognised experimental music scene. Through a series of albums they developed a reputation for imaginative production and a sound that sat comfortably between electronic and organic music.",
+  "genre": [
+    "Indie Folk",
+    "Indietronica"
+  ],
+  "track_commentary": "Released in 2002, Green Grass of Tunnel became one of the group's best-known recordings. Its childlike melodies and intricate production made it an ideal introduction to Múm's world.",
+  "album_commentary": "Finally We Are No One (2002) expanded Múm's audience significantly. Featuring Green Grass of Tunnel and We Have a Map of the Piano, it remains the release most closely associated with the group.",
+  "influences": [
+    "Björk",
+    "Aphex Twin",
+    "Boards of Canada",
+    "Sigur Rós"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/mum-album-finally-we-are-no-one.jpg",
+  "tags": [
+    "New"
+  ]
+}

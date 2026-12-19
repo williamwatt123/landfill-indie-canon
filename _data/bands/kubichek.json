@@ -1,0 +1,58 @@
+{
+  "slug": "kubichek",
+  "band": "Kubichek!",
+  "logo": "/images/logos/kubichek.png",
+  "track": "Nightjoy",
+  "country": [
+    "England"
+  ],
+  "city": "Nottingham",
+  "start_year": "2004",
+  "end_year": "2009",
+  "label": [
+    "30:30 Recordings"
+  ],
+  "scene": [
+    "Nottingham"
+  ],
+  "description": "Kubichek! were a Nottingham band whose music combined energetic guitar work, socially conscious lyrics and post-punk influences. Their songs balanced urgency, melody and political awareness.",
+  "photo": "/images/bands/kubichek.jpg",
+  "artwork": "/images/artwork/kubichek-nightjoy.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kubichek!",
+  "discogs": "https://www.discogs.com/artist/514630-Kubichek!",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/2xDUWextIMs",
+  "key_tracks": [
+    "Nightjoy",
+    "Outward",
+    "Method Acting"
+  ],
+  "key_album": "Not Enough Night",
+  "key_album_discogs": "[object Object]",
+  "key_track_discogs": "[object Object]",
+  "similar_artists": [
+    "Bloc Party",
+    "The Little Flames",
+    "The Rumble Strips"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Nottingham in the mid-2000s, Kubichek! emerged during the peak of the British guitar-band boom. Their debut album Not Enough Night received positive reviews and earned the band a loyal following among indie fans. Although they never achieved widespread commercial success, they remain a fondly remembered part of the landfill-indie era.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2007, Nightjoy became Kubichek!'s signature track. Its energetic guitar work and thoughtful lyrics showcased the qualities that made the band stand out.",
+  "album_commentary": "Not Enough Night (2007) was Kubichek!'s debut album. Featuring Nightjoy, it remains the definitive document of the band's brief but respected career.",
+  "influences": [
+    "The Clash",
+    "Wire",
+    "Bloc Party",
+    "The Smiths"
+  ],
+  "confidence": "Medium",
+  "album_artwork": "/images/artwork/kubichek-album-not-enough-night.jpg",
+  "tags": [
+    "New"
+  ]
+}

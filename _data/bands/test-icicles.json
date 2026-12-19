@@ -1,0 +1,60 @@
+{
+  "slug": "test-icicles",
+  "band": "Test Icicles",
+  "logo": "/images/logos/test-icicles.png",
+  "track": "Circle. Square. Triangle",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2004",
+  "end_year": "2006",
+  "label": [
+    "Domino"
+  ],
+  "scene": [
+    "London"
+  ],
+  "description": "Test Icicles were a London band whose music combined post-hardcore aggression, electronic influences and a deliberately chaotic sense of humour. Their sound was loud, unpredictable and uniquely of its era.",
+  "photo": "/images/bands/test-icicles.jpg",
+  "artwork": "/images/artwork/test-icicles-circle-square-triangle.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Test_Icicles",
+  "discogs": "https://www.discogs.com/artist/347124",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/RWU1B6Gwb1w",
+  "key_tracks": [
+    "Circle. Square. Triangle",
+    "Boa vs. Python",
+    "Catch It!"
+  ],
+  "key_album": "For Screening Purposes Only",
+  "key_album_discogs": "https://www.discogs.com/master/141867-Test-Icicles-For-Screening-Purposes-Only",
+  "key_track_discogs": "https://www.discogs.com/master/141866-Test-Icicles-Circle-Square-Triangle",
+  "similar_artists": [
+    "Late of the Pier",
+    "Does It Offend You, Yeah?",
+    "Klaxons"
+  ],
+  "member_projects": [
+    "Lightspeed Champion",
+    "Blood Orange"
+  ],
+  "commentary": "Formed in London in 2004, Test Icicles quickly became favourites of the MySpace generation through anarchic live performances and a refusal to conform to genre expectations. Their debut album earned strong cult status and introduced many listeners to future solo artist Dev Hynes. Although the band split after only one album, their reputation has continued to grow over time.",
+  "genre": [
+    "Dance-Punk"
+  ],
+  "track_commentary": "Released in 2005, Circle. Square. Triangle became the band's signature track. Its chaotic structure and explosive energy perfectly captured the Test Icicles experience.",
+  "album_commentary": "For Screening Purposes Only (2005) was the band's only album. Featuring Circle. Square. Triangle, it remains one of the defining cult releases of the MySpace era.",
+  "influences": [
+    "At The Drive-In",
+    "Refused",
+    "The Blood Brothers",
+    "The Rapture"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/test-icicles-album-for-screening-purposes-only.jpg",
+  "tags": [
+    "New"
+  ]
+}

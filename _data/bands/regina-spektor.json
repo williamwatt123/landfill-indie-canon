@@ -1,0 +1,57 @@
+{
+  "slug": "regina-spektor",
+  "band": "Regina Spektor",
+  "logo": "/images/logos/regina-spektor.png",
+  "track": "Fidelity",
+  "country": [
+    "United States"
+  ],
+  "city": "New York",
+  "start_year": "2001",
+  "end_year": "",
+  "label": [
+    "Sire"
+  ],
+  "scene": [
+    "NYC Indie"
+  ],
+  "description": "Regina Spektor is a Russian-American singer-songwriter known for imaginative lyrics, piano-led compositions and a distinctive vocal style. Her music combines indie pop, classical influences and literary storytelling.",
+  "photo": "/images/bands/regina-spektor.jpg",
+  "artwork": "/images/artwork/regina-spektor-fidelity.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Regina_Spektor",
+  "discogs": "https://www.discogs.com/artist/413427",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/wigqKfLWjvM",
+  "key_tracks": [
+    "Fidelity",
+    "On the Radio",
+    "Samson"
+  ],
+  "key_album": "Begin to Hope",
+  "key_album_discogs": "https://www.discogs.com/master/46834-Regina-Spektor-Begin-To-Hope",
+  "key_track_discogs": "https://www.discogs.com/master/46809-Regina-Spektor-Fidelity",
+  "similar_artists": [
+    "Ingrid Michaelson",
+    "Sufjan Stevens",
+    "Rachael Yamagata"
+  ],
+  "member_projects": [],
+  "commentary": "Emerging from New York's anti-folk scene, Regina Spektor gradually developed a devoted following before achieving mainstream success with Begin to Hope. Her unique approach to songwriting and performance made her one of the most recognisable voices of modern indie music. Over time she became one of the most successful crossover artists to emerge from the independent scene.",
+  "genre": [
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2006, Fidelity became Regina Spektor's breakthrough single. Its memorable melody and playful songwriting introduced her music to a much wider audience.",
+  "album_commentary": "Begin to Hope (2006) marked Regina Spektor's commercial breakthrough. Featuring Fidelity and On the Radio, it established her as one of the leading singer-songwriters of her generation.",
+  "influences": [
+    "Tom Waits",
+    "Björk",
+    "Joni Mitchell",
+    "The Beatles"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/regina-spektor-album-begin-to-hope.jpg",
+  "tags": [
+    "New"
+  ]
+}

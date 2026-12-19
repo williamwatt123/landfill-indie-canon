@@ -1,0 +1,59 @@
+{
+  "slug": "rosita",
+  "band": "Rosita",
+  "logo": "/images/logos/rosita.png",
+  "track": "Santa Poca's Dream",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "1993",
+  "end_year": "1997",
+  "label": [
+    "Heavenly Recordings",
+    "Vital"
+  ],
+  "scene": [],
+  "description": "Rosita were a London indie-pop band known for jangling guitars, bright melodies and warm vocal harmonies. Their music balanced classic indie-pop influences with a strong sense of melody and charm.",
+  "photo": "/images/bands/rosita.jpg",
+  "artwork": "/images/artwork/rosita-santa-poca-s-dream.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rosita_(band)",
+  "discogs": "https://www.discogs.com/artist/921466",
+  "bandcamp": "https://rositaheavenly.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/5b9ufbrXJx0",
+  "key_tracks": [
+    "Santa Poca's Dream",
+    "Sundaydress",
+    "Tangerine"
+  ],
+  "key_album": "Santa Poca's Dream",
+  "key_album_discogs": "",
+  "key_track_discogs": "https://www.discogs.com/master/276854-Rosita-Santa-Pocas-Dream-EP",
+  "similar_artists": [
+    "Talulah Gosh",
+    "Marine Research",
+    "Heavenly"
+  ],
+  "member_projects": [
+    "Heavenly",
+    "Marine Research"
+  ],
+  "commentary": "Formed following the breakup of Heavenly, Rosita emerged in the mid-1990s and quickly developed a dedicated following among indie-pop audiences. Although their career was relatively brief, a succession of singles established them as a respected name within the independent-pop community.",
+  "genre": [
+    "Twee Pop"
+  ],
+  "track_commentary": "Released in 1997, Santa Poca's Dream became one of Rosita's most recognisable recordings. Its uplifting melody and infectious chorus captured the band's appeal.",
+  "album_commentary": "Rosita were primarily a singles band and did not leave behind a definitive studio album. Santa Poca's Dream remains one of the strongest entry points into their catalogue.",
+  "influences": [
+    "The Sundays",
+    "Heavenly",
+    "The Smiths",
+    "Talulah Gosh"
+  ],
+  "confidence": "Medium",
+  "album_artwork": "/images/artwork/rosita-album-santa-poca-s-dream.jpg",
+  "tags": [
+    "New"
+  ]
+}

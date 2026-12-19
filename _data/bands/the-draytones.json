@@ -1,0 +1,58 @@
+{
+  "slug": "the-draytones",
+  "band": "The Draytones",
+  "logo": "/images/logos/the-draytones.png",
+  "track": "Keep Loving Me",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2004",
+  "end_year": "2010",
+  "label": [
+    "1965 Records"
+  ],
+  "scene": [
+    "London Indie Rock"
+  ],
+  "description": "The Draytones were a London band whose music combined vintage rock-and-roll influences with the energy of the mid-2000s indie boom. Their songs balanced melody, swagger and classic guitar hooks.",
+  "photo": "/images/bands/the-draytones.jpg",
+  "artwork": "/images/artwork/the-draytones-keep-loving-me.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Draytones",
+  "discogs": "[object Object]",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/3XQzEM38YEs",
+  "key_tracks": [
+    "Keep Loving Me",
+    "Turn It Down",
+    "Up in the Tree"
+  ],
+  "key_album": "Up in the Tree",
+  "key_album_discogs": "[object Object]",
+  "key_track_discogs": "https://www.discogs.com/master/717470-The-Draytones-Keep-Loving-Me",
+  "similar_artists": [
+    "The Rifles",
+    "The Holloways",
+    "The Bishops"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London during the latter stages of the indie revival, The Draytones developed a reputation through strong live performances and a succession of well-received singles. Although never reaching the commercial heights of some contemporaries, they became respected figures within the late-2000s guitar-band scene.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2007, Keep Loving Me became the band's defining track. Its catchy melody and retro influences made it a favourite among indie audiences.",
+  "album_commentary": "Up in the Tree (2009) showcased the band's blend of classic British guitar music and modern indie energy. It remains the definitive statement of their brief career.",
+  "influences": [
+    "The Kinks",
+    "The Rolling Stones",
+    "The Libertines",
+    "The La's"
+  ],
+  "confidence": "Medium",
+  "album_artwork": "/images/artwork/the-draytones-album-up-in-the-tree.jpg",
+  "tags": [
+    "New"
+  ]
+}

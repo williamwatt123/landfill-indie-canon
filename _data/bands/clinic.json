@@ -1,0 +1,56 @@
+{
+  "slug": "clinic",
+  "band": "Clinic",
+  "logo": "/images/logos/clinic.png",
+  "track": "The Second Line",
+  "country": [
+    "England"
+  ],
+  "city": "Liverpool",
+  "start_year": "1997",
+  "end_year": "",
+  "label": [
+    "Domino"
+  ],
+  "scene": [],
+  "description": "Clinic are a Liverpool band known for minimalist arrangements, vintage keyboards and a distinctive psychedelic sound. Their music combines garage-rock influences with experimental and often unsettling textures.",
+  "photo": "/images/bands/clinic.jpg",
+  "artwork": "/images/artwork/clinic-the-second-line.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clinic_(band)",
+  "discogs": "https://www.discogs.com/artist/42650",
+  "bandcamp": "https://clinicvoot.bandcamp.com/",
+  "website": "https://www.clinicvoot.org/",
+  "youtube": "[object Object]",
+  "key_tracks": [
+    "The Second Line",
+    "Walking With Thee",
+    "T.K."
+  ],
+  "key_album": "Walking With Thee",
+  "key_album_discogs": "https://www.discogs.com/master/46341-Clinic-Walking-With-Thee",
+  "key_track_discogs": "https://www.discogs.com/master/46327-Clinic-The-Second-Line",
+  "similar_artists": [
+    "Broadcast",
+    "The Fall",
+    "Liars"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Liverpool in the late 1990s, Clinic developed a reputation for unusual live performances featuring surgical masks and a highly distinctive musical identity. Their Mercury Prize-nominated album Walking With Thee helped establish them internationally and cemented their cult reputation.",
+  "genre": [
+    "Indie Rock",
+    "Neo-Psychedelia"
+  ],
+  "track_commentary": "Released in 2002, The Second Line became one of Clinic's most recognisable tracks. Its hypnotic rhythm and unusual atmosphere provided a perfect introduction to the band.",
+  "album_commentary": "Walking With Thee (2002) earned a Mercury Prize nomination and remains Clinic's breakthrough release. Featuring The Second Line, it successfully expanded the group's audience without sacrificing their unique sound.",
+  "influences": [
+    "The Velvet Underground",
+    "Can",
+    "The Fall",
+    "Suicide"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/clinic-album-walking-with-thee.jpg",
+  "tags": [
+    "New"
+  ]
+}

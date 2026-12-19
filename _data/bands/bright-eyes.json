@@ -1,0 +1,59 @@
+{
+  "slug": "bright-eyes",
+  "band": "Bright Eyes",
+  "logo": "/images/logos/bright-eyes.png",
+  "track": "First Day of My Life",
+  "country": [
+    "United States"
+  ],
+  "city": "Omaha",
+  "start_year": "1995",
+  "end_year": "",
+  "label": [
+    "Saddle Creek"
+  ],
+  "scene": [],
+  "description": "Bright Eyes was the primary recording project of Conor Oberst, combining intimate songwriting, folk influences and emotional honesty. The music ranged from sparse acoustic arrangements to ambitious full-band recordings.",
+  "photo": "/images/bands/bright-eyes.jpg",
+  "artwork": "/images/artwork/bright-eyes-first-day-of-my-life.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bright_Eyes_(band)",
+  "discogs": "https://www.discogs.com/artist/83606",
+  "bandcamp": "https://brighteyes.bandcamp.com/",
+  "website": "https://www.thisisbrighteyes.com/",
+  "youtube": "https://www.youtube.com/embed/xUBYzpCNQ1I",
+  "key_tracks": [
+    "First Day of My Life",
+    "Lua",
+    "Lover I Don't Have to Love"
+  ],
+  "key_album": "I'm Wide Awake, It's Morning",
+  "key_album_discogs": "https://www.discogs.com/master/3010-Bright-Eyes-Im-Wide-Awake-Its-Morning",
+  "key_track_discogs": "https://www.discogs.com/master/140675-Bright-Eyes-First-Day-Of-My-Life",
+  "similar_artists": [
+    "Conor Oberst and the Mystic Valley Band",
+    "Elliott Smith",
+    "Cursive"
+  ],
+  "member_projects": [
+    "Desaparecidos",
+    "Monsters of Folk",
+    "Better Oblivion Community Center"
+  ],
+  "commentary": "Founded by Conor Oberst in Omaha while still a teenager, Bright Eyes grew from a lo-fi folk project into one of the defining names of American indie music. Albums such as Lifted and I'm Wide Awake, It's Morning established Oberst as one of the most respected songwriters of his generation. The project's influence extended far beyond the indie-folk movement it helped popularise.",
+  "genre": [
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2005, First Day of My Life became Bright Eyes' signature song. Its simple arrangement and heartfelt lyricism helped introduce Conor Oberst's songwriting to a much wider audience.",
+  "album_commentary": "I'm Wide Awake, It's Morning (2005) is widely regarded as Bright Eyes' defining release. Featuring First Day of My Life and Lua, it became one of the landmark albums of the indie-folk movement.",
+  "influences": [
+    "Bob Dylan",
+    "Elliott Smith",
+    "Leonard Cohen",
+    "Neil Young"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/bright-eyes-album-i-m-wide-awake-it-s-morning.jpg",
+  "tags": [
+    "New"
+  ]
+}

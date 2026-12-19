@@ -1,0 +1,59 @@
+{
+  "slug": "royksopp",
+  "band": "Röyksopp",
+  "logo": "/images/logos/royksopp.png",
+  "track": "Eple",
+  "country": [
+    "Norway"
+  ],
+  "city": "Tromsø",
+  "start_year": "1998",
+  "end_year": "",
+  "label": [
+    "Wall of Sound"
+  ],
+  "scene": [
+    "Norwegian Electronica"
+  ],
+  "description": "Röyksopp are a Norwegian electronic duo known for lush production, melodic songwriting and a cinematic approach to electronic music. Their work blends downtempo, synth-pop and ambient influences into a highly accessible style.",
+  "photo": "/images/bands/royksopp.jpg",
+  "artwork": "/images/artwork/royksopp-eple.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/R%C3%B6yksopp",
+  "discogs": "https://www.discogs.com/artist/15596",
+  "bandcamp": "https://royksopp.bandcamp.com/",
+  "website": "https://royksopp.com/",
+  "youtube": "",
+  "key_tracks": [
+    "Eple",
+    "Poor Leno",
+    "What Else Is There?"
+  ],
+  "key_album": "Melody A.M.",
+  "key_album_discogs": "https://www.discogs.com/master/30112-R%C3%B6yksopp-Melody-AM",
+  "key_track_discogs": "https://www.discogs.com/master/30104-R%C3%B6yksopp-Eple",
+  "similar_artists": [
+    "Air",
+    "Boards of Canada",
+    "Zero 7"
+  ],
+  "member_projects": [],
+  "commentary": "Formed by Svein Berge and Torbjørn Brundtland, Röyksopp became one of the most successful electronic acts to emerge from Scandinavia. Their debut album Melody A.M. earned widespread acclaim and introduced a sound that appealed equally to indie audiences and electronic music fans. Later collaborations with artists such as Robyn further expanded their influence.",
+  "genre": [
+    "Electropop",
+    "Indietronica",
+    "Synth-Pop"
+  ],
+  "track_commentary": "Released in 2001, Eple became Röyksopp's breakthrough track. Its warm electronic textures and playful melody helped define the sound of early-2000s chillout culture.",
+  "album_commentary": "Melody A.M. (2001) was Röyksopp's debut album. Featuring Eple and Poor Leno, it became one of the defining electronic releases of the decade and introduced the duo to an international audience.",
+  "influences": [
+    "Boards of Canada",
+    "Kraftwerk",
+    "Air",
+    "Jean-Michel Jarre"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/royksopp-album-melody-a-m.jpg",
+  "tags": [
+    "New"
+  ]
+}

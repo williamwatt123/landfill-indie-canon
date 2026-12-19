@@ -1,0 +1,55 @@
+{
+  "slug": "athlete",
+  "band": "Athlete",
+  "logo": "/images/logos/athlete.png",
+  "track": "El Salvador",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "1999",
+  "end_year": "2013",
+  "label": [
+    "Parlophone"
+  ],
+  "scene": [],
+  "description": "Athlete were a London band known for melodic songwriting, electronic textures and uplifting choruses. Their music combined alternative rock with thoughtful, atmospheric arrangements.",
+  "photo": "/images/bands/athlete.jpg",
+  "artwork": "/images/artwork/athlete-el-salvador.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Athlete_(band)",
+  "discogs": "https://www.discogs.com/artist/169846",
+  "bandcamp": "https://athlete.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/qb_K36gBUmQ",
+  "key_tracks": [
+    "El Salvador",
+    "Wires",
+    "Hurricane"
+  ],
+  "key_album": "Vehicles & Animals",
+  "key_album_discogs": "https://www.discogs.com/master/153146-Athlete-Vehicles-Animals",
+  "key_track_discogs": "https://www.discogs.com/master/153163-Athlete-El-Salvador",
+  "similar_artists": [
+    "Elbow",
+    "Embrace",
+    "Doves"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Deptford, South London, Athlete first attracted attention through a blend of indie rock and electronic experimentation. Their debut album Vehicles & Animals earned a Mercury Prize nomination, while Tourist later delivered the band's biggest commercial success through songs such as Wires.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2003, El Salvador became Athlete's breakthrough single. Its unusual blend of electronics and guitar-driven songwriting immediately distinguished the band from many contemporaries.",
+  "album_commentary": "Vehicles & Animals (2003) was nominated for the Mercury Prize and introduced Athlete's distinctive sound. Produced by Victor Van Vugt, it featured El Salvador, You Got The Style and Westside.",
+  "influences": [
+    "R.E.M.",
+    "Radiohead",
+    "U2",
+    "Elbow"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/athlete-album-vehicles-animals.jpg",
+  "tags": [
+    "New"
+  ]
+}

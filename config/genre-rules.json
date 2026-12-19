@@ -1,0 +1,36 @@
+{
+  "exactMappings": {
+    "Alternative Rock": "Indie Rock",
+    "Alternative Soul": "Soul",
+    "Art Pop": "Pop",
+    "Art Rock": "Post-Punk",
+    "Chamber Pop": "Baroque Pop",
+    "Dance Rock": "Dance-Punk",
+    "Downtempo": "Indietronica",
+    "Electronic": "Electropop",
+    "Electronic Pop": "Electropop",
+    "Electronic Rock": "Electropop",
+    "Experimental Pop": "Indietronica",
+    "Folk Pop": "Indie Folk",
+    "Folktronica": "Indie Folk",
+    "Glam Pop": "Glam Rock",
+    "Hard Rock": "Garage Rock",
+    "Jazz Pop": "Jazz",
+    "Neo Soul": "Soul",
+    "New Wave": "Post-Punk",
+    "Post-Hardcore": "Dance-Punk",
+    "Psychedelic Pop": "Neo-Psychedelia",
+    "Psychedelic Rock": "Neo-Psychedelia",
+    "R&B": "Soul",
+    "Shoegaze": "Noise Pop",
+    "Singer-Songwriter": "Indie Folk",
+    "UK Garage": "Soul"
+  },
+  "skipMappings": [
+    "Alternative Pop",
+    "Indie Pop"
+  ],
+  "removeSuffixes": [
+    " Revival"
+  ]
+}

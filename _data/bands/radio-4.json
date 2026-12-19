@@ -1,0 +1,59 @@
+{
+  "slug": "radio-4",
+  "band": "Radio 4",
+  "logo": "/images/logos/radio-4.png",
+  "track": "Dance to the Underground",
+  "country": [
+    "United States"
+  ],
+  "city": "New York",
+  "start_year": "1998",
+  "end_year": "2010",
+  "label": [
+    "Gern Blandsten",
+    "City Slang"
+  ],
+  "scene": [
+    "NYC Dance-Punk"
+  ],
+  "description": "Radio 4 were a New York band whose music combined post-punk rhythms, political lyrics and dancefloor energy. Their sound blended angular guitars with funk-inflected basslines and a strong social conscience.",
+  "photo": "/images/bands/radio-4.jpg",
+  "artwork": "/images/artwork/radio-4-dance-to-the-underground.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Radio_4_(band)",
+  "discogs": "https://www.discogs.com/artist/67372",
+  "bandcamp": "https://radio4nyc.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/__uymFDR38s",
+  "key_tracks": [
+    "Dance to the Underground",
+    "Calling All Enthusiasts",
+    "Absolute Affirmation"
+  ],
+  "key_album": "Gotham!",
+  "key_album_discogs": "https://www.discogs.com/master/43291-Radio-4-Gotham",
+  "key_track_discogs": "https://www.discogs.com/master/125748-Radio-4-Electrify",
+  "similar_artists": [
+    "The Rapture",
+    "LCD Soundsystem",
+    "!!!"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in New York at the turn of the century, Radio 4 emerged alongside The Rapture, LCD Soundsystem and other groups that helped revitalise dance-punk. Their energetic live performances and politically charged songwriting earned critical acclaim, while Gotham! established them as one of the most respected acts of the scene. Although they never achieved the profile of some contemporaries, their influence within dance-punk remains significant.",
+  "genre": [
+    "Dance-Punk",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2001, Dance to the Underground became Radio 4's signature song. Its driving groove and post-punk energy captured the spirit of New York's early-2000s underground.",
+  "album_commentary": "Gotham! (2002) was Radio 4's breakthrough album. Featuring Dance to the Underground, it became one of the key records of the dance-punk revival.",
+  "influences": [
+    "Gang of Four",
+    "The Clash",
+    "Talking Heads",
+    "ESG"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/radio-4-album-gotham.jpg",
+  "tags": [
+    "New"
+  ]
+}

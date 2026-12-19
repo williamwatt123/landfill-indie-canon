@@ -1,0 +1,58 @@
+{
+  "slug": "white-rose-movement",
+  "band": "White Rose Movement",
+  "logo": "/images/logos/white-rose-movement.png",
+  "track": "Love Is a Number",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2003",
+  "end_year": "2008",
+  "label": [
+    "Independiente"
+  ],
+  "scene": [
+    "Electro Indie"
+  ],
+  "description": "White Rose Movement were a London band known for combining driving electronic rhythms, glam influences and darkly atmospheric songwriting. Their sound sat at the intersection of electroclash and indie rock.",
+  "photo": "/images/bands/white-rose-movement.jpg",
+  "artwork": "/images/artwork/white-rose-movement-love-is-a-number.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/White_Rose_Movement",
+  "discogs": "https://www.discogs.com/artist/342015",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/Szw9QHCZRtU",
+  "key_tracks": [
+    "Love Is a Number",
+    "Girls in the Back",
+    "Alsatian"
+  ],
+  "key_album": "Kick",
+  "key_album_discogs": "https://www.discogs.com/master/154409-WRM-Kick",
+  "key_track_discogs": "https://www.discogs.com/master/154413-White-Rose-Movement-Love-Is-A-Number",
+  "similar_artists": [
+    "Ladytron",
+    "Clients",
+    "Goldfrapp"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London during the early 2000s, White Rose Movement became one of the most acclaimed acts of the electro-indie scene. Their debut album Kick earned enthusiastic reviews and established them as favourites among fans of danceable alternative music. Though short-lived, the band left a lasting impression on the indie-electronic landscape.",
+  "genre": [
+    "Electroclash",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2004, Love Is a Number became White Rose Movement's signature song. Its blend of electronic propulsion and dramatic intensity made it a defining electro-indie anthem.",
+  "album_commentary": "Kick (2006) was the band's only album. Featuring Love Is a Number and Girls in the Back, it remains a cult favourite among followers of electroclash and indie dance.",
+  "influences": [
+    "Kraftwerk",
+    "New Order",
+    "David Bowie",
+    "Gary Numan"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/white-rose-movement-album-kick.jpg",
+  "tags": [
+    "New"
+  ]
+}
