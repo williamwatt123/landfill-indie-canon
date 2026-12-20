@@ -1,0 +1,55 @@
+{
+  "slug": "cut-copy",
+  "band": "Cut Copy",
+  "logo": "/images/logos/cut-copy.png",
+  "track": "Lights & Music",
+  "country": [
+    "Australia"
+  ],
+  "city": "Melbourne",
+  "start_year": "2001",
+  "end_year": "",
+  "label": [
+    "Modular"
+  ],
+  "scene": [],
+  "description": "Cut Copy are an Australian band whose music combines electronic dance music, synth-pop and indie-rock influences. Their sound blends shimmering melodies, club rhythms and nostalgic electronic textures into upbeat, expansive pop songs.",
+  "photo": "/images/bands/cut-copy.jpg",
+  "artwork": "/images/artwork/lights-music.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cut_Copy",
+  "discogs": "https://www.discogs.com/artist/60466-Cut-Copy",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/8R1X2TxW5Rk",
+  "key_tracks": [
+    "Lights & Music",
+    "Hearts on Fire",
+    "Need You Now"
+  ],
+  "key_album": "In Ghost Colours",
+  "key_album_discogs": "https://www.discogs.com/master/53113-Cut--Copy-In-Ghost-Colours",
+  "similar_artists": [
+    "The Presets",
+    "Empire of the Sun",
+    "Hot Chip"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Melbourne by Dan Whitford in 2001, Cut Copy evolved from a solo recording project into one of Australia's most successful electronic bands. Early releases established their reputation, but albums such as In Ghost Colours and Zonoscope brought international recognition through their blend of dance music and indie sensibilities. The band remain active and continue to release music while maintaining a strong reputation on festival stages around the world.",
+  "genre": [
+    "Indietronica",
+    "Synth-Pop",
+    "Dance-Punk"
+  ],
+  "track_commentary": "Released in 2008, Lights & Music became one of Cut Copy's defining songs. Built around euphoric synths and an irresistible groove, it helped introduce the band to a global audience and remains a cornerstone of their live performances.",
+  "album_commentary": "In Ghost Colours (2008) established Cut Copy as a major force in indie-electronic music. Featuring Lights & Music, Hearts on Fire and Feel the Love, the album received widespread acclaim and helped bring Australian dance music to a much larger international audience.",
+  "influences": [
+    "New Order",
+    "Daft Punk",
+    "My Bloody Valentine",
+    "Pet Shop Boys"
+  ],
+  "album_artwork": "/images/artwork/album-in-ghost-colours.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/1432751-Cut--Copy-Lights-Music",
+  "tags": []
+}

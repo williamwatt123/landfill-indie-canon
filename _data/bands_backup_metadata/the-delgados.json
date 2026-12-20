@@ -1,0 +1,60 @@
+{
+  "slug": "the-delgados",
+  "band": "The Delgados",
+  "logo": "/images/logos/the-delgados.png",
+  "track": "Coming In From the Cold",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Motherwell",
+  "start_year": "1994",
+  "end_year": "2005",
+  "label": [
+    "Chemikal Underground"
+  ],
+  "scene": [
+    "Scottish Indie"
+  ],
+  "description": "The Delgados combined orchestral arrangements, ambitious songwriting and dual male-female vocals. Their music balanced indie-rock experimentation with memorable melodies and emotional depth.",
+  "photo": "/images/bands/the-delgados.jpg",
+  "artwork": "/images/artwork/the-delgados-coming-in-from-the-cold.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Delgados",
+  "discogs": "https://www.discogs.com/artist/88635",
+  "bandcamp": "https://thedelgados.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/I8vY64fwrlk",
+  "key_tracks": [
+    "Coming In From the Cold",
+    "American Trilogy",
+    "Pull the Wires From the Wall"
+  ],
+  "key_album": "The Great Eastern",
+  "key_album_discogs": "https://www.discogs.com/master/82681-The-Delgados-The-Great-Eastern",
+  "key_track_discogs": "https://www.discogs.com/master/82684-The-Delgados-Coming-In-From-The-Cold",
+  "similar_artists": [
+    "Arab Strap",
+    "Mercury Rev",
+    "Bell and Sebastian"
+  ],
+  "member_projects": [
+    "Chemikal Underground"
+  ],
+  "commentary": "Formed in Motherwell in 1994, The Delgados not only released their own music but also co-founded Chemikal Underground, one of Scotland's most important independent labels. Across five albums they steadily expanded their sound before disbanding in 2005. Several members later continued working in production and composition.",
+  "genre": [
+    "Indie Rock",
+    "Baroque Pop"
+  ],
+  "track_commentary": "Released in 2000, Coming In From the Cold became one of the band's defining songs. Its sweeping arrangement and emotional intensity captured the group's strengths.",
+  "album_commentary": "The Great Eastern (2000), produced by Dave Fridmann, earned a Mercury Prize nomination. Featuring Coming In From the Cold and American Trilogy, it remains the band's best-known album.",
+  "influences": [
+    "The Flaming Lips",
+    "Mercury Rev",
+    "The Beatles",
+    "My Bloody Valentine"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/the-delgados-album-the-great-eastern.jpg",
+  "tags": [
+    "New"
+  ]
+}

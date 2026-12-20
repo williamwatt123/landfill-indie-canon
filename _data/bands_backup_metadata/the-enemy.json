@@ -1,0 +1,56 @@
+{
+  "slug": "the-enemy",
+  "band": "The Enemy",
+  "logo": "/images/logos/the-enemy.png",
+  "track": "Away From Here",
+  "country": [
+    "England"
+  ],
+  "city": "Coventry",
+  "start_year": "2006",
+  "end_year": "2016",
+  "label": [
+    "Warner Bros. Records"
+  ],
+  "scene": [
+    "Landfill Indie"
+  ],
+  "description": "The Enemy were a Coventry band known for anthemic guitar songs, social observation and working-class storytelling. Their music combined indie rock energy with lyrics about everyday life, ambition and frustration.",
+  "photo": "/images/bands/the-enemy.jpg",
+  "artwork": "/images/artwork/away-from-here.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Enemy_(UK_band)",
+  "discogs": "https://www.discogs.com/artist/767371-The-Enemy-6",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/9j9USzSqNr4",
+  "key_tracks": [
+    "Away From Here",
+    "Had Enough",
+    "We'll Live and Die in These Towns"
+  ],
+  "key_album": "We'll Live and Die in These Towns",
+  "key_album_discogs": "https://www.discogs.com/master/145994-The-Enemy-Well-Live-And-Die-In-These-Towns",
+  "similar_artists": [
+    "The Twang",
+    "The Courteeners",
+    "Hard-Fi"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Coventry in 2006, The Enemy quickly emerged as one of the biggest success stories of the late-2000s guitar-band boom. Their debut album We'll Live and Die in These Towns entered the UK chart at No. 1 and established them as one of the leading voices of a new generation of British indie bands. Although later releases delivered diminishing commercial returns, the group maintained a loyal audience before eventually reuniting for live performances.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2007, Away From Here became one of The Enemy's defining songs. Its urgent energy and observations of small-town life captured the themes that ran throughout the band's early work.",
+  "album_commentary": "We'll Live and Die in These Towns (2007) was The Enemy's debut album. Featuring Away From Here, Had Enough and the title track, it debuted at No. 1 in the UK and established the band as one of the leading acts of the era.",
+  "influences": [
+    "The Jam",
+    "Oasis",
+    "The Clash",
+    "The Specials"
+  ],
+  "album_artwork": "/images/artwork/album-we-ll-live-and-die-in-these-towns.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/3302077-The-Enemy-Away-From-Here",
+  "tags": []
+}

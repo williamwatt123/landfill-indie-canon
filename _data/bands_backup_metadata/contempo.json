@@ -1,0 +1,56 @@
+{
+  "slug": "contempo",
+  "band": "Contempo",
+  "logo": "/images/logos/contempo.png",
+  "track": "My One Way Out",
+  "country": [
+    "England"
+  ],
+  "city": "Staines",
+  "start_year": "1995",
+  "end_year": "2001",
+  "label": [
+    "Nu Suburban Sounds",
+    "London Records"
+  ],
+  "scene": [],
+  "description": "Contempo were a Staines guitar band whose music combined melodic indie-rock songwriting with elements of Northern Soul and electronic music. Their songs paired driving rhythms and guitar hooks with influences drawn from both punk and dance culture.",
+  "photo": "/images/bands/contempo.jpg",
+  "artwork": "/images/artwork/contempo-my-one-way-out.jpg",
+  "wikipedia": "[object Object]",
+  "discogs": "[object Object]",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "",
+  "key_tracks": [
+    "My One Way Out",
+    "Ain't Going Out Tonight",
+    "It's Kicking Off"
+  ],
+  "key_album": "",
+  "key_album_discogs": "",
+  "key_track_discogs": "https://www.discogs.com/master/538046-Contempo-My-One-Way-Out",
+  "similar_artists": [
+    "Hard-Fi",
+    "The Ordinary Boys",
+    "The Bluetones"
+  ],
+  "member_projects": [
+    "Hard-Fi"
+  ],
+  "commentary": "Formed in Staines by Richard Archer, his brother Steve Archer and a group of local friends, Contempo became Archer's first major recording project. The band signed to London Records through A&R executive Warren Clarke and recorded material with Mick Jones of The Clash and engineer Gary Langan. After changes at London Records led to the departure of Clarke, the band lost momentum and were eventually dropped. Contempo split shortly afterwards, although several songs developed during the band's final years later evolved into early Hard-Fi material.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 1999, My One Way Out was Contempo's best-known single. Produced by Mick Jones, it combined melodic guitar hooks, driving rhythms and the blend of punk and soul influences that defined the band's sound.",
+  "album_commentary": "",
+  "influences": [
+    "The Clash",
+    "Dexys Midnight Runners"
+  ],
+  "confidence": "Medium",
+  "album_artwork": "",
+  "tags": [
+    "New"
+  ]
+}

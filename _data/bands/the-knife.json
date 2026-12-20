@@ -52,5 +52,7 @@
   "album_artwork": "/images/artwork/album-deep-cuts.jpg",
   "confidence": "High",
   "key_track_discogs": "https://www.discogs.com/release/339149-The-Knife-Heartbeats",
-  "tags": []
+  "tags": [
+    "Critically Acclaimed"
+  ]
 }

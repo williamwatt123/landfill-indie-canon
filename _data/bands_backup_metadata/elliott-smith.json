@@ -1,0 +1,58 @@
+{
+  "slug": "elliott-smith",
+  "band": "Elliott Smith",
+  "logo": "/images/logos/elliott-smith.png",
+  "track": "Waltz #2 (XO)",
+  "country": [
+    "United States"
+  ],
+  "city": "Portland",
+  "start_year": "1991",
+  "end_year": "2003",
+  "label": [
+    "Kill Rock Stars",
+    "DreamWorks Records"
+  ],
+  "scene": [],
+  "description": "Elliott Smith combined intricate acoustic arrangements, intimate vocals and deeply personal songwriting. His music balanced melodic sophistication with emotional directness and remarkable lyrical detail.",
+  "photo": "/images/bands/elliott-smith.jpg",
+  "artwork": "/images/artwork/elliott-smith-waltz-2-xo.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Elliott_Smith",
+  "discogs": "https://www.discogs.com/artist/243300",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/HCoZRmqKmQ8",
+  "key_tracks": [
+    "Waltz #2 (XO)",
+    "Between the Bars",
+    "Angeles"
+  ],
+  "key_album": "Either/Or",
+  "key_album_discogs": "https://www.discogs.com/master/564562-Elliott-Smith-Alternate-Versions-From-EitherOr",
+  "key_track_discogs": "https://www.discogs.com/master/188591-Elliott-Smith-Waltz-2-XO",
+  "similar_artists": [
+    "Nick Drake",
+    "Bright Eyes",
+    "Sufjan Stevens"
+  ],
+  "member_projects": [
+    "Heatmiser"
+  ],
+  "commentary": "After beginning his career in Portland band Heatmiser, Smith established himself as a solo artist through a run of increasingly acclaimed albums. His profile expanded significantly following contributions to the soundtrack of Good Will Hunting, though he remained committed to a highly personal artistic vision throughout his career.",
+  "genre": [
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 1998, Waltz #2 (XO) became one of Smith's most celebrated songs. Its beautiful melody and emotional complexity exemplify the strengths of his songwriting.",
+  "album_commentary": "Either/Or (1997) marked a major creative breakthrough for Smith. Featuring Between the Bars and Say Yes, it remains one of the most admired singer-songwriter albums of its era.",
+  "influences": [
+    "Nick Drake",
+    "Big Star",
+    "The Beatles",
+    "Neil Young"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/elliott-smith-album-either-or.jpg",
+  "tags": [
+    "New"
+  ]
+}

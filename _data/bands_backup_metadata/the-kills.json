@@ -1,0 +1,59 @@
+{
+  "slug": "the-kills",
+  "band": "The Kills",
+  "logo": "/images/logos/the-kills.png",
+  "track": "Fried My Little Brains",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2001",
+  "end_year": "",
+  "label": [
+    "Domino",
+    "Rough Trade"
+  ],
+  "scene": [],
+  "description": "The Kills are a British-American duo known for stripped-back guitar riffs, minimalist arrangements and the vocal interplay between Alison Mosshart and Jamie Hince. Their music combines garage rock, blues and post-punk influences.",
+  "photo": "/images/bands/the-kills.jpg",
+  "artwork": "/images/artwork/the-kills-fried-my-little-brains.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Kills",
+  "discogs": "https://www.discogs.com/artist/202601",
+  "bandcamp": "https://thekills.bandcamp.com/",
+  "website": "https://www.thekills.tv/",
+  "youtube": "https://www.youtube.com/embed/AdisJv5j0xo",
+  "key_tracks": [
+    "Fried My Little Brains",
+    "U.R.A. Fever",
+    "Future Starts Slow"
+  ],
+  "key_album": "Midnight Boom",
+  "key_album_discogs": "https://www.discogs.com/master/65346-The-Kills-Midnight-Boom",
+  "key_track_discogs": "https://www.discogs.com/master/64960-The-Kills-Fried-My-Little-Brains",
+  "similar_artists": [
+    "Yeah Yeah Yeahs",
+    "The Dead Weather",
+    "PJ Harvey"
+  ],
+  "member_projects": [
+    "The Dead Weather"
+  ],
+  "commentary": "Formed in 2001, The Kills built their reputation through intense live performances and a series of increasingly successful albums. Their raw sound and distinctive visual identity helped them stand apart from many contemporaries, while later releases expanded their audience considerably.",
+  "genre": [
+    "Garage Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2003, Fried My Little Brains became one of the duo's defining early recordings. Its distorted riff and raw energy perfectly captured The Kills' aesthetic.",
+  "album_commentary": "Midnight Boom (2008) marked a commercial breakthrough for the duo. Featuring Cheap and Cheerful and U.R.A. Fever, it introduced a stronger electronic influence while retaining their core sound.",
+  "influences": [
+    "The Velvet Underground",
+    "PJ Harvey",
+    "The Stooges",
+    "Suicide"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/the-kills-album-midnight-boom.jpg",
+  "tags": [
+    "New"
+  ]
+}

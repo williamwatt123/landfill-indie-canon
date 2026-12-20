@@ -1,0 +1,59 @@
+{
+  "slug": "florence-and-the-machine",
+  "band": "Florence + The Machine",
+  "logo": "/images/logos/florence-and-the-machine.png",
+  "track": "Dog Days Are Over",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2007",
+  "end_year": "",
+  "label": [
+    "Island Records"
+  ],
+  "scene": [],
+  "description": "Florence + The Machine combine dramatic vocals, expansive arrangements and art-pop ambition. Their music blends indie rock, soul, baroque pop and folk influences into a powerful and highly distinctive sound.",
+  "photo": "/images/bands/florence-and-the-machine.jpg",
+  "artwork": "/images/artwork/florence-and-the-machine-dog-days-are-over.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Florence_and_the_Machine",
+  "discogs": "https://www.discogs.com/artist/994835",
+  "bandcamp": "",
+  "website": "https://florenceandthemachine.net/",
+  "youtube": "https://www.youtube.com/embed/iWOyfLBYtuU",
+  "key_tracks": [
+    "Dog Days Are Over",
+    "Shake It Out",
+    "Hunger"
+  ],
+  "key_album": "Lungs",
+  "key_album_discogs": "https://www.discogs.com/master/164106-Florence-The-Machine-Lungs",
+  "key_track_discogs": "https://www.discogs.com/master/2078182-Florence-And-The-Machine-A-Lot-Of-Love-A-Lot-Of-Blood",
+  "similar_artists": [
+    "Bat for Lashes",
+    "Marina",
+    "London Grammar"
+  ],
+  "member_projects": [],
+  "commentary": "Formed around Florence Welch in London, Florence + The Machine became one of the most successful British acts of the late 2000s. Their debut album Lungs transformed Welch into an international star and established a unique artistic identity built around theatrical performances and emotionally charged songwriting. Subsequent albums expanded that success while maintaining strong critical acclaim.",
+  "genre": [
+    "Indie Rock",
+    "Baroque Pop",
+    "Pop"
+  ],
+  "track_commentary": "Released in 2008, Dog Days Are Over became Florence + The Machine's breakthrough anthem. Its euphoric build and unforgettable chorus helped establish Florence Welch as one of Britain's most distinctive voices.",
+  "album_commentary": "Lungs (2009) was Florence + The Machine's debut album. Featuring Dog Days Are Over, Rabbit Heart (Raise It Up) and You've Got the Love, it launched Florence Welch to international success and remains her defining release.",
+  "influences": [
+    "Kate Bush",
+    "PJ Harvey",
+    "Siouxsie Sioux",
+    "Annie Lennox"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/florence-and-the-machine-album-lungs.jpg",
+  "tags": [
+    "New",
+    "Critically Acclaimed",
+    "Female Fronted"
+  ]
+}

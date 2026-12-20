@@ -1,0 +1,57 @@
+{
+  "slug": "clearlake",
+  "band": "Clearlake",
+  "logo": "/images/logos/clearlake.png",
+  "track": "Winterlight",
+  "country": [
+    "England"
+  ],
+  "city": "Brighton",
+  "start_year": "1999",
+  "end_year": "",
+  "label": [
+    "Domino"
+  ],
+  "scene": [],
+  "description": "Clearlake combined understated vocals, melodic guitar work and reflective songwriting. Their music balanced atmospheric arrangements with a distinctly British approach to indie rock.",
+  "photo": "/images/bands/clearlake.jpg",
+  "artwork": "/images/artwork/clearlake-winterlight.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Clearlake_(band)",
+  "discogs": "https://www.discogs.com/artist/116255",
+  "bandcamp": "https://clearlake.bandcamp.com/",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/_QB5gDqFau8",
+  "key_tracks": [
+    "Winterlight",
+    "Almost the Same",
+    "Good Clean Fun"
+  ],
+  "key_album": "Cedars",
+  "key_album_discogs": "https://www.discogs.com/master/133020-Clearlake-Cedars",
+  "key_track_discogs": "https://www.discogs.com/master/133005-Clearlake-Winterlight-Jumble-Sailing",
+  "similar_artists": [
+    "Grandaddy",
+    "The Delgados",
+    "The Electric Soft Parade"
+  ],
+  "member_projects": [
+    "The Miserable Rich"
+  ],
+  "commentary": "Formed in Brighton in the late 1990s, Clearlake became one of the key early signings to Domino Records. The band released several albums during the 2000s and developed a devoted following, although they remained largely outside the commercial mainstream.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2003, Winterlight became one of Clearlake's best-known songs. Its melancholic atmosphere and memorable melody made it a standout moment in the band's catalogue.",
+  "album_commentary": "Cedars (2003) was Clearlake's second album. Released by Domino, it refined the songwriting and atmospheric sound introduced on their debut and remains their most celebrated release.",
+  "influences": [
+    "Pavement",
+    "Grandaddy",
+    "Radiohead",
+    "Sparklehorse"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/clearlake-album-cedars.jpg",
+  "tags": [
+    "New"
+  ]
+}

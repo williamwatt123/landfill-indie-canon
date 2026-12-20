@@ -1,0 +1,60 @@
+{
+  "slug": "amy-winehouse",
+  "band": "Amy Winehouse",
+  "logo": "/images/logos/amy-winehouse.png",
+  "track": "Rehab",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2003",
+  "end_year": "2011",
+  "label": [
+    "Island Records"
+  ],
+  "scene": [
+    "Camden"
+  ],
+  "description": "Amy Winehouse blended soul, jazz, R&B and pop influences into a deeply personal and distinctive sound. Her music combined classic songwriting traditions with brutally honest lyrics and a unique vocal style.",
+  "photo": "/images/bands/amy-winehouse.jpg",
+  "artwork": "/images/artwork/amy-winehouse-rehab.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amy_Winehouse",
+  "discogs": "https://www.discogs.com/artist/151223",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/KUmZp8pR1uc",
+  "key_tracks": [
+    "Rehab",
+    "Back to Black",
+    "Tears Dry on Their Own"
+  ],
+  "key_album": "Back to Black",
+  "key_album_discogs": "https://www.discogs.com/master/1288169-Amy-Winehouse-Back-To-Black",
+  "key_track_discogs": "https://www.discogs.com/master/355890-Amy-Winehouse-Nelson-Mandela",
+  "similar_artists": [
+    "Duffy",
+    "Adele",
+    "Corinne Bailey Rae"
+  ],
+  "member_projects": [],
+  "commentary": "Emerging from North London's music scene, Amy Winehouse became one of the defining British artists of the 2000s. Her second album Back to Black earned worldwide acclaim and transformed her into a cultural phenomenon. Despite a tragically short career, her influence on British music and popular culture remains enormous.",
+  "genre": [
+    "Soul",
+    "Jazz"
+  ],
+  "track_commentary": "Released in 2006, Rehab became Amy Winehouse's signature song. Its defiant lyric and retro-soul production helped establish her as one of the most distinctive artists of her generation.",
+  "album_commentary": "Back to Black (2006) became a modern classic. Featuring Rehab, Back to Black and Tears Dry on Their Own, it earned widespread acclaim and remains one of the most celebrated British albums of the century.",
+  "influences": [
+    "Sarah Vaughan",
+    "Dinah Washington",
+    "The Specials",
+    "Nas"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/amy-winehouse-album-back-to-black.jpg",
+  "tags": [
+    "New",
+    "Critically Acclaimed",
+    "Female Fronted"
+  ]
+}

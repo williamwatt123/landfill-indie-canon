@@ -353,23 +353,64 @@ title: The Indiepop Pages
   icon: "🔥",
   title: "Cult Favourites",
   tag: "Cult Favourite"
+},
+
+{
+  icon: "✨",
+  title: "Newly Added",
+  tag: "New"
+},
+
+{
+  icon: "🌟",
+  title: "Mainstream Crossover",
+  tag: "Mainstream Crossover"
+},
+
+{
+  icon: "🏆",
+  title: "Critically Acclaimed",
+  tag: "Critically Acclaimed"
+},
+
+{
+  icon: "❤️",
+  title: "Most Likes (Coming Soon)",
+  tag: "Most Likes",
+  comingSoon: true
 }
 
 ] %}
+
 
 
 <div class="discovery-grid">
 
 {% for card in discoveryCards %}
 
-  <a
-    href="/archive/?browse=tags&value={{ card.tag | urlencode }}"
-    class="card">
+  {% if card.comingSoon %}
 
-    {{ card.icon }}
-    {{ card.title }}
+    <div
+      class="card"
+      aria-disabled="true">
 
-  </a>
+      {{ card.icon }}
+      {{ card.title }}
+
+    </div>
+
+  {% else %}
+
+    <a
+      href="/archive/?browse=tags&value={{ card.tag | urlencode }}"
+      class="card">
+
+      {{ card.icon }}
+      {{ card.title }}
+
+    </a>
+
+  {% endif %}
 
 {% endfor %}
 

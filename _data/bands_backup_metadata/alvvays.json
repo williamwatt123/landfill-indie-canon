@@ -1,0 +1,59 @@
+{
+  "slug": "alvvays",
+  "band": "Alvvays",
+  "logo": "/images/logos/alvvays.png",
+  "track": "Archie, Marry Me",
+  "country": [
+    "Canada"
+  ],
+  "city": "Toronto",
+  "start_year": "2011",
+  "end_year": "",
+  "label": [
+    "Polyvinyl",
+    "Royal Mountain",
+    "Transgressive Records"
+  ],
+  "scene": [],
+  "description": "Alvvays are a Canadian indie-pop band whose music combines jangling guitars, shimmering distortion and Molly Rankin's understated vocals. Their songs balance bright melodies with bittersweet lyrics, drawing on classic indie pop, dream pop and shoegaze while retaining a sharp sense of melodic songwriting.",
+  "photo": "/images/bands/alvvays.jpg",
+  "artwork": "/images/artwork/alvvays-archie-marry-me.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alvvays",
+  "discogs": "https://www.discogs.com/artist/3543546",
+  "bandcamp": "https://alvvays.bandcamp.com/",
+  "website": "https://alvvays.com/",
+  "youtube": "https://www.youtube.com/embed/ZAn3JdtSrnY",
+  "key_tracks": [
+    "Archie, Marry Me",
+    "Dreams Tonite",
+    "Belinda Says"
+  ],
+  "key_album": "Blue Rev",
+  "key_album_discogs": "https://www.discogs.com/master/2813969-Alvvays-Blue-Rev",
+  "key_track_discogs": "https://www.discogs.com/master/1332784-Alvvays-Archie-Marry-Me-Adult-Diversion",
+  "similar_artists": [
+    "Camera Obscura",
+    "The Pains of Being Pure at Heart",
+    "Beach House"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in 2011 around Molly Rankin and guitarist Alec O'Hanley, Alvvays emerged from Prince Edward Island before establishing themselves in Toronto. Their self-titled debut in 2014 introduced the band to an international audience, while Antisocialites (2017) brought a Juno Award for Alternative Album of the Year. Following lineup changes, stolen demos and pandemic delays, the group returned in 2022 with Blue Rev, which won another Juno Award and earned a Grammy nomination for Belinda Says.",
+  "genre": [
+    "Dream Pop",
+    "Noise Pop"
+  ],
+  "track_commentary": "Released in 2013 ahead of the band's debut album, Archie, Marry Me became Alvvays' breakthrough song. Its jangling guitars and soaring chorus disguise a wry examination of romance, marriage and financial insecurity. The contrast between its euphoric melody and quietly sceptical lyrics makes it a particularly memorable introduction to Molly Rankin's songwriting.",
+  "album_commentary": "Blue Rev (2022), produced by Shawn Everett, was Alvvays' third studio album. Recorded after a five-year gap, it expanded their sound through dense guitar textures, layered keyboards and more adventurous arrangements. Featuring Pharmacist, Easy on Your Own? and Belinda Says, the album won the Juno Award for Alternative Album of the Year, while Belinda Says received a Grammy nomination.",
+  "influences": [
+    "Teenage Fanclub",
+    "The Smiths",
+    "Dolly Mixture",
+    "My Bloody Valentine",
+    "ABBA"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/alvvays-album-blue-rev.jpg",
+  "tags": [
+    "New"
+  ]
+}

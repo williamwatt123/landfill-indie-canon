@@ -1,0 +1,56 @@
+{
+  "slug": "the-knife",
+  "band": "The Knife",
+  "logo": "/images/logos/the-knife.png",
+  "track": "Heartbeats",
+  "country": [
+    "Sweden"
+  ],
+  "city": "Stockholm",
+  "start_year": "1999",
+  "end_year": "2014",
+  "label": [
+    "Rabid Records"
+  ],
+  "scene": [],
+  "description": "The Knife were a Swedish electronic duo known for dark production, experimental songwriting and a distinctive visual identity. Their music blended synth-pop, electronic experimentation and avant-garde influences into something uniquely atmospheric.",
+  "photo": "/images/bands/the-knife.jpg",
+  "artwork": "/images/artwork/heartbeats.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Knife",
+  "discogs": "https://www.discogs.com/artist/87717-The-Knife",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/pPD8Ja64mRU",
+  "key_tracks": [
+    "Heartbeats",
+    "Silent Shout",
+    "Pass This On"
+  ],
+  "key_album": "Deep Cuts",
+  "key_album_discogs": "https://www.discogs.com/master/12210-The-Knife-Deep-Cuts",
+  "similar_artists": [
+    "Fever Ray",
+    "Ladytron",
+    "Chicks On Speed"
+  ],
+  "member_projects": [
+    "Fever Ray"
+  ],
+  "commentary": "Formed by siblings Karin and Olof Dreijer, The Knife gradually built an international reputation through a series of innovative releases that pushed electronic music into increasingly adventurous territory. Their breakthrough came with Deep Cuts and Silent Shout, both of which earned widespread acclaim and influenced a generation of electronic artists. Despite their growing profile, the duo maintained an enigmatic image and remained reluctant participants in mainstream pop culture.",
+  "genre": [
+    "Synth-Pop",
+    "Electropop"
+  ],
+  "track_commentary": "Released in 2002, Heartbeats became The Knife's breakthrough song. Its haunting melody and electronic production gained even wider attention through José González's acoustic cover version, introducing many listeners to the duo's work.",
+  "album_commentary": "Deep Cuts (2003) was The Knife's second album and international breakthrough. Featuring Heartbeats, Pass This On and You Take My Breath Away, it helped establish the duo as one of the most innovative electronic acts of their era.",
+  "influences": [
+    "Kraftwerk",
+    "Depeche Mode",
+    "Cocteau Twins",
+    "Aphex Twin"
+  ],
+  "album_artwork": "/images/artwork/album-deep-cuts.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/339149-The-Knife-Heartbeats",
+  "tags": []
+}

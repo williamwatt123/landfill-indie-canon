@@ -1,0 +1,58 @@
+{
+  "slug": "the-noisettes",
+  "band": "The Noisettes",
+  "logo": "/images/logos/the-noisettes.png",
+  "track": "Don't Give Up",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2003",
+  "end_year": "",
+  "label": [
+    "Vertigo",
+    "Mercury"
+  ],
+  "scene": [],
+  "description": "The Noisettes were a London band whose music combined garage-rock energy, soulful vocals and a wide-ranging approach to songwriting. Their sound blended indie rock, blues, pop and soul influences while revolving around Shingai Shoniwa's distinctive voice.",
+  "photo": "/images/bands/the-noisettes.jpg",
+  "artwork": "/images/artwork/dont-give-up.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Noisettes",
+  "discogs": "https://www.discogs.com/artist/461584-Noisettes",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/1-RI8-eSQoQ",
+  "key_tracks": [
+    "Don't Give Up",
+    "Scratch Your Name",
+    "Never Forget You"
+  ],
+  "key_album": "What's the Time Mr Wolf?",
+  "key_album_discogs": "https://www.discogs.com/master/193992-Noisettes-Whats-The-Time-Mr-Wolf",
+  "similar_artists": [
+    "The Kills",
+    "The Raconteurs",
+    "The Subways"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London in 2003, The Noisettes built a reputation through powerful live performances and an eclectic musical style. Their debut album introduced a raw garage-rock sound, while later releases embraced a more polished and accessible direction. The success of songs such as Don't Upset the Rhythm and Never Forget You eventually brought the band mainstream recognition in the UK.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock",
+    "Soul"
+  ],
+  "track_commentary": "Released in 2007, Don't Give Up showcased the band's early garage-rock sound and the dynamic vocal performance of Shingai Shoniwa. It remains one of the strongest examples of their original style.",
+  "album_commentary": "What's the Time Mr Wolf? (2007) was The Noisettes' debut album. Featuring Don't Give Up and Sister Rosetta (Capture the Spirit), it introduced their energetic blend of indie rock, soul and garage influences.",
+  "influences": [
+    "The Stooges",
+    "Blondie",
+    "The Velvet Underground",
+    "Prince"
+  ],
+  "album_artwork": "/images/artwork/album-whats-the-time-mr-wolf.jpg",
+  "confidence": "High",
+  "key_track_discogs": "",
+  "tags": [
+    "Female Fronted"
+  ]
+}

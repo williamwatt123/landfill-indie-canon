@@ -1,0 +1,55 @@
+{
+  "slug": "razorlight",
+  "band": "Razorlight",
+  "logo": "/images/logos/razorlight.png",
+  "track": "Somewhere Else",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Mercury",
+    "Vertigo"
+  ],
+  "scene": [],
+  "description": "Razorlight were a British guitar band known for anthemic songwriting, sharp hooks and Johnny Borrell's distinctive frontman presence. Their music combined indie rock with elements of garage rock and classic British guitar pop.",
+  "photo": "/images/bands/razorlight.jpg",
+  "artwork": "/images/artwork/somewhere-else.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Razorlight",
+  "discogs": "https://www.discogs.com/artist/270508-Razorlight",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/Iun3RtbCE6A",
+  "key_tracks": [
+    "Somewhere Else",
+    "Golden Touch",
+    "In the Morning"
+  ],
+  "key_album": "Up All Night",
+  "key_album_discogs": "https://www.discogs.com/master/130952-Razorlight-Up-All-Night",
+  "similar_artists": [
+    "The Libertines",
+    "The Kooks",
+    "The Fratellis"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in London in 2002, Razorlight became one of the most commercially successful guitar bands of the mid-2000s. Their debut album Up All Night established them as major players in Britain's indie-rock revival, while subsequent releases produced chart-topping albums and hit singles. Although lineup changes and shifting public opinion affected the band's trajectory, Razorlight remained one of the defining acts of the era.",
+  "genre": [
+    "Indie Rock",
+    "Garage Rock"
+  ],
+  "track_commentary": "Released in 2005, Somewhere Else became one of Razorlight's best-known songs. Its reflective mood and memorable chorus helped showcase a more emotional side of the band's songwriting.",
+  "album_commentary": "Up All Night (2004) was Razorlight's debut album. Featuring Somewhere Else, Golden Touch and Vice, it introduced the band's energetic guitar sound and helped establish them as one of Britain's leading indie acts.",
+  "influences": [
+    "Television",
+    "The Strokes",
+    "The Smiths",
+    "Elvis Costello"
+  ],
+  "album_artwork": "/images/artwork/album-up-all-night.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/14683545-Razorlight-Somewhere-Else",
+  "tags": []
+}

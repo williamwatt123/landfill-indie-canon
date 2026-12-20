@@ -1,0 +1,59 @@
+{
+  "slug": "dot-allison",
+  "band": "Dot Allison",
+  "logo": "/images/logos/dot-allison.png",
+  "track": "Message Personnel",
+  "country": [
+    "Scotland"
+  ],
+  "city": "Edinburgh",
+  "start_year": "1999",
+  "end_year": "",
+  "label": [
+    "Heavenly Recordings",
+    "Beggars Banquet"
+  ],
+  "scene": [],
+  "description": "Dot Allison combines atmospheric electronics, understated vocals and introspective songwriting. Her music blends dream pop, folk and electronic influences into a highly distinctive style.",
+  "photo": "/images/bands/dot-allison.jpg",
+  "artwork": "/images/artwork/dot-allison-message-personnel.jpg",
+  "wikipedia": "[object Object]",
+  "discogs": "https://www.discogs.com/artist/16500",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/zimx6RrH08Y",
+  "key_tracks": [
+    "Message Personnel",
+    "Close Your Eyes",
+    "Colour Me"
+  ],
+  "key_album": "Afterglow",
+  "key_album_discogs": "https://www.discogs.com/master/75106-Dot-Allison-Afterglow",
+  "key_track_discogs": "https://www.discogs.com/master/75112-Dot-Allison-Message-Personnel",
+  "similar_artists": [
+    "Beth Orton",
+    "Hope Sandoval",
+    "Martina Topley-Bird"
+  ],
+  "member_projects": [
+    "One Dove"
+  ],
+  "commentary": "After finding success with One Dove, Allison embarked on a solo career that allowed her to explore a broader musical palette. A series of albums followed, establishing her reputation as a respected and adventurous songwriter.",
+  "genre": [
+    "Dream Pop",
+    "Electropop"
+  ],
+  "track_commentary": "Released in 1999, Message Personnel became one of Allison's defining solo recordings. Its mixture of electronic textures and intimate vocals demonstrated her unique approach.",
+  "album_commentary": "Afterglow (1999) marked Allison's solo debut. Produced with a range of collaborators, it introduced the atmospheric sound that became her trademark.",
+  "influences": [
+    "Cocteau Twins",
+    "Mazzy Star",
+    "Massive Attack",
+    "David Bowie"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/dot-allison-album-afterglow.jpg",
+  "tags": [
+    "New"
+  ]
+}

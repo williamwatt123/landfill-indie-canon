@@ -1,0 +1,62 @@
+{
+  "slug": "electric-six",
+  "band": "Electric Six",
+  "logo": "/images/logos/electric-six.png",
+  "track": "Danger! High Voltage",
+  "country": [
+    "United States"
+  ],
+  "city": "Detroit",
+  "start_year": "1996",
+  "end_year": "",
+  "label": [
+    "XL Recordings",
+    "Warner Bros. Records"
+  ],
+  "scene": [
+    "Detroit Rock"
+  ],
+  "description": "Electric Six are a Detroit band whose music combines garage rock, disco, glam and absurd humour. Their songs blend outrageous concepts, infectious hooks and a willingness to embrace the ridiculous.",
+  "photo": "/images/bands/electric-six.jpg",
+  "artwork": "/images/artwork/electric-six-danger-high-voltage.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Electric_Six",
+  "discogs": "https://www.discogs.com/artist/73416",
+  "bandcamp": "https://electricsix.bandcamp.com/",
+  "website": "https://www.electricsix.com/",
+  "youtube": "https://www.youtube.com/embed/R-FxmoVM7X4",
+  "key_tracks": [
+    "Danger! High Voltage",
+    "Gay Bar",
+    "Dance Commander"
+  ],
+  "key_album": "Fire",
+  "key_album_discogs": "https://www.discogs.com/master/32966-Electric-Six-Fire",
+  "key_track_discogs": "https://www.discogs.com/release/19176166-Electric-6-Radio-Promo",
+  "similar_artists": [
+    "The Darkness",
+    "Junior Senior",
+    "Eagles of Death Metal"
+  ],
+  "member_projects": [
+    "Wildbunch"
+  ],
+  "commentary": "Formed in Detroit, Electric Six became cult heroes through a unique blend of rock riffs, dance beats and surreal lyrics. Their breakthrough came with Fire, which produced several enduring alternative hits and established the band's eccentric identity. While mainstream success proved brief, they maintained an extraordinarily prolific recording career and devoted fanbase.",
+  "genre": [
+    "Garage Rock",
+    "Dance-Punk"
+  ],
+  "track_commentary": "Released in 2003, Danger! High Voltage became Electric Six's breakthrough hit. Its combination of rock energy, dance grooves and outrageous humour made it instantly memorable.",
+  "album_commentary": "Fire (2003) was Electric Six's breakthrough album. Featuring Danger! High Voltage and Gay Bar, it became one of the most distinctive and entertaining releases of the decade.",
+  "influences": [
+    "Queen",
+    "Kiss",
+    "The B-52s",
+    "T. Rex"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/electric-six-album-fire.jpg",
+  "tags": [
+    "New",
+    "Indie Disco Classics"
+  ]
+}

@@ -52,5 +52,8 @@
   "album_artwork": "/images/artwork/album-antidotes.jpg",
   "confidence": "High",
   "key_track_discogs": "https://www.discogs.com/master/223618-Foals-Hummer",
-  "tags": []
+  "tags": [
+    "Critically Acclaimed",
+    "Mainstream Crossover"
+  ]
 }

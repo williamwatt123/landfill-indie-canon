@@ -1,0 +1,59 @@
+{
+  "slug": "the-raconteurs",
+  "band": "The Raconteurs",
+  "logo": "/images/logos/the-raconteurs.png",
+  "track": "Steady As She Goes",
+  "country": [
+    "USA"
+  ],
+  "city": "Nashville",
+  "start_year": "2005",
+  "end_year": "",
+  "label": [
+    "Third Man",
+    "XL Recordings",
+    "Warner Bros. Records"
+  ],
+  "scene": [],
+  "description": "The Raconteurs were a rock supergroup whose music combined garage rock, classic songwriting and blues influences. Their sound balanced Jack White's raw energy with Brendan Benson's melodic pop sensibilities.",
+  "photo": "/images/bands/the-raconteurs.jpg",
+  "artwork": "/images/artwork/steady-as-she-goes.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Raconteurs",
+  "discogs": "https://www.discogs.com/artist/475462-The-Raconteurs",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/DXAidGQUuns",
+  "key_tracks": [
+    "Steady As She Goes",
+    "Salute Your Solution",
+    "Level"
+  ],
+  "key_album": "Broken Boy Soldiers",
+  "key_album_discogs": "https://www.discogs.com/master/99230-The-Raconteurs-Broken-Boy-Soldiers",
+  "similar_artists": [
+    "The White Stripes",
+    "The Hives",
+    "The Black Keys"
+  ],
+  "member_projects": [
+    "The White Stripes",
+    "The Greenhornes"
+  ],
+  "commentary": "Formed in Detroit by Jack White and Brendan Benson alongside Jack Lawrence and Patrick Keeler, The Raconteurs began as a side project that quickly evolved into a fully fledged band. Their debut album Broken Boy Soldiers earned widespread acclaim and demonstrated a chemistry distinct from White's work with The White Stripes. Multiple albums and extensive touring followed, establishing the group as one of the most successful rock supergroups of the era.",
+  "genre": [
+    "Garage Rock",
+    "Blues Rock"
+  ],
+  "track_commentary": "Released in 2006, Steady As She Goes became The Raconteurs' breakthrough single. Its irresistible riff and blend of classic rock influences introduced the band to a global audience.",
+  "album_commentary": "Broken Boy Soldiers (2006) was The Raconteurs' debut album. Featuring Steady As She Goes, Hands and Broken Boy Soldiers, it earned widespread acclaim and established the band as a major force in contemporary rock music.",
+  "influences": [
+    "The Beatles",
+    "Led Zeppelin",
+    "The Kinks",
+    "The Stooges"
+  ],
+  "album_artwork": "/images/artwork/album-broken-boy-soldiers.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/3162095-The-Raconteurs-Steady-As-She-Goes",
+  "tags": []
+}

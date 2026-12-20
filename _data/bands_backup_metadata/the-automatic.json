@@ -1,0 +1,56 @@
+{
+  "slug": "the-automatic",
+  "band": "The Automatic",
+  "logo": "/images/logos/the-automatic.png",
+  "track": "Monster",
+  "country": [
+    "Wales"
+  ],
+  "city": "Cowbridge",
+  "start_year": "2003",
+  "end_year": "2008",
+  "label": [
+    "B-Unique Records"
+  ],
+  "scene": [],
+  "description": "The Automatic were a Welsh band known for energetic keyboards, sharp hooks and highly memorable choruses. Their music combined new-wave influences with the exuberance of the mid-2000s indie scene.",
+  "photo": "/images/bands/the-automatic.jpg",
+  "artwork": "/images/artwork/the-automatic-monster.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Automatic",
+  "discogs": "https://www.discogs.com/artist/494507",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/o7X3LYGV_N8",
+  "key_tracks": [
+    "Monster",
+    "Raoul",
+    "Recover"
+  ],
+  "key_album": "Not Accepted Anywhere",
+  "key_album_discogs": "https://www.discogs.com/master/98528-The-Automatic-Not-Accepted-Anywhere",
+  "key_track_discogs": "https://www.discogs.com/master/98526-The-Automatic-Monster",
+  "similar_artists": [
+    "Kids in Glass Houses",
+    "The Sounds",
+    "Forward Russia"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Cowbridge, Wales, The Automatic became one of the most successful British indie bands of the mid-2000s thanks to a run of highly infectious singles. Their debut album achieved major commercial success and established them as festival favourites. Although later releases attracted less attention, their place within the era's indie landscape remains secure.",
+  "genre": [
+    "Indie Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2006, Monster became one of the most recognisable British indie singles of the decade. Its unforgettable chorus ensured enduring popularity.",
+  "album_commentary": "Not Accepted Anywhere (2006) was The Automatic's debut album. Featuring Monster and Raoul, it became a major commercial success and remains the band's defining release.",
+  "influences": [
+    "Devo",
+    "Blur",
+    "The Cars",
+    "Franz Ferdinand"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/the-automatic-album-not-accepted-anywhere.jpg",
+  "tags": [
+    "New"
+  ]
+}

@@ -50,5 +50,8 @@
   "album_artwork": "/images/artwork/album-oracular-spectacular.jpg",
   "confidence": "High",
   "key_track_discogs": "https://www.discogs.com/master/26525-MGMT-Kids",
-  "tags": []
+  "tags": [
+    "Critically Acclaimed",
+    "Mainstream Crossover"
+  ]
 }

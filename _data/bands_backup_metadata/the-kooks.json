@@ -1,0 +1,55 @@
+{
+  "slug": "the-kooks",
+  "band": "The Kooks",
+  "logo": "/images/logos/the-kooks.png",
+  "track": "Naïve",
+  "country": [
+    "England"
+  ],
+  "city": "Brighton",
+  "start_year": "2004",
+  "end_year": "",
+  "label": [
+    "Virgin"
+  ],
+  "scene": [
+    "Landfill Indie"
+  ],
+  "description": "The Kooks are an English band known for breezy guitar melodies, catchy songwriting and Luke Pritchard's distinctive vocal style. Their music combines indie rock, Britpop influences and classic pop craftsmanship with an accessible, youthful energy.",
+  "photo": "/images/bands/the-kooks.jpg",
+  "artwork": "/images/artwork/naive.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Kooks",
+  "discogs": "https://www.discogs.com/artist/358037-The-Kooks",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/jkaMiaRLgvY",
+  "key_tracks": [
+    "Naïve",
+    "She Moves in Her Own Way",
+    "Ooh La"
+  ],
+  "key_album": "Inside In/Inside Out",
+  "key_album_discogs": "https://www.discogs.com/master/123174-The-Kooks-Inside-In-Inside-Out",
+  "similar_artists": [
+    "The Fratellis",
+    "The Wombats",
+    "The Kooks"
+  ],
+  "member_projects": [],
+  "commentary": "Formed at the BRIT School in Croydon, The Kooks emerged as one of the defining bands of the mid-2000s indie boom. Their debut album Inside In/Inside Out became a huge commercial success, introducing a string of hit singles and establishing the group internationally. While later albums expanded their sound beyond the indie-pop formula that first brought success, the band have remained a consistent presence on festival stages and in British guitar music.",
+  "genre": [
+    "Indie Rock"
+  ],
+  "track_commentary": "Released in 2006, Naïve became The Kooks' breakthrough hit and remains their signature song. Its instantly recognisable melody and heartfelt lyrics helped make it one of the defining indie singles of the decade.",
+  "album_commentary": "Inside In/Inside Out (2006) was The Kooks' debut album. Featuring Naïve, She Moves in Her Own Way and Ooh La, it became one of the best-selling British debut albums of the decade and established the band as major stars of the indie boom.",
+  "influences": [
+    "Bob Dylan",
+    "The Beatles",
+    "The Rolling Stones",
+    "The Libertines"
+  ],
+  "album_artwork": "/images/artwork/album-inside-in-inside-out.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/5516436-The-Kooks-Naive",
+  "tags": []
+}

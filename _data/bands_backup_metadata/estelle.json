@@ -1,0 +1,56 @@
+{
+  "slug": "estelle",
+  "band": "Estelle",
+  "logo": "/images/logos/estelle.png",
+  "track": "American Boy",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2000",
+  "end_year": "",
+  "label": [
+    "Atlantic"
+  ],
+  "scene": [],
+  "description": "Estelle is a British singer-songwriter whose music blends R&B, hip hop, soul and pop influences. Her work combines sharp songwriting, distinctive vocals and a willingness to cross genre boundaries.",
+  "photo": "/images/bands/estelle.jpg",
+  "artwork": "/images/artwork/american-boy.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Estelle_(musician)",
+  "discogs": "https://www.discogs.com/artist/39946-Estelle",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/Ic5vxw3eijY",
+  "key_tracks": [
+    "American Boy",
+    "1980",
+    "Free"
+  ],
+  "key_album": "Shine",
+  "key_album_discogs": "https://www.discogs.com/master/118736-Estelle-Shine",
+  "similar_artists": [
+    "M.I.A.",
+    "Santigold",
+    "Janelle Monáe"
+  ],
+  "member_projects": [],
+  "commentary": "Born and raised in West London, Estelle first established herself within the UK urban music scene before achieving international success with her third album, Shine. Her collaboration with Kanye West on American Boy became a worldwide hit, earning a Grammy Award and transforming her into a global star. Since then she has continued to release music while expanding into acting and other creative projects.",
+  "genre": [
+    "Soul",
+    "Dance-Pop"
+  ],
+  "track_commentary": "Released in 2008, American Boy became Estelle's breakthrough international hit. Featuring Kanye West, the song topped charts around the world and remains one of the defining pop singles of the late 2000s.",
+  "album_commentary": "Shine (2008) was the album that propelled Estelle onto the international stage. Featuring American Boy, No Substitute Love and Wait a Minute (Just a Touch), it showcased her blend of R&B, soul and pop while earning widespread commercial success.",
+  "influences": [
+    "Lauryn Hill",
+    "Missy Elliott",
+    "Mary J. Blige",
+    "Stevie Wonder"
+  ],
+  "album_artwork": "/images/artwork/album-shine.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/release/9226043-Estelle-American-Boy",
+  "tags": [
+    "Female Fronted"
+  ]
+}

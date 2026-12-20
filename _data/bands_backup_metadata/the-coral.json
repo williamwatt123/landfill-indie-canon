@@ -1,0 +1,61 @@
+{
+  "slug": "the-coral",
+  "band": "The Coral",
+  "logo": "/images/logos/the-coral.png",
+  "track": "Dreaming of You",
+  "country": [
+    "England"
+  ],
+  "city": "Hoylake",
+  "start_year": "1996",
+  "end_year": "",
+  "label": [
+    "Deltasonic"
+  ],
+  "scene": [
+    "Liverpool Psychedelic Indie"
+  ],
+  "description": "The Coral are a Liverpool band known for blending psychedelic rock, folk, garage rock and maritime imagery into a distinctive and timeless sound. Their music combines vintage influences with an adventurous spirit and strong melodic instincts.",
+  "photo": "/images/bands/the-coral.jpg",
+  "artwork": "/images/artwork/the-coral-dreaming-of-you.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Coral",
+  "discogs": "https://www.discogs.com/artist/138082",
+  "bandcamp": "https://thecoralband.bandcamp.com/",
+  "website": "https://www.thecoral.co.uk/",
+  "youtube": "https://www.youtube.com/embed/QXt723fN1ss",
+  "key_tracks": [
+    "Dreaming of You",
+    "Pass It On",
+    "In the Morning"
+  ],
+  "key_album": "The Coral",
+  "key_album_discogs": "https://www.discogs.com/master/30398-The-Coral-The-Coral",
+  "key_track_discogs": "https://www.discogs.com/master/30379-The-Coral-Dreaming-Of-You",
+  "similar_artists": [
+    "The Zutons",
+    "The Crescent",
+    "The La's"
+  ],
+  "member_projects": [
+    "The Rascals",
+    "The Serpent Power"
+  ],
+  "commentary": "Formed in Hoylake on the Wirral, The Coral emerged as one of the most original British bands of the early 2000s. Their self-titled debut album brought widespread acclaim, while a run of inventive records established them as one of the defining groups of Liverpool's musical resurgence. Their influence extends across much of the British indie scene that followed, particularly among Merseyside guitar bands.",
+  "genre": [
+    "Indie Rock",
+    "Neo-Psychedelia"
+  ],
+  "track_commentary": "Released in 2002, Dreaming of You became The Coral's breakthrough hit. Its infectious groove and surreal lyricism made it one of the defining British singles of the decade.",
+  "album_commentary": "The Coral (2002) was the band's debut album. Featuring Dreaming of You, Goodbye and Shadows Fall, it introduced a uniquely British mix of psychedelia, folk and garage rock that helped define the early-2000s indie landscape.",
+  "influences": [
+    "Love",
+    "The Byrds",
+    "Captain Beefheart",
+    "The Beatles"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/the-coral-album-the-coral.jpg",
+  "tags": [
+    "New"
+  ]
+}

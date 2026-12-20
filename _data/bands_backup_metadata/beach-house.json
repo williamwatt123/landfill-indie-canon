@@ -1,0 +1,56 @@
+{
+  "slug": "beach-house",
+  "band": "Beach House",
+  "logo": "/images/logos/beach-house.png",
+  "track": "PPP",
+  "country": [
+    "United States"
+  ],
+  "city": "Baltimore",
+  "start_year": "2004",
+  "end_year": "",
+  "label": [
+    "Carpark",
+    "Bella Union"
+  ],
+  "scene": [],
+  "description": "Beach House are a Baltimore duo known for dreamy keyboards, atmospheric guitars and Victoria Legrand's distinctive vocals. Their music combines dream-pop textures with hypnotic melodies and slow-burning emotional intensity.",
+  "photo": "/images/bands/beach-house.jpg",
+  "artwork": "/images/artwork/beach-house-ppp.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Beach_House",
+  "discogs": "https://www.discogs.com/artist/592308",
+  "bandcamp": "https://beachhouse.bandcamp.com/",
+  "website": "https://www.beachhousebaltimore.com/",
+  "youtube": "https://www.youtube.com/embed/NFhJRTdmviA",
+  "key_tracks": [
+    "PPP",
+    "Myth",
+    "Space Song"
+  ],
+  "key_album": "Bloom",
+  "key_album_discogs": "https://www.discogs.com/master/434850-Beach-House-Bloom",
+  "key_track_discogs": "https://www.discogs.com/master/869558-Beach-House-Depression-Cherry-",
+  "similar_artists": [
+    "Slowdive",
+    "Cocteau Twins",
+    "Mazzy Star"
+  ],
+  "member_projects": [],
+  "commentary": "Formed by Victoria Legrand and Alex Scally in 2004, Beach House gradually developed from a cult act into one of the most acclaimed alternative bands of their generation. Their reputation steadily grew through a sequence of increasingly ambitious albums and festival appearances.",
+  "genre": [
+    "Dream Pop"
+  ],
+  "track_commentary": "Released in 2015, PPP became one of the standout tracks from the band's most successful period. Its shimmering production and emotional depth exemplified the qualities that made Beach House so admired.",
+  "album_commentary": "Bloom (2012) marked a major breakthrough for the duo. Featuring Myth, Lazuli and Wild, it expanded their audience considerably while refining their established sound.",
+  "influences": [
+    "Cocteau Twins",
+    "Mazzy Star",
+    "Galaxie 500",
+    "Slowdive"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/beach-house-album-bloom.jpg",
+  "tags": [
+    "New"
+  ]
+}

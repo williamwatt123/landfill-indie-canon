@@ -1,0 +1,60 @@
+{
+  "slug": "laura-marling",
+  "band": "Laura Marling",
+  "logo": "/images/logos/laura-marling.png",
+  "track": "Ghosts",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2006",
+  "end_year": "",
+  "label": [
+    "Virgin"
+  ],
+  "scene": [
+    "London Folk Revival"
+  ],
+  "description": "Laura Marling is an English singer-songwriter whose music combines folk traditions, literary songwriting and remarkable lyrical maturity. Her work helped define a new generation of British folk music.",
+  "photo": "/images/bands/laura-marling.jpg",
+  "artwork": "/images/artwork/laura-marling-ghosts.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Laura_Marling",
+  "discogs": "https://www.discogs.com/artist/683433",
+  "bandcamp": "https://lauramarling.bandcamp.com/",
+  "website": "https://www.lauramarling.com/",
+  "youtube": "https://www.youtube.com/embed/I-vbyIkkHiQ",
+  "key_tracks": [
+    "Ghosts",
+    "Rambling Man",
+    "Master Hunter"
+  ],
+  "key_album": "Once I Was an Eagle",
+  "key_album_discogs": "https://www.discogs.com/master/559310-Laura-Marling-Once-I-Was-An-Eagle",
+  "key_track_discogs": "https://www.discogs.com/master/155361-Laura-Marling-Ghosts",
+  "similar_artists": [
+    "Johnny Flynn",
+    "Lisa Hannigan",
+    "Marika Hackman"
+  ],
+  "member_projects": [
+    "Noah and the Whale"
+  ],
+  "commentary": "Emerging from London's folk revival alongside artists such as Noah & The Whale and Mumford & Sons, Laura Marling quickly established herself as one of the most acclaimed songwriters of her generation. Multiple Mercury Prize nominations and a series of critically acclaimed albums confirmed her status as a leading figure in modern folk music.",
+  "genre": [
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2008, Ghosts became Laura Marling's breakthrough song. Its intricate lyrics and understated beauty introduced listeners to an extraordinary songwriting talent.",
+  "album_commentary": "Once I Was an Eagle (2013) is widely regarded as Laura Marling's masterpiece. Although released later than her breakthrough work, it represents the fullest realisation of her artistic vision and remains her most acclaimed album.",
+  "influences": [
+    "Joni Mitchell",
+    "Nick Drake",
+    "Bob Dylan",
+    "Sandy Denny"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/laura-marling-album-once-i-was-an-eagle.jpg",
+  "tags": [
+    "New",
+    "Critically Acclaimed"
+  ]
+}

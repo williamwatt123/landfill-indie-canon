@@ -1,0 +1,55 @@
+{
+  "slug": "the-hives",
+  "band": "The Hives",
+  "logo": "/images/logos/the-hives.png",
+  "track": "Walk Idiot Walk",
+  "country": [
+    "Sweden"
+  ],
+  "city": "Fagersta",
+  "start_year": "1993",
+  "end_year": "",
+  "label": [
+    "Burning Heart",
+    "Epitaph"
+  ],
+  "scene": [],
+  "description": "The Hives are a Swedish band known for explosive garage-rock energy, razor-sharp riffs and highly theatrical live performances. Their music combines classic punk influences with an unmistakable sense of style and confidence.",
+  "photo": "/images/bands/the-hives.jpg",
+  "artwork": "/images/artwork/walk-idiot-walk.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Hives",
+  "discogs": "https://www.discogs.com/artist/105733-The-Hives",
+  "bandcamp": "",
+  "website": "https://www.thehives.com/",
+  "youtube": "https://www.youtube.com/embed/ysGtBZX32I0",
+  "key_tracks": [
+    "Walk Idiot Walk",
+    "Hate to Say I Told You So",
+    "Main Offender"
+  ],
+  "key_album": "Tyrannosaurus Hives",
+  "key_album_discogs": "https://www.discogs.com/master/29279-The-Hives-Tyrannosaurus-Hives",
+  "similar_artists": [
+    "The White Stripes",
+    "The Strokes",
+    "The Caesars"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Fagersta, Sweden, in the early 1990s, The Hives spent years building a reputation before breaking through internationally during the garage-rock revival of the early 2000s. Albums such as Veni Vidi Vicious and Tyrannosaurus Hives introduced the group to a worldwide audience, while frontman Howlin' Pelle Almqvist became one of rock's most charismatic performers. The band remain active and continue to be celebrated for their live shows.",
+  "genre": [
+    "Garage Rock",
+    "Post-Punk"
+  ],
+  "track_commentary": "Released in 2004, Walk Idiot Walk became one of The Hives' biggest hits. Its driving riff and confrontational attitude captured the band's trademark combination of punk energy and pop immediacy.",
+  "album_commentary": "Tyrannosaurus Hives (2004) was The Hives' third international breakthrough album. Featuring Walk Idiot Walk, Two-Timing Touch and Broken Bones, it cemented their reputation as one of the leading bands of the garage-rock revival.",
+  "influences": [
+    "The Stooges",
+    "MC5",
+    "Ramones",
+    "The Sonics"
+  ],
+  "album_artwork": "/images/artwork/album-tyrannosaurus-hives.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/29342-The-Hives-Walk-Idiot-Walk",
+  "tags": []
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "iliketrains",
+  "band": "iLiKETRAiNS",
+  "logo": "/images/logos/iliketrains.png",
+  "track": "The Deception",
+  "country": [
+    "England"
+  ],
+  "city": "Leeds",
+  "start_year": "2004",
+  "end_year": "",
+  "label": [
+    "Beggars Banquet"
+  ],
+  "scene": [],
+  "description": "iLiKETRAiNS were a Leeds band known for atmospheric post-punk, dramatic storytelling and a fascination with historical themes. Their music combined dark instrumentation, brooding vocals and cinematic arrangements to create an imposing and distinctive sound.",
+  "photo": "/images/bands/iliketrains.jpg",
+  "artwork": "/images/artwork/the-deception.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/ILiKETRAiNS",
+  "discogs": "https://www.discogs.com/artist/336754-iLiKETRAiNS",
+  "bandcamp": "",
+  "website": "",
+  "youtube": "https://www.youtube.com/embed/4PNainYGEpQ",
+  "key_tracks": [
+    "The Deception",
+    "Terra Nova",
+    "Spencer Perceval"
+  ],
+  "key_album": "Elegies to Lessons Learnt",
+  "key_album_discogs": "https://www.discogs.com/master/117967-iLiKETRAiNS-Elegies-To-Lessons-Learnt",
+  "similar_artists": [
+    "Hope of the States",
+    "British Sea Power",
+    "Interpol"
+  ],
+  "member_projects": [],
+  "commentary": "Formed in Leeds in 2004, iLiKETRAiNS quickly distinguished themselves from their contemporaries through songs inspired by historical events, disasters and forgotten figures. Their early EPs and debut album Elegies to Lessons Learnt earned strong critical support, helping establish them as one of the most distinctive bands of the post-punk revival. Although commercial success proved limited, the band developed a loyal following and later returned after a lengthy hiatus.",
+  "genre": [
+    "Post-Punk",
+    "Indie Rock",
+    "Post-Rock"
+  ],
+  "track_commentary": "Released in 2007, The Deception became one of iLiKETRAiNS' defining songs. Its ominous atmosphere and historical subject matter perfectly captured the band's unique approach to songwriting.",
+  "album_commentary": "Elegies to Lessons Learnt (2007) was iLiKETRAiNS' debut album. Featuring The Deception and Spencer Perceval, it expanded upon the band's fascination with historical narratives while establishing their atmospheric post-punk sound.",
+  "influences": [
+    "Joy Division",
+    "Echo & The Bunnymen",
+    "Mogwai",
+    "Interpol"
+  ],
+  "album_artwork": "/images/artwork/album-elegies-to-lessons-learnt.jpg",
+  "confidence": "High",
+  "key_track_discogs": "https://www.discogs.com/master/117969-iLiKETRAiNS-The-Deception",
+  "tags": []
+}

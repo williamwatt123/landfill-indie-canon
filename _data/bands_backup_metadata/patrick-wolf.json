@@ -1,0 +1,58 @@
+{
+  "slug": "patrick-wolf",
+  "band": "Patrick Wolf",
+  "logo": "/images/logos/patrick-wolf.png",
+  "track": "The Magic Position",
+  "country": [
+    "England"
+  ],
+  "city": "London",
+  "start_year": "2002",
+  "end_year": "",
+  "label": [
+    "Bloody Chamber Music",
+    "Loog",
+    "A&M Records"
+  ],
+  "scene": [],
+  "description": "Patrick Wolf combines electronic production, folk instrumentation and theatrical songwriting into a highly individual musical style. His work blends art-pop ambition with autobiographical lyricism.",
+  "photo": "/images/bands/patrick-wolf.jpg",
+  "artwork": "/images/artwork/patrick-wolf-the-magic-position.jpg",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patrick_Wolf",
+  "discogs": "https://www.discogs.com/artist/123903",
+  "bandcamp": "https://patrickwolf.bandcamp.com/",
+  "website": "https://patrickwolf.com/",
+  "youtube": "https://www.youtube.com/embed/SFI9s6INJPQ",
+  "key_tracks": [
+    "The Magic Position",
+    "Tristan",
+    "Accident & Emergency"
+  ],
+  "key_album": "The Magic Position",
+  "key_album_discogs": "https://www.discogs.com/master/77688-Patrick-Wolf-The-Magic-Position",
+  "key_track_discogs": "https://www.discogs.com/master/77690-Patrick-Wolf-The-Magic-Position",
+  "similar_artists": [
+    "Final Fantasy",
+    "Bat for Lashes",
+    "Owen Pallett"
+  ],
+  "member_projects": [],
+  "commentary": "After leaving the experimental collective Minty, Patrick Wolf began releasing solo material while still in his teens. Across a series of increasingly ambitious albums he developed a reputation for constant reinvention, combining classical instruments, electronics and elaborate visual aesthetics.",
+  "genre": [
+    "Pop",
+    "Indie Folk"
+  ],
+  "track_commentary": "Released in 2007, The Magic Position became Patrick Wolf's best-known song. Its exuberant arrangement and optimistic tone marked a significant shift from the darker material that preceded it.",
+  "album_commentary": "The Magic Position (2007) represented Wolf's commercial breakthrough. Released through Loog/A&M, it showcased a brighter and more accessible side of his songwriting.",
+  "influences": [
+    "Björk",
+    "Kate Bush",
+    "David Bowie",
+    "Jacques Brel"
+  ],
+  "confidence": "High",
+  "album_artwork": "/images/artwork/patrick-wolf-album-the-magic-position.jpg",
+  "tags": [
+    "New"
+  ]
+}
